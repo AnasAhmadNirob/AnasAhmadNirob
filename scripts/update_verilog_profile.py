@@ -489,6 +489,30 @@ def update_companion_svgs(stats: dict) -> None:
         )
         path.write_text(text, encoding="utf-8")
 
+    for name in ("conn-2-dark.svg", "conn-2-light.svg"):
+        path = ASSETS / name
+        if not path.exists():
+            continue
+        text = path.read_text(encoding="utf-8")
+        text = re.sub(
+            r"\[\s*\d+ PAIRS · \d+ (?:\.v|\.v/\.sv)\s*\]",
+            f"[ {p} PAIRS · {h} {ext} ]",
+            text,
+        )
+        path.write_text(text, encoding="utf-8")
+
+    for name in ("footer-dark.svg", "footer-light.svg"):
+        path = ASSETS / name
+        if not path.exists():
+            continue
+        text = path.read_text(encoding="utf-8")
+        text = re.sub(
+            r">\d+ Modules · \d+ (?:\.v|\.v/\.sv)<",
+            f">{p} Modules · {h} {ext}<",
+            text,
+        )
+        path.write_text(text, encoding="utf-8")
+
 
 def replace_block(text: str, name: str, content: str) -> str:
     start = f"<!-- {name}:START -->"

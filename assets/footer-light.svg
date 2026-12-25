@@ -1,51 +1,100 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="176" viewBox="0 0 1000 176" role="img" aria-labelledby="title desc">
-  <title id="title">Contact &amp; Datasheet Title Block — Md. Anas Ahmad Nirob</title>
-  <desc id="desc">Interested in working together? Open to undergraduate research, RTL and hardware internships, and VLSI mentorship. Author: Md. Anas Ahmad Nirob, Dept. of ECE, KUET, Bangladesh, anasahmadnirob21@gmail.com.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="278" viewBox="0 0 1000 278" role="img" aria-labelledby="title desc">
+  <title id="title">Connect I/O Block Diagram — Md. Anas Ahmad Nirob</title>
+  <desc id="desc">Block diagram showing COLLAB.HUB (Md. Anas Ahmad Nirob, ECE KUET, open to undergraduate research, RTL/hardware internships, and VLSI mentorship) connected via routed signal buses to Verilog-HDL, Portfolio, LinkedIn, and Email endpoints.</desc>
   <defs>
-    <pattern id="fgrid" width="24" height="24" patternUnits="userSpaceOnUse">
+    <pattern id="cgrid" width="24" height="24" patternUnits="userSpaceOnUse">
       <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#E5DFD2" stroke-width="1"/>
     </pattern>
+    <linearGradient id="hubBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#EFF7F6"/>
+      <stop offset="100%" stop-color="#FFFDFA"/>
+    </linearGradient>
   </defs>
 
-  <!-- Outer Engineering Title-Block Frame -->
-  <rect x="10" y="8" width="980" height="160" rx="14" fill="#FBF9F4" stroke="#C6BBA6" stroke-width="1.5"/>
-  <rect x="11" y="9" width="978" height="158" rx="13" fill="url(#fgrid)" opacity="0.5"/>
+  <!-- Outer Frame -->
+  <rect x="10" y="8" width="980" height="262" rx="14" fill="#FBF9F4" stroke="#C6BBA6" stroke-width="1.5"/>
+  <rect x="11" y="9" width="978" height="260" rx="13" fill="url(#cgrid)" opacity="0.55"/>
 
-  <!-- Left Teal Accent Strip -->
-  <rect x="10" y="8" width="6" height="160" rx="3" fill="#0F766E"/>
+  <!-- Top Header Strip -->
+  <text x="36" y="42" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14.5" font-weight="700" letter-spacing="1.1" fill="#0F766E">CONNECT I/O // INTERCONNECT BLOCK DIAGRAM</text>
+  <text x="964" y="42" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600" fill="#475569">REV 2.2 · KUET · ECE</text>
+  <line x1="36" y1="56" x2="964" y2="56" stroke="#E0D8C8" stroke-width="1.2"/>
 
-  <!-- Left Column -->
-  <g transform="translate(42, 0)">
-    <circle cx="5" cy="41" r="4.5" fill="#059669"/>
-    <text x="18" y="45.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="700" letter-spacing="1.2" fill="#047857">STATUS // OPEN TO COLLABORATION</text>
+  <!-- Central Source Block: COLLAB.HUB -->
+  <g transform="translate(36, 78)">
+    <rect x="0" y="0" width="388" height="168" rx="12" fill="url(#hubBg)" stroke="#0F766E" stroke-width="1.6"/>
+    <rect x="0" y="0" width="6" height="168" rx="3" fill="#0F766E"/>
 
-    <text x="0" y="90" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="27" font-weight="700" letter-spacing="-0.4" fill="#0F172A">Interested in working together?</text>
+    <rect x="22" y="18" width="128" height="22" rx="5" fill="#E6F4F2" stroke="#0F766E" stroke-width="0.7" stroke-opacity="0.5"/>
+    <circle cx="34" cy="29" r="3.5" fill="#059669"/>
+    <text x="45" y="33" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.6" fill="#0F766E">COLLAB.HUB</text>
+    <text x="366" y="33" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#059669">ACTIVE</text>
 
-    <text x="0" y="122" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" fill="#334155">Open to <tspan fill="#0F766E" font-weight="700">undergraduate research</tspan>, <tspan fill="#B45309" font-weight="700">RTL / hardware internships</tspan>,</text>
-    <text x="0" y="145" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" fill="#334155">open-source digital design, and VLSI mentorship.</text>
+    <text x="22" y="76" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="24" font-weight="700" letter-spacing="-0.3" fill="#0F172A">Let’s build together.</text>
+
+    <text x="22" y="106" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14.5" fill="#334155">Open to <tspan fill="#0F766E" font-weight="700">research</tspan>, <tspan fill="#B45309" font-weight="700">RTL internships</tspan>,</text>
+    <text x="22" y="128" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14.5" fill="#334155">open-source hardware &amp; VLSI mentorship.</text>
+
+    <text x="22" y="153" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#64748B">MD. ANAS AHMAD NIROB · KHULNA, BD</text>
+
+    <!-- 4 Output Pins -->
+    <circle cx="388" cy="26" r="4.5" fill="#FBF9F4" stroke="#0F766E" stroke-width="2"/>
+    <circle cx="388" cy="66" r="4.5" fill="#FBF9F4" stroke="#6D28D9" stroke-width="2"/>
+    <circle cx="388" cy="106" r="4.5" fill="#FBF9F4" stroke="#1D4ED8" stroke-width="2"/>
+    <circle cx="388" cy="146" r="4.5" fill="#FBF9F4" stroke="#B45309" stroke-width="2"/>
   </g>
 
-  <!-- Vertical Engineering Divider -->
-  <line x1="604" y1="24" x2="604" y2="152" stroke="#D7CEBD" stroke-width="1.2"/>
+  <!-- Routed Manhattan PCB Traces -->
+  <path d="M 428 104 H 524 L 542 96 H 628" fill="none" stroke="#0F766E" stroke-width="2.2" stroke-linecap="round"/>
+  <polygon points="624,91 634,96 624,101" fill="#0F766E"/>
+  <circle cx="480" cy="104" r="3" fill="#0F766E"/>
+  <rect x="444" y="83" width="76" height="15" rx="3" fill="#FBF9F4"/>
+  <text x="482" y="94" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#0F766E">RTL_BUS</text>
 
-  <!-- Right Column: Engineering Drawing Title Block -->
-  <g transform="translate(626, 26)">
-    <rect x="0" y="0" width="338" height="30" rx="5" fill="#FFFDFA" stroke="#D7CEBD" stroke-width="1"/>
-    <text x="12" y="19.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#64748B">AUTHOR</text>
-    <text x="326" y="19.5" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Md. Anas Ahmad Nirob</text>
+  <path d="M 428 144 H 554 L 564 140 H 628" fill="none" stroke="#6D28D9" stroke-width="2.2" stroke-linecap="round"/>
+  <polygon points="624,135 634,140 624,145" fill="#6D28D9"/>
+  <circle cx="512" cy="144" r="3" fill="#6D28D9"/>
+  <rect x="444" y="123" width="76" height="15" rx="3" fill="#FBF9F4"/>
+  <text x="482" y="134" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#6D28D9">WEB_IO</text>
 
-    <rect x="0" y="34" width="338" height="30" rx="5" fill="#FFFDFA" stroke="#D7CEBD" stroke-width="1"/>
-    <text x="12" y="53.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#64748B">INSTITUTION</text>
-    <text x="326" y="53.5" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.5" font-weight="600" fill="#1E293B">ECE · KUET, Bangladesh</text>
+  <path d="M 428 184 H 628" fill="none" stroke="#1D4ED8" stroke-width="2.2" stroke-linecap="round"/>
+  <polygon points="624,179 634,184 624,189" fill="#1D4ED8"/>
+  <circle cx="540" cy="184" r="3" fill="#1D4ED8"/>
+  <rect x="444" y="163" width="76" height="15" rx="3" fill="#FBF9F4"/>
+  <text x="482" y="174" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#1D4ED8">NET_LINK</text>
 
-    <rect x="0" y="68" width="338" height="30" rx="5" fill="#FFFDFA" stroke="#D7CEBD" stroke-width="1"/>
-    <text x="12" y="87.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#64748B">EMAIL</text>
-    <text x="326" y="87.5" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" fill="#9A4506">anasahmadnirob21@gmail.com</text>
+  <path d="M 428 224 H 524 L 542 228 H 628" fill="none" stroke="#B45309" stroke-width="2.2" stroke-linecap="round"/>
+  <polygon points="624,223 634,228 624,233" fill="#B45309"/>
+  <circle cx="480" cy="224" r="3" fill="#B45309"/>
+  <rect x="444" y="203" width="76" height="15" rx="3" fill="#FBF9F4"/>
+  <text x="482" y="214" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#B45309">SMTP_TX</text>
 
-    <rect x="0" y="102" width="338" height="24" rx="5" fill="#E6F4F2" stroke="#0F766E" stroke-width="0.7" stroke-opacity="0.4"/>
-    <text x="12" y="118" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.8" fill="#0F766E">END OF DATASHEET // REV 2.2</text>
-    <circle cx="300" cy="114" r="3" fill="#0F766E"/>
-    <circle cx="313" cy="114" r="3" fill="#B45309"/>
-    <circle cx="326" cy="114" r="3" fill="#1D4ED8"/>
+  <!-- 4 Right-Hand Peripheral Blocks -->
+  <g transform="translate(636, 78)">
+    <rect x="0" y="0" width="328" height="36" rx="7" fill="#FFFDFA" stroke="#0F766E" stroke-width="1.2" stroke-opacity="0.65"/>
+    <rect x="0" y="0" width="5" height="36" rx="2.5" fill="#0F766E"/>
+    <text x="18" y="23" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14.5" font-weight="700" fill="#0F172A">Verilog-HDL</text>
+    <text x="314" y="23" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#0F766E">48 Modules · 96 .v</text>
+  </g>
+
+  <g transform="translate(636, 122)">
+    <rect x="0" y="0" width="328" height="36" rx="7" fill="#F5F1FD" stroke="#6D28D9" stroke-width="1.2" stroke-opacity="0.65"/>
+    <rect x="0" y="0" width="5" height="36" rx="2.5" fill="#6D28D9"/>
+    <text x="18" y="23" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14.5" font-weight="700" fill="#0F172A">Portfolio</text>
+    <text x="314" y="23" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#6D28D9">anasahmadnirob.github.io</text>
+  </g>
+
+  <g transform="translate(636, 166)">
+    <rect x="0" y="0" width="328" height="36" rx="7" fill="#F4F7FD" stroke="#1D4ED8" stroke-width="1.2" stroke-opacity="0.65"/>
+    <rect x="0" y="0" width="5" height="36" rx="2.5" fill="#1D4ED8"/>
+    <text x="18" y="23" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14.5" font-weight="700" fill="#0F172A">LinkedIn</text>
+    <text x="314" y="23" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#1D4ED8">/in/anasahmadnirob</text>
+  </g>
+
+  <g transform="translate(636, 210)">
+    <rect x="0" y="0" width="328" height="36" rx="7" fill="#FDF8F0" stroke="#B45309" stroke-width="1.2" stroke-opacity="0.65"/>
+    <rect x="0" y="0" width="5" height="36" rx="2.5" fill="#B45309"/>
+    <text x="18" y="23" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14.5" font-weight="700" fill="#0F172A">Email</text>
+    <text x="314" y="23" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#9A4506">anasahmadnirob21@gmail.com</text>
   </g>
 </svg>

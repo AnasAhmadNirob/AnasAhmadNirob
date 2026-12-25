@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="44" viewBox="0 0 1000 44" role="img" aria-label="Signal bus connector: Technical Capabilities to Verilog RTL Map">
+  <line x1="36" y1="22" x2="292" y2="22" stroke="#1E2A3A" stroke-width="1.5"/>
+  <line x1="708" y1="22" x2="964" y2="22" stroke="#1E2A3A" stroke-width="1.5"/>
+  <line x1="500" y1="0" x2="500" y2="40" stroke="#E5A93C" stroke-width="2.2"/>
+  <polygon points="494,35 500,44 506,35" fill="#E5A93C"/>
+  <path d="M 292 22 H 316" fill="none" stroke="#E5A93C" stroke-width="2"/>
+  <circle cx="292" cy="22" r="3" fill="#E5A93C"/>
+  <path d="M 684 22 H 708" fill="none" stroke="#E5A93C" stroke-width="2"/>
+  <circle cx="708" cy="22" r="3" fill="#E5A93C"/>
+  <rect x="316" y="8" width="368" height="28" rx="14" fill="#0B0F14" stroke="#E5A93C" stroke-width="1.2" stroke-opacity="0.7"/>
+  <text x="500" y="26.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="0.8" fill="#F2C879">RTL_ENGINE  →  VERILOG_DB  [ 48 PAIRS · 96 .v ]</text>
+</svg>

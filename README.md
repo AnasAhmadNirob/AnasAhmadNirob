@@ -22,7 +22,11 @@
   <img alt="About Md. Anas Ahmad Nirob — ECE undergraduate at KUET focused on Verilog HDL, RTL design, VLSI, and semiconductors" src="./assets/about-dark.svg" width="100%" />
 </picture>
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/conn-1-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/conn-1-light.svg" />
+  <img alt="" src="./assets/conn-1-dark.svg" width="100%" />
+</picture>
 
 ## Technical Capabilities
 
@@ -32,7 +36,11 @@
   <img alt="Technical capabilities matrix covering RTL and Digital Systems, Analog and Mixed-Signal Electronics, Programming and Embedded Basics, EDA/VLSI Path, and HDL Workflow" src="./assets/technical-dark.svg" width="100%" />
 </picture>
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/conn-2-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/conn-2-light.svg" />
+  <img alt="" src="./assets/conn-2-dark.svg" width="100%" />
+</picture>
 
 ## Verilog HDL — At a Glance
 
@@ -64,7 +72,11 @@
 </details>
 <!-- VERILOG-SECTION:END -->
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/conn-3-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/conn-3-light.svg" />
+  <img alt="" src="./assets/conn-3-dark.svg" width="100%" />
+</picture>
 
 ## Roadmap
 
@@ -74,14 +86,18 @@
   <img alt="Four-stage engineering trajectory from digital logic and Verilog HDL to SystemVerilog/FPGA and VLSI/ASIC research" src="./assets/roadmap-dark.svg" width="100%" />
 </picture>
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/conn-4-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/conn-4-light.svg" />
+  <img alt="" src="./assets/conn-4-dark.svg" width="100%" />
+</picture>
 
 <div align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
-  <img alt="Interested in working together? Open to undergraduate research, RTL/hardware internships, open-source digital design, and VLSI mentorship — Md. Anas Ahmad Nirob, ECE, KUET" src="./assets/footer-dark.svg" width="100%" />
+  <img alt="Connect I/O block diagram: COLLAB.HUB connected via routed buses to Verilog-HDL, Portfolio, LinkedIn, and Email" src="./assets/footer-dark.svg" width="100%" />
 </picture>
 
 <br />
