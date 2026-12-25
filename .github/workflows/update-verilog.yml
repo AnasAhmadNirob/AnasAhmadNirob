@@ -1,0 +1,47 @@
+name: Sync Verilog HDL Profile
+
+on:
+  schedule:
+    # Automatically checks for updates in Verilog-HDL-Initial-Stage every 6 hours
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+  repository_dispatch:
+    # Optional: instant update when Verilog-HDL-Initial-Stage dispatches verilog-updated
+    types: [verilog-updated]
+  push:
+    branches: [main]
+    paths:
+      - "scripts/update_verilog_profile.py"
+      - ".github/workflows/update-verilog.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout profile repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Regenerate Verilog stats, SVGs, and README section
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/update_verilog_profile.py
+
+      - name: Commit & push only if changes were detected
+        run: |
+          if git diff --quiet; then
+            echo "No changes detected — profile is already up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md assets/*.svg
+          git commit -m "chore: auto-sync Verilog HDL stats and SVGs"
+          git push

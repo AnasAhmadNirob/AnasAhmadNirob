@@ -1,0 +1,578 @@
+#!/usr/bin/env python3
+"""Sync GitHub profile README and dual-theme SVGs with Verilog-HDL-Initial-Stage.
+
+Pure Python standard library (no external dependencies). Fetches the live tree
+and latest commit metadata from GitHub's REST API, categorizes every Verilog
+design/testbench pair, regenerates the dark/light coverage-map SVGs, updates
+counts in the header/roadmap SVGs, and refreshes marked sections in README.md.
+"""
+
+from __future__ import annotations
+
+import argparse
+import html
+import json
+import os
+import re
+import sys
+import urllib.error
+import urllib.parse
+import urllib.request
+from collections import defaultdict
+from pathlib import Path
+
+OWNER = "AnasAhmadNirob"
+REPO = "Verilog-HDL-Initial-Stage"
+BRANCH = "main"
+API_BASE = f"https://api.github.com/repos/{OWNER}/{REPO}"
+REPO_URL = f"https://github.com/{OWNER}/{REPO}"
+
+ROOT = Path(__file__).resolve().parent.parent
+ASSETS = ROOT / "assets"
+README = ROOT / "README.md"
+
+TB_PATTERN = re.compile(r"(tb|test|testbench)\.(s?v)$", re.IGNORECASE)
+HDL_EXTS = (".v", ".sv")
+
+# Category metadata (order breaks ties when counts are equal)
+CATEGORIES = [
+    {
+        "id": "seq",
+        "title": "Sequential Storage & Shift Regs",
+        "short": "SEQ & SHIFT",
+        "dark": {"bar": "#2DD4BF", "bar_text": "#082422", "accent": "#2DD4BF", "card": "#111720", "border": "#223042", "body": "#9BA9BC"},
+        "light": {"bar": "#0F766E", "bar_text": "#FFFFFF", "accent": "#0F766E", "card": "#FFFDFA", "border": "#D7CEBD", "body": "#334155"},
+    },
+    {
+        "id": "counter",
+        "title": "Digital Counters",
+        "short": "COUNTERS",
+        "dark": {"bar": "#E5A93C", "bar_text": "#241804", "accent": "#E5A93C", "card": "#111720", "border": "#223042", "body": "#9BA9BC"},
+        "light": {"bar": "#B45309", "bar_text": "#FFFFFF", "accent": "#B45309", "card": "#FFFDFA", "border": "#D7CEBD", "body": "#334155"},
+    },
+    {
+        "id": "comb",
+        "title": "Combinational Logic & Routing",
+        "short": "COMB",
+        "dark": {"bar": "#60A5FA", "bar_text": "#0A1F38", "accent": "#60A5FA", "card": "#111720", "border": "#223042", "body": "#9BA9BC"},
+        "light": {"bar": "#1D4ED8", "bar_text": "#FFFFFF", "accent": "#1D4ED8", "card": "#FFFDFA", "border": "#D7CEBD", "body": "#334155"},
+    },
+    {
+        "id": "arith",
+        "title": "Arithmetic & Data Manipulation",
+        "short": "ARITH",
+        "dark": {"bar": "#34D399", "bar_text": "#06261B", "accent": "#34D399", "card": "#111720", "border": "#223042", "body": "#9BA9BC"},
+        "light": {"bar": "#047857", "bar_text": "#FFFFFF", "accent": "#047857", "card": "#FFFDFA", "border": "#D7CEBD", "body": "#334155"},
+    },
+    {
+        "id": "code",
+        "title": "Code, Display & Error Checking",
+        "short": "CODE",
+        "dark": {"bar": "#F472B6", "bar_text": "#320A20", "accent": "#F472B6", "card": "#111720", "border": "#223042", "body": "#9BA9BC"},
+        "light": {"bar": "#BE185D", "bar_text": "#FFFFFF", "accent": "#BE185D", "card": "#FFFDFA", "border": "#D7CEBD", "body": "#334155"},
+    },
+    {
+        "id": "fsm",
+        "title": "Finite State Machines",
+        "short": "FSM",
+        "dark": {"bar": "#A78BFA", "bar_text": "#1D123A", "accent": "#A78BFA", "card": "#151226", "border": "#3D3163", "body": "#B6C0D2"},
+        "light": {"bar": "#6D28D9", "bar_text": "#FFFFFF", "accent": "#6D28D9", "card": "#F5F1FD", "border": "#CFC2EC", "body": "#334155"},
+    },
+]
+
+# Known friendly labels for existing modules (new folders fall back cleanly)
+CLEAN_LABELS = {
+    "101 Detector Mealy": ("101 Sequence Detector", "Mealy FSM"),
+    "Moor Sequence Detector 101 (Overlapping)": ("101 Sequence Detector", "Moore FSM (Overlapping)"),
+    "1011 Moore detector (Non overlapping)": ("1011 Sequence Detector", "Moore FSM"),
+    "Rising Edge Detector": ("Rising Edge Detector", "Mealy FSM"),
+    "Traffic Light": ("Traffic Light Controller", "Moore FSM"),
+    "Toggle FSM": ("Toggle FSM", "Moore FSM"),
+}
+
+SHORT_LABELS = {
+    "8Bit ALU": "8-bit ALU",
+    "CLA Logic": "4-bit CLA",
+    "Ripple Carry Adder using full adder": "Ripple Adder",
+    "BCD adder": "BCD Adder",
+    "Substraction 2s Complement 8bit": "8b 2's Comp Sub",
+    "Barrel Shifter 8 bit": "8-bit Barrel Shifters",
+    "Universal Shift Register 8bit": "8-bit Universal Shift Reg",
+    "8bit LFSR": "8-bit LFSR",
+    "Mod_N Counter": "Mod-N Counter",
+    "BCD to SEVEN Seg": "BCD to 7-Segment",
+}
+
+DEFAULT_LINES = {
+    "seq": ("SR Latch · D, JK, SR, T Flip-Flops", "SISO/SIPO/PISO/PIPO · 8b USR · LFSR"),
+    "counter": ("Sync & Async Up/Down · Up-Down", "Ripple · Ring · Johnson · Mod-N"),
+    "comb": ("NAND/NOR/NOT/XNOR · 3b/4b Bus Gates", "4x1 MUX · 1x4 DEMUX · 2x4 DEC · 4x2 ENC"),
+    "arith": ("8-bit ALU · 4-bit CLA · Ripple Adder", "BCD Adder · 8b 2's Comp · Barrel L/R"),
+    "code": ("BCD to 7-Seg · Binary ↔ Gray", "Even & Odd Parity Gen / Checker"),
+    "fsm": ("101 Mealy · 101 & 1011 Moore", "Rising Edge · Toggle · Traffic Light"),
+}
+
+KEY_ORDER = [
+    "8Bit ALU",
+    "CLA Logic",
+    "Universal Shift Register 8bit",
+    "8bit LFSR",
+    "Barrel Shifter 8 bit",
+    "Mod_N Counter",
+    "BCD adder",
+    "BCD to SEVEN Seg",
+]
+
+
+def gh_get(url: str) -> dict | list:
+    headers = {
+        "User-Agent": "AnasAhmadNirob-Profile-Sync",
+        "Accept": "application/vnd.github+json",
+    }
+    token = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
+    if token:
+        headers["Authorization"] = f"Bearer {token}"
+    req = urllib.request.Request(url, headers=headers)
+    with urllib.request.urlopen(req, timeout=20) as resp:
+        return json.loads(resp.read().decode("utf-8"))
+
+
+def gh_quote(path: str) -> str:
+    return "/".join(urllib.parse.quote(seg, safe="") for seg in path.split("/"))
+
+
+def classify_path(rel_path: str) -> str:
+    p = rel_path.lower()
+    if any(k in p for k in ("fsm", "detector", "mealy", "moore", "moor", "traffic", "edge detector", "rising edge", "falling edge", "sequence")):
+        return "fsm"
+    if any(k in p for k in ("counter", "mod_n", "mod-n", "ripple counter", "ring", "jhonson", "johnson")):
+        return "counter"
+    if any(k in p for k in ("alu", "adder", "cla", "substract", "subtract", "barrel", "mult", "div", "mac")):
+        return "arith"
+    if any(k in p for k in ("flip flop", "latch", "shift", "lfsr", "register", "siso", "sipo", "piso", "pipo", "fifo", "ram", "rom", "memory")):
+        return "seq"
+    if any(k in p for k in ("bcd to", "seven seg", "7-seg", "7seg", "gray", "gary", "parity", "hamming", "crc", "display")):
+        return "code"
+    return "comb"
+
+
+def clean_module_name(folder: str) -> str:
+    if folder in SHORT_LABELS:
+        return SHORT_LABELS[folder]
+    name = folder.replace("_", " ").strip()
+    name = name.replace("Moor ", "Moore ").replace("Jhonson", "Johnson")
+    name = name.replace("Asynchonous", "Asynchronous").replace("Substraction", "Subtraction")
+    name = name.replace("Gary", "Gray")
+    return re.sub(r"\s+", " ", name)
+
+
+def shorten(text: str, limit: int = 38) -> str:
+    if len(text) <= limit:
+        return text
+    return text[: limit - 1].rstrip() + "…"
+
+
+def wrap_two_lines(items: list[str], max_chars: int = 39) -> tuple[str, str]:
+    line1, line2 = [], []
+    cur = 0
+    for item in items:
+        sep = 3 if line1 else 0
+        if not line2 and cur + sep + len(item) <= max_chars:
+            line1.append(item)
+            cur += sep + len(item)
+        else:
+            sep2 = 3 if line2 else 0
+            if sum(len(x) for x in line2) + max(0, len(line2) - 1) * 3 + sep2 + len(item) <= max_chars:
+                line2.append(item)
+            else:
+                if line2:
+                    line2[-1] = shorten(line2[-1], max_chars)
+                break
+    l1 = " · ".join(line1) if line1 else shorten(items[0], max_chars)
+    l2 = " · ".join(line2) if line2 else ""
+    return l1, l2
+
+
+def analyze_tree(tree: list[dict]) -> dict:
+    blobs = [e for e in tree if e.get("type") == "blob"]
+    top_dirs = sorted({e["path"].split("/")[0] for e in tree if e.get("type") == "tree" and "/" not in e["path"]})
+
+    hdl_files = [b["path"] for b in blobs if b["path"].lower().endswith(HDL_EXTS)]
+    png_files = [b["path"] for b in blobs if b["path"].lower().endswith(".png")]
+
+    designs = []
+    testbenches = []
+    for path in hdl_files:
+        fname = path.rsplit("/", 1)[-1]
+        if TB_PATTERN.search(fname):
+            testbenches.append(path)
+        else:
+            designs.append(path)
+
+    # Pair count per category based on design files (fallback to all HDL // 2 if needed)
+    cat_counts: dict[str, int] = defaultdict(int)
+    cat_top_folders: dict[str, set[str]] = defaultdict(set)
+    for path in designs:
+        cid = classify_path(path)
+        cat_counts[cid] += 1
+        cat_top_folders[cid].add(path.split("/")[0])
+
+    total_designs = len(designs)
+    total_tbs = len(testbenches)
+    total_pairs = min(total_designs, total_tbs) if total_tbs else total_designs
+    total_hdl = len(hdl_files)
+    total_pngs = len(png_files)
+
+    # Detect FSM folders dynamically (any top-level folder classified as 'fsm')
+    fsm_folders = sorted(cat_top_folders["fsm"])
+    fsms = []
+    for folder in fsm_folders:
+        prefix = folder + "/"
+        f_hdl = sorted(p for p in hdl_files if p.startswith(prefix))
+        f_png = sorted(p for p in png_files if p.startswith(prefix))
+        rtl = next((p for p in f_hdl if not TB_PATTERN.search(p.rsplit("/", 1)[-1])), None)
+        tb = next((p for p in f_hdl if TB_PATTERN.search(p.rsplit("/", 1)[-1])), None)
+        diagram = next((p for p in f_png if "state" in p.lower() or "diagram" in p.lower() or "designer" in p.lower()), None)
+        wave = next((p for p in f_png if "wave" in p.lower() or "sim" in p.lower()), None)
+
+        if folder in CLEAN_LABELS:
+            name, kind = CLEAN_LABELS[folder]
+        else:
+            name = clean_module_name(folder)
+            low = folder.lower()
+            kind = "Mealy FSM" if "mealy" in low else ("Moore FSM" if ("moore" in low or "moor" in low) else "FSM")
+
+        fsms.append({"folder": folder, "name": name, "kind": kind, "rtl": rtl, "tb": tb, "diagram": diagram, "wave": wave})
+
+    # Key non-FSM modules (known featured order first, then any newly added folders!)
+    non_fsm_dirs = [d for d in top_dirs if d not in fsm_folders]
+    featured = [d for d in KEY_ORDER if d in non_fsm_dirs]
+    extras = [
+        d for d in non_fsm_dirs
+        if d not in KEY_ORDER
+        and any(p.startswith(d + "/") for p in hdl_files)
+        and classify_path(d) in ("fsm", "arith", "seq", "counter")
+    ]
+    # Append newly added folders beyond the original repository set
+    original_known = {
+        "2x4 Decoder", "3_bit bus_and_gate", "4_bit bus_or_gate", "4x1 MUX", "4x2 Encoder",
+        "8Bit ALU", "8bit LFSR", "BCD adder", "BCD to SEVEN Seg",
+        "Binary To Gray And Gary to Binary Converter", "Barrel Shifter 8 bit", "CLA Logic",
+        "Counter", "demux 1x4", "Flip Flop(s)", "Mod_N Counter",
+        "NAND,NOR,NOT,XNOR gate", "Parity Generator & Checker",
+        "Ripple Carry Adder using full adder", "SISO,PISO,SISO,PIPO Shift Register",
+        "Substraction 2s Complement 8bit", "Universal Shift Register 8bit", "xorgate3bit bus",
+    }
+    new_dirs = [d for d in extras if d not in original_known]
+    key_modules = featured + new_dirs[:6]
+
+    # Build card descriptions: keep curated lines when folder count matches original,
+    # otherwise dynamically append newly discovered module names!
+    card_lines: dict[str, tuple[str, str]] = {}
+    for cat in CATEGORIES:
+        cid = cat["id"]
+        folders = sorted(cat_top_folders[cid])
+        new_in_cat = [clean_module_name(f) for f in folders if f not in original_known and f not in CLEAN_LABELS]
+        if cid in DEFAULT_LINES and not new_in_cat:
+            card_lines[cid] = DEFAULT_LINES[cid]
+        elif cid in DEFAULT_LINES and new_in_cat:
+            l1, l2 = DEFAULT_LINES[cid]
+            extra_str = ", ".join(new_in_cat[:2])
+            if len(new_in_cat) > 2:
+                extra_str += f" +{len(new_in_cat) - 2}"
+            card_lines[cid] = (l1, shorten(f"{l2} · +{extra_str}", 40))
+        else:
+            card_lines[cid] = wrap_two_lines([clean_module_name(f) for f in folders])
+
+    # File extension summary (.v vs .sv)
+    sv_count = sum(1 for p in hdl_files if p.lower().endswith(".sv"))
+    ext_label = ".v/.sv" if sv_count else ".v"
+
+    return {
+        "pairs": total_pairs,
+        "designs": total_designs,
+        "testbenches": total_tbs,
+        "total_hdl": total_hdl,
+        "ext_label": ext_label,
+        "top_dirs": len(top_dirs),
+        "total_pngs": total_pngs,
+        "cat_counts": dict(cat_counts),
+        "fsms": fsms,
+        "fsm_count": len(fsms),
+        "fsm_png_count": sum(1 for p in png_files if p.split("/")[0] in fsm_folders),
+        "key_modules": key_modules,
+        "card_lines": card_lines,
+        "new_dirs": sorted(new_dirs),
+    }
+
+
+def allocate_bar_widths(ordered_cats: list[dict], counts: dict[str, int], total_width: int = 1096, min_w: int = 72) -> list[int]:
+    total = max(1, sum(counts.get(c["id"], 0) for c in ordered_cats))
+    active = [c for c in ordered_cats if counts.get(c["id"], 0) > 0]
+    if not active:
+        return [0] * len(ordered_cats)
+
+    raw = [total_width * counts[c["id"]] / total for c in active]
+    widths = [max(min_w, int(round(w))) for w in raw]
+    # Rebalance rounding/min-width delta onto the largest segments
+    diff = total_width - sum(widths)
+    order = sorted(range(len(widths)), key=lambda i: widths[i], reverse=True)
+    idx = 0
+    while diff != 0:
+        i = order[idx % len(order)]
+        if diff > 0:
+            widths[i] += 1
+            diff -= 1
+        elif widths[i] > min_w:
+            widths[i] -= 1
+            diff += 1
+        idx += 1
+
+    out = []
+    ai = 0
+    for c in ordered_cats:
+        if counts.get(c["id"], 0) > 0:
+            out.append(widths[ai])
+            ai += 1
+        else:
+            out.append(0)
+    return out
+
+
+def render_verilog_map_svg(stats: dict, theme: str, updated_date: str, license_name: str) -> str:
+    is_dark = theme == "dark"
+    bg = "#0B0F14" if is_dark else "#FBF9F4"
+    stroke = "#263344" if is_dark else "#C6BBA6"
+    rule = "#1E2A3A" if is_dark else "#E0D8C8"
+    kicker = "#2DD4BF" if is_dark else "#0F766E"
+    header_right = "#9BA9BC" if is_dark else "#475569"
+    title_col = "#EEF2F7" if is_dark else "#141B24"
+    footer_muted = "#8C9DB5" if is_dark else "#475569"
+    wf_main = "#E2E8F0" if is_dark else "#141B24"
+    wf_teal = "#2DD4BF" if is_dark else "#0F766E"
+    wf_amber = "#E5A93C" if is_dark else "#B45309"
+    wf_violet = "#A78BFA" if is_dark else "#6D28D9"
+    png_badge = "#C4B5FD" if is_dark else "#6D28D9"
+
+    counts = stats["cat_counts"]
+    total = max(1, sum(counts.get(c["id"], 0) for c in CATEGORIES))
+    # Sort descending by count, preserving natural order on ties
+    ordered = sorted(CATEGORIES, key=lambda c: (-counts.get(c["id"], 0), CATEGORIES.index(c)))
+    active = [c for c in ordered if counts.get(c["id"], 0) > 0]
+    gap = 4
+    usable = 1116 - gap * max(0, len(active) - 1)
+    widths = allocate_bar_widths(ordered, counts, total_width=usable, min_w=88)
+
+    bar_parts = []
+    x = 0
+    for c, w in zip(ordered, widths):
+        if w <= 0:
+            continue
+        cnt = counts.get(c["id"], 0)
+        pct = round(100 * cnt / total)
+        pal = c[theme]
+        label = f"{cnt} · {c['short']} ({pct}%)" if w >= 128 else f"{cnt} · {c['short']}"
+        bar_parts.append(
+            f'    <rect x="{x}" y="0" width="{w}" height="40" rx="6" fill="{pal["bar"]}"/>\n'
+            f'    <text x="{x + w / 2:.1f}" y="25" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="700" fill="{pal["bar_text"]}">{html.escape(label)}</text>'
+        )
+        x += w + gap
+
+    card_parts = []
+    positions = [(0, 132), (379, 132), (758, 132), (0, 238), (379, 238), (758, 238)]
+    for c, (cx, cy) in zip(ordered, positions):
+        pal = c[theme]
+        cnt = counts.get(c["id"], 0)
+        l1, l2 = stats["card_lines"][c["id"]]
+        title_svg = html.escape(c["title"])
+        if c["id"] == "fsm" and stats["fsm_png_count"] > 0:
+            title_svg += (
+                f'  <tspan font-size="12" fill="{png_badge}" '
+                f'font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">'
+                f'+{stats["fsm_png_count"]} PNGs</tspan>'
+            )
+        card_parts.append(
+            f'  <g transform="translate({42 + cx}, {cy})">\n'
+            f'    <rect x="0" y="0" width="358" height="94" rx="9" fill="{pal["card"]}" stroke="{pal["border"]}" stroke-width="1"/>\n'
+            f'    <rect x="0" y="0" width="4" height="94" rx="2" fill="{pal["accent"]}"/>\n'
+            f'    <text x="18" y="29" font-family="system-ui, -apple-system, \'Segoe UI\', sans-serif" font-size="15.5" font-weight="600" fill="{title_col}">{title_svg}</text>\n'
+            f'    <text x="342" y="29" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14.5" font-weight="700" fill="{pal["accent"]}">{cnt}</text>\n'
+            f'    <text x="18" y="55" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.8" fill="{pal["body"]}">{html.escape(l1)}</text>\n'
+            f'    <text x="18" y="75" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.8" fill="{pal["body"]}">{html.escape(l2)}</text>\n'
+            f'  </g>'
+        )
+
+    right_summary = f'{stats["pairs"]} DESIGN + TB PAIRS · {stats["total_hdl"]} {stats["ext_label"]} FILES · {stats["total_pngs"]} PNGs'
+    footer_right = f'{license_name.upper()} · {stats["top_dirs"]} DIRS · SYNCED {updated_date}'
+
+    return (
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="376" viewBox="0 0 1200 376" role="img" aria-labelledby="title desc">\n'
+        f'  <title id="title">Verilog-HDL-Initial-Stage Architecture Coverage Map</title>\n'
+        f'  <desc id="desc">Auto-synced proportional breakdown of {stats["pairs"]} Verilog HDL design and testbench pairs ({stats["total_hdl"]} {stats["ext_label"]} files and {stats["total_pngs"]} PNGs) across 6 digital design categories.</desc>\n\n'
+        f'  <rect x="14" y="10" width="1172" height="356" rx="14" fill="{bg}" stroke="{stroke}" stroke-width="1.4"/>\n\n'
+        f'  <text x="42" y="45" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="600" letter-spacing="1.2" fill="{kicker}">VERILOG-HDL-INITIAL-STAGE // LIVE RTL MAP</text>\n'
+        f'  <text x="1158" y="45" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" letter-spacing="0.8" fill="{header_right}">{html.escape(right_summary)}</text>\n'
+        f'  <line x1="42" y1="60" x2="1158" y2="60" stroke="{rule}" stroke-width="1"/>\n\n'
+        f'  <g transform="translate(42, 76)">\n' + "\n\n".join(bar_parts) + "\n  </g>\n\n"
+        + "\n\n".join(card_parts) + "\n\n"
+        f'  <text x="42" y="352" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="0.4" fill="{footer_muted}">WORKFLOW:  <tspan fill="{wf_main}">RTL ({stats["ext_label"]})</tspan>  →  <tspan fill="{wf_teal}">iverilog</tspan>  →  <tspan fill="{wf_main}">vvp / $dumpvars (.vcd)</tspan>  →  <tspan fill="{wf_amber}">GTKWave</tspan>  +  <tspan fill="{wf_violet}">State Diagrams</tspan></text>\n'
+        f'  <text x="1158" y="352" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="{footer_muted}">{html.escape(footer_right)}</text>\n'
+        f'</svg>\n'
+    )
+
+
+def update_companion_svgs(stats: dict) -> None:
+    p = stats["pairs"]
+    h = stats["total_hdl"]
+    f = stats["fsm_count"]
+    ext = stats["ext_label"]
+
+    for name in ("header-dark.svg", "header-light.svg"):
+        path = ASSETS / name
+        if not path.exists():
+            continue
+        text = path.read_text(encoding="utf-8")
+        text = re.sub(r">\d+ MODULES<", f">{p} MODULES<", text)
+        text = re.sub(r">FSM · \d+<", f">FSM · {f}<", text)
+        text = re.sub(r">\d+ RTL \+ TB Pairs<", f">{p} RTL + TB Pairs<", text)
+        text = re.sub(r">\d+ (?:\.v|\.v/\.sv) Files<", f">{h} {ext} Files<", text)
+        text = re.sub(r">\d+ Verified FSMs<", f">{f} Verified FSMs<", text)
+        path.write_text(text, encoding="utf-8")
+
+    for name in ("roadmap-dark.svg", "roadmap-light.svg"):
+        path = ASSETS / name
+        if not path.exists():
+            continue
+        text = path.read_text(encoding="utf-8")
+        text = re.sub(r">\d+ RTL \+ TB pairs · \d+ FSMs<", f">{p} RTL + TB pairs · {f} FSMs<", text)
+        path.write_text(text, encoding="utf-8")
+
+
+def replace_block(text: str, name: str, content: str) -> str:
+    start = f"<!-- {name}:START -->"
+    end = f"<!-- {name}:END -->"
+    pattern = re.compile(re.escape(start) + r".*?" + re.escape(end), re.DOTALL)
+    replacement = f"{start}\n{content}\n{end}"
+    if pattern.search(text):
+        return pattern.sub(replacement, text, count=1)
+    return text
+
+
+def build_verilog_section(stats: dict, updated_date: str, license_name: str) -> str:
+    fsm_rows = []
+    for item in stats["fsms"]:
+        links = []
+        if item["rtl"]:
+            links.append(f'[RTL]({REPO_URL}/blob/{BRANCH}/{gh_quote(item["rtl"])})')
+        if item["tb"]:
+            links.append(f'[TB]({REPO_URL}/blob/{BRANCH}/{gh_quote(item["tb"])})')
+        if item["diagram"]:
+            links.append(f'[Diagram]({REPO_URL}/blob/{BRANCH}/{gh_quote(item["diagram"])})')
+        if item["wave"]:
+            links.append(f'[Wave]({REPO_URL}/blob/{BRANCH}/{gh_quote(item["wave"])})')
+        fsm_rows.append(f'| {item["name"]} | {item["kind"]} | {" · ".join(links)} |')
+
+    key_links = " · ".join(
+        f'[{clean_module_name(d)}]({REPO_URL}/tree/{BRANCH}/{gh_quote(d)})'
+        for d in stats["key_modules"]
+    )
+
+    ext = stats["ext_label"]
+    return "\n".join([
+        f'My main hardware repository, [**{REPO}**]({REPO_URL}), contains **{stats["pairs"]} paired design & testbench modules** ({stats["total_hdl"]} `{ext}` files) simulated with **Icarus Verilog** and **GTKWave** ({license_name}) — *auto-synced from the repo on `{updated_date}`*.',
+        "",
+        '<picture>',
+        '  <source media="(prefers-color-scheme: dark)" srcset="./assets/verilog-map-dark.svg" />',
+        '  <source media="(prefers-color-scheme: light)" srcset="./assets/verilog-map-light.svg" />',
+        f'  <img alt="Auto-synced architecture coverage map of {stats["pairs"]} Verilog HDL design and testbench pairs across 6 categories" src="./assets/verilog-map-dark.svg" width="100%" />',
+        '</picture>',
+        "",
+        '**Design style:** Clean two-always-block FSMs, parameterized state encoding, async reset, latch-safe defaults, and VCD waveform testbenches.',
+        "",
+        '<details>',
+        f'<summary><strong>Browse All {stats["fsm_count"]} Verified FSMs &amp; Key RTL Modules</strong></summary>',
+        "",
+        '| Module | Type | Links |',
+        '| :--- | :--- | :--- |',
+        *fsm_rows,
+        "",
+        f'**More Key Modules:** {key_links}',
+        "",
+        '</details>',
+    ])
+
+
+def update_readme(stats: dict, updated_date: str, license_name: str) -> None:
+    text = README.read_text(encoding="utf-8")
+    ext_badge = urllib.parse.quote(stats["ext_label"], safe="")
+    badge = (
+        f'[![Verilog Library](https://img.shields.io/badge/Verilog_HDL-'
+        f'{stats["pairs"]}_Pairs_%7C_{stats["total_hdl"]}_{ext_badge}_Files-B45309'
+        f'?style=flat-square&logo=github&logoColor=white)]({REPO_URL})'
+    )
+    highlights = (
+        f'| **Highlights** | {stats["pairs"]} Verilog pairs ({stats["total_hdl"]} `{stats["ext_label"]}` files) · '
+        f'{stats["fsm_count"]} FSMs with waveforms · 3 hardware designs |'
+    )
+    text = replace_block(text, "VERILOG-BADGE", badge)
+    # Replace the Highlights table row in place (keeps GFM table unbroken — no HTML comments mid-table)
+    text = re.sub(r"^\| \*\*Highlights\*\* \|.*\|$", highlights, text, count=1, flags=re.MULTILINE)
+    text = replace_block(text, "VERILOG-SECTION", build_verilog_section(stats, updated_date, license_name))
+    README.write_text(text, encoding="utf-8")
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--tree-json", type=Path, help="Optional local Git tree JSON for offline testing")
+    parser.add_argument("--updated-date", default=None, help="Override YYYY-MM-DD date when using --tree-json")
+    parser.add_argument("--dry-run", action="store_true", help="Print computed stats without modifying files")
+    args = parser.parse_args()
+
+    if args.tree_json:
+        raw = args.tree_json.read_text(encoding="utf-8")
+        tree_data = json.loads(raw[raw.index("{"):])
+        updated_date = args.updated_date or "2026-12-24"
+        license_name = "MIT License"
+    else:
+        try:
+            tree_data = gh_get(f"{API_BASE}/git/trees/{BRANCH}?recursive=1")
+            repo_meta = gh_get(API_BASE)
+            commits = gh_get(f"{API_BASE}/commits?sha={BRANCH}&per_page=1")
+        except urllib.error.URLError as exc:
+            print(f"ERROR: GitHub API request failed: {exc}", file=sys.stderr)
+            return 1
+        updated_date = commits[0]["commit"]["committer"]["date"][:10] if commits else "unknown"
+        lic = repo_meta.get("license") or {}
+        license_name = lic.get("name") or "MIT License"
+
+    stats = analyze_tree(tree_data["tree"])
+    print(json.dumps({
+        "pairs": stats["pairs"],
+        "designs": stats["designs"],
+        "testbenches": stats["testbenches"],
+        "total_hdl": stats["total_hdl"],
+        "top_dirs": stats["top_dirs"],
+        "total_pngs": stats["total_pngs"],
+        "fsm_count": stats["fsm_count"],
+        "cat_counts": stats["cat_counts"],
+        "updated_date": updated_date,
+        "license": license_name,
+    }, indent=2))
+
+    if args.dry_run:
+        return 0
+
+    (ASSETS / "verilog-map-dark.svg").write_text(
+        render_verilog_map_svg(stats, "dark", updated_date, license_name), encoding="utf-8"
+    )
+    (ASSETS / "verilog-map-light.svg").write_text(
+        render_verilog_map_svg(stats, "light", updated_date, license_name), encoding="utf-8"
+    )
+    update_companion_svgs(stats)
+    update_readme(stats, updated_date, license_name)
+    print("Updated README.md and all 6 SVGs cleanly.")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
