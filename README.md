@@ -72,10 +72,16 @@ My main hardware repository, [**Verilog-HDL-Initial-Stage**](https://github.com/
 
 <div align="center">
 
-**Let's connect for research, RTL/hardware internships, or collaboration.**
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
+  <img alt="Let's connect for research, RTL/hardware internships, or collaboration — Md. Anas Ahmad Nirob, Dept. of ECE, KUET" src="./assets/footer-dark.svg" width="100%" />
+</picture>
 
-[Verilog Library](https://github.com/AnasAhmadNirob/Verilog-HDL-Initial-Stage) · [LinkedIn](https://www.linkedin.com/in/anasahmadnirob/) · [Email](mailto:anasahmadnirob21@gmail.com)
+<br />
 
-<sub>Md. Anas Ahmad Nirob · Dept. of ECE, KUET · Khulna, Bangladesh</sub>
+[![Verilog Library](https://img.shields.io/badge/Verilog_Library-Explore_RTL-0F766E?style=flat-square&labelColor=111720&logo=github&logoColor=2DD4BF)](https://github.com/AnasAhmadNirob/Verilog-HDL-Initial-Stage)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-1D4ED8?style=flat-square&labelColor=111720&logo=linkedin&logoColor=60A5FA)](https://www.linkedin.com/in/anasahmadnirob/)
+[![Email](https://img.shields.io/badge/Email-anasahmadnirob21%40gmail.com-B45309?style=flat-square&labelColor=111720&logo=gmail&logoColor=E5A93C)](mailto:anasahmadnirob21@gmail.com)
 
 </div>
