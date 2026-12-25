@@ -92,16 +92,16 @@
   <img alt="" src="./assets/conn-4-dark.svg" width="100%" />
 </picture>
 
+## Connections
+
 <div align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
-  <img alt="Connect I/O block diagram: COLLAB.HUB connected via routed buses to Verilog-HDL, Portfolio, LinkedIn, and Email" src="./assets/footer-dark.svg" width="100%" />
+  <img alt="COLLAB.HUB routing four signal buses down to clickable Verilog-HDL, Portfolio, LinkedIn, and Email blocks" src="./assets/footer-dark.svg" width="100%" />
 </picture>
 
-<br />
-
-[![Verilog](https://img.shields.io/badge/Verilog-48-0F766E?style=flat-square&labelColor=111720&logo=github&logoColor=2DD4BF)](https://github.com/AnasAhmadNirob/Verilog-HDL-Initial-Stage) [![Portfolio](https://img.shields.io/badge/Portfolio-1E293B?style=flat-square&logo=googlechrome&logoColor=5EEAD4)](https://anasahmadnirob.github.io) [![LinkedIn](https://img.shields.io/badge/LinkedIn-1D4ED8?style=flat-square)](https://www.linkedin.com/in/anasahmadnirob/) [![Email](https://img.shields.io/badge/Email-B45309?style=flat-square&logo=gmail&logoColor=white)](mailto:anasahmadnirob21@gmail.com)
+<a href="https://github.com/AnasAhmadNirob/Verilog-HDL-Initial-Stage"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-verilog-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/link-verilog-light.svg" /><img alt="Verilog-HDL — 48 Modules · 96 .v" src="./assets/link-verilog-dark.svg" width="24%" /></picture></a><a href="https://anasahmadnirob.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-portfolio-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/link-portfolio-light.svg" /><img alt="Portfolio — anasahmadnirob.github.io" src="./assets/link-portfolio-dark.svg" width="24%" /></picture></a><a href="https://www.linkedin.com/in/anasahmadnirob/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-linkedin-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/link-linkedin-light.svg" /><img alt="LinkedIn — /in/anasahmadnirob" src="./assets/link-linkedin-dark.svg" width="24%" /></picture></a><a href="mailto:anasahmadnirob21@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-email-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/link-email-light.svg" /><img alt="Email — anasahmadnirob21@gmail.com" src="./assets/link-email-dark.svg" width="24%" /></picture></a>
 
 </div>

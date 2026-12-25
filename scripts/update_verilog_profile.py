@@ -501,7 +501,7 @@ def update_companion_svgs(stats: dict) -> None:
         )
         path.write_text(text, encoding="utf-8")
 
-    for name in ("footer-dark.svg", "footer-light.svg"):
+    for name in ("link-verilog-dark.svg", "link-verilog-light.svg"):
         path = ASSETS / name
         if not path.exists():
             continue
