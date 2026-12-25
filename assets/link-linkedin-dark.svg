@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="234" height="92" viewBox="0 0 234 92" role="img" aria-label="Connect on LinkedIn">
-  <rect x="2" y="8" width="230" height="82" rx="10" fill="#111720" stroke="#60A5FA" stroke-width="1.5" stroke-opacity="0.85"/>
-  <rect x="2" y="8" width="230" height="5" rx="2.5" fill="#60A5FA"/>
-  <circle cx="117" cy="8" r="4" fill="#0A0D12" stroke="#60A5FA" stroke-width="2"/>
-  <text x="18" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#93C5FD">03 · NET_LINK</text>
-  <text x="216" y="34" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15" font-weight="700" fill="#93C5FD">↗</text>
-  <text x="18" y="59" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="18.5" font-weight="700" fill="#F8FAFC">LinkedIn</text>
-  <text x="18" y="79" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#CBD5E1">/in/anasahmadnirob</text>
+  <rect x="2" y="8" width="230" height="82" rx="10" fill="#141414" stroke="#D4D4D4" stroke-width="1.5" stroke-opacity="0.85"/>
+  <rect x="2" y="8" width="230" height="5" rx="2.5" fill="#D4D4D4"/>
+  <circle cx="117" cy="8" r="4" fill="#0A0A0A" stroke="#D4D4D4" stroke-width="2"/>
+  <text x="18" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#E5E5E5">03 · NET_LINK</text>
+  <text x="216" y="34" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15" font-weight="700" fill="#E5E5E5">↗</text>
+  <text x="18" y="59" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="18.5" font-weight="700" fill="#FAFAFA">LinkedIn</text>
+  <text x="18" y="79" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#D4D4D4">/in/anasahmadnirob</text>
 </svg>

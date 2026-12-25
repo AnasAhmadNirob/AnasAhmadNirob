@@ -3,44 +3,44 @@
   <desc id="desc">COLLAB.HUB routing four signal buses (RTL_BUS, WEB_IO, NET_LINK, SMTP_TX) down to clickable Verilog-HDL, Portfolio, LinkedIn, and Email blocks.</desc>
   <defs>
     <pattern id="hgrid" width="24" height="24" patternUnits="userSpaceOnUse">
-      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#E2E8F0" stroke-width="1"/>
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#E5E5E5" stroke-width="1"/>
     </pattern>
   </defs>
 
-  <rect x="10" y="6" width="980" height="114" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="10" y="6" width="980" height="114" rx="14" fill="#FFFFFF" stroke="#D4D4D4" stroke-width="1.5"/>
   <rect x="11" y="7" width="978" height="112" rx="13" fill="url(#hgrid)" opacity="0.5"/>
-  <rect x="10" y="6" width="6" height="114" rx="3" fill="#1D4ED8"/>
+  <rect x="10" y="6" width="6" height="114" rx="3" fill="#262626"/>
 
-  <circle cx="44" cy="34" r="4.5" fill="#2563EB"/>
-  <text x="58" y="39" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="1.1" fill="#1D4ED8">COLLAB.HUB // OPEN TO CONNECTIONS</text>
-  <text x="960" y="39" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600" fill="#475569">KUET · ECE · REV 2.2</text>
-  <line x1="36" y1="53" x2="964" y2="53" stroke="#E2E8F0" stroke-width="1.1"/>
+  <circle cx="44" cy="34" r="4.5" fill="#4D4D4D"/>
+  <text x="58" y="39" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="1.1" fill="#262626">COLLAB.HUB // OPEN TO CONNECTIONS</text>
+  <text x="960" y="39" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600" fill="#595959">KUET · ECE · REV 2.2</text>
+  <line x1="36" y1="53" x2="964" y2="53" stroke="#E5E5E5" stroke-width="1.1"/>
 
-  <text x="500" y="88" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="22" font-weight="600" fill="#0F172A">Let’s build together — <tspan fill="#1D4ED8">research</tspan>, <tspan fill="#1E3A8A">RTL / hardware internships</tspan>, &amp; VLSI mentorship.</text>
+  <text x="500" y="88" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="22" font-weight="600" fill="#111111">Let’s build together — <tspan fill="#262626">research</tspan>, <tspan fill="#404040">RTL / hardware internships</tspan>, &amp; VLSI mentorship.</text>
 
   <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700">
-    <circle cx="125" cy="120" r="4.5" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="2"/>
-    <line x1="125" y1="124" x2="125" y2="154" stroke="#1D4ED8" stroke-width="2.2"/>
-    <polygon points="120,151 125,160 130,151" fill="#1D4ED8"/>
-    <rect x="135" y="130" width="66" height="17" rx="4" fill="#EFF6FF"/>
-    <text x="168" y="142" text-anchor="middle" fill="#1D4ED8">RTL_BUS</text>
+    <circle cx="125" cy="120" r="4.5" fill="#FFFFFF" stroke="#262626" stroke-width="2"/>
+    <line x1="125" y1="124" x2="125" y2="154" stroke="#262626" stroke-width="2.2"/>
+    <polygon points="120,151 125,160 130,151" fill="#262626"/>
+    <rect x="135" y="130" width="66" height="17" rx="4" fill="#F2F2F2"/>
+    <text x="168" y="142" text-anchor="middle" fill="#262626">RTL_BUS</text>
 
-    <circle cx="375" cy="120" r="4.5" fill="#FFFFFF" stroke="#334155" stroke-width="2"/>
-    <line x1="375" y1="124" x2="375" y2="154" stroke="#334155" stroke-width="2.2"/>
-    <polygon points="370,151 375,160 380,151" fill="#334155"/>
-    <rect x="385" y="130" width="60" height="17" rx="4" fill="#E2E8F0"/>
-    <text x="415" y="142" text-anchor="middle" fill="#334155">WEB_IO</text>
+    <circle cx="375" cy="120" r="4.5" fill="#FFFFFF" stroke="#404040" stroke-width="2"/>
+    <line x1="375" y1="124" x2="375" y2="154" stroke="#404040" stroke-width="2.2"/>
+    <polygon points="370,151 375,160 380,151" fill="#404040"/>
+    <rect x="385" y="130" width="60" height="17" rx="4" fill="#E5E5E5"/>
+    <text x="415" y="142" text-anchor="middle" fill="#404040">WEB_IO</text>
 
-    <circle cx="625" cy="120" r="4.5" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="2"/>
-    <line x1="625" y1="124" x2="625" y2="154" stroke="#1D4ED8" stroke-width="2.2"/>
-    <polygon points="620,151 625,160 630,151" fill="#1D4ED8"/>
-    <rect x="635" y="130" width="74" height="17" rx="4" fill="#EFF6FF"/>
-    <text x="672" y="142" text-anchor="middle" fill="#1E40AF">NET_LINK</text>
+    <circle cx="625" cy="120" r="4.5" fill="#FFFFFF" stroke="#262626" stroke-width="2"/>
+    <line x1="625" y1="124" x2="625" y2="154" stroke="#262626" stroke-width="2.2"/>
+    <polygon points="620,151 625,160 630,151" fill="#262626"/>
+    <rect x="635" y="130" width="74" height="17" rx="4" fill="#F2F2F2"/>
+    <text x="672" y="142" text-anchor="middle" fill="#333333">NET_LINK</text>
 
-    <circle cx="875" cy="120" r="4.5" fill="#FFFFFF" stroke="#1E3A8A" stroke-width="2"/>
-    <line x1="875" y1="124" x2="875" y2="154" stroke="#1E3A8A" stroke-width="2.2"/>
-    <polygon points="870,151 875,160 880,151" fill="#1E3A8A"/>
-    <rect x="885" y="130" width="66" height="17" rx="4" fill="#EFF6FF"/>
-    <text x="918" y="142" text-anchor="middle" fill="#1E3A8A">SMTP_TX</text>
+    <circle cx="875" cy="120" r="4.5" fill="#FFFFFF" stroke="#404040" stroke-width="2"/>
+    <line x1="875" y1="124" x2="875" y2="154" stroke="#404040" stroke-width="2.2"/>
+    <polygon points="870,151 875,160 880,151" fill="#404040"/>
+    <rect x="885" y="130" width="66" height="17" rx="4" fill="#F2F2F2"/>
+    <text x="918" y="142" text-anchor="middle" fill="#404040">SMTP_TX</text>
   </g>
 </svg>

@@ -3,17 +3,17 @@
   <desc id="desc">I am an undergraduate Electronics and Communication Engineering (ECE) student at Khulna University of Engineering &amp; Technology (KUET), Bangladesh, with a growing passion for semiconductor technology, VLSI design, digital systems, and embedded electronics. My technical interests include digital logic design, Verilog HDL, RTL development, semiconductor devices, analog electronics, and programming. I aspire to pursue advanced studies and build deep expertise in VLSI and semiconductor engineering. My approach: Learn the fundamentals, build practical solutions, and keep exploring what's possible through engineering.</desc>
 
   <!-- Outer Frame -->
-  <rect x="10" y="8" width="980" height="568" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="10" y="8" width="980" height="568" rx="14" fill="#FFFFFF" stroke="#D4D4D4" stroke-width="1.5"/>
 
   <!-- Header Bar -->
-  <text x="36" y="48" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15.5" font-weight="700" letter-spacing="1.1" fill="#1D4ED8">PROFILE // MD. ANAS AHMAD NIROB</text>
-  <text x="964" y="48" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="600" letter-spacing="0.6" fill="#334155">KUET · ECE · BANGLADESH</text>
-  <line x1="36" y1="66" x2="964" y2="66" stroke="#E2E8F0" stroke-width="1.2"/>
+  <text x="36" y="48" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15.5" font-weight="700" letter-spacing="1.1" fill="#262626">PROFILE // MD. ANAS AHMAD NIROB</text>
+  <text x="964" y="48" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="600" letter-spacing="0.6" fill="#404040">KUET · ECE · BANGLADESH</text>
+  <line x1="36" y1="66" x2="964" y2="66" stroke="#E5E5E5" stroke-width="1.2"/>
 
   <!-- Full-Width Justified First-Person Bio (flush x=36..964 matching BANGLADESH) -->
-  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21.6" fill="#1E293B">
-    <text x="36" y="106" textLength="928" lengthAdjust="spacing">I am an undergraduate <tspan fill="#0F172A" font-weight="700">Electronics and Communication Engineering (ECE)</tspan> student at Khulna</text>
-    <text x="36" y="137" textLength="928" lengthAdjust="spacing"><tspan fill="#0F172A" font-weight="700">University of Engineering &amp; Technology (KUET)</tspan>, Bangladesh — with a growing passion for</text>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21.6" fill="#262626">
+    <text x="36" y="106" textLength="928" lengthAdjust="spacing">I am an undergraduate <tspan fill="#111111" font-weight="700">Electronics and Communication Engineering (ECE)</tspan> student at Khulna</text>
+    <text x="36" y="137" textLength="928" lengthAdjust="spacing"><tspan fill="#111111" font-weight="700">University of Engineering &amp; Technology (KUET)</tspan>, Bangladesh — with a growing passion for</text>
     <text x="36" y="168">semiconductor technology, VLSI design, digital systems, and embedded electronics.</text>
 
     <text x="36" y="210" textLength="928" lengthAdjust="spacing">My technical interests cover digital logic design, Verilog HDL, RTL development, semiconductor</text>
@@ -25,34 +25,34 @@
   </g>
 
   <!-- Highlighted Approach Callout -->
-  <rect x="36" y="370" width="928" height="49" rx="9" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="1.1" stroke-opacity="0.35"/>
-  <rect x="36" y="370" width="5" height="49" rx="2.5" fill="#1D4ED8"/>
-  <text x="56" y="401" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="16.2" fill="#0F172A"><tspan fill="#1D4ED8" font-weight="700">My approach:</tspan> Learn the fundamentals, build practical solutions, and keep exploring what’s possible through engineering.</text>
+  <rect x="36" y="370" width="928" height="49" rx="9" fill="#F2F2F2" stroke="#262626" stroke-width="1.1" stroke-opacity="0.35"/>
+  <rect x="36" y="370" width="5" height="49" rx="2.5" fill="#262626"/>
+  <text x="56" y="401" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="16.2" fill="#111111"><tspan fill="#262626" font-weight="700">My approach:</tspan> Learn the fundamentals, build practical solutions, and keep exploring what’s possible through engineering.</text>
 
   <!-- Compact 2 x 3 Overview Grid -->
   <g transform="translate(36, 435)">
-    <rect x="0" y="0" width="454" height="36" rx="7" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
-    <text x="16" y="23.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="700" fill="#1D4ED8">EDU</text>
-    <text x="108" y="23.5" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="16" font-weight="500" fill="#0F172A">B.Sc. in ECE · KUET (2.2 · 2025–Present)</text>
+    <rect x="0" y="0" width="454" height="36" rx="7" fill="#FFFFFF" stroke="#D4D4D4" stroke-width="1.2"/>
+    <text x="16" y="23.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="700" fill="#262626">EDU</text>
+    <text x="108" y="23.5" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="16" font-weight="500" fill="#111111">B.Sc. in ECE · KUET (2.2 · 2025–Present)</text>
 
-    <rect x="474" y="0" width="454" height="36" rx="7" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
-    <text x="490" y="23.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="700" fill="#1E3A8A">FOCUS</text>
-    <text x="582" y="23.5" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="16" font-weight="500" fill="#0F172A">RTL · Verilog HDL · Digital IC / VLSI</text>
+    <rect x="474" y="0" width="454" height="36" rx="7" fill="#FFFFFF" stroke="#D4D4D4" stroke-width="1.2"/>
+    <text x="490" y="23.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="700" fill="#404040">FOCUS</text>
+    <text x="582" y="23.5" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="16" font-weight="500" fill="#111111">RTL · Verilog HDL · Digital IC / VLSI</text>
 
-    <rect x="0" y="46" width="454" height="36" rx="7" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
-    <text x="16" y="69.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="700" fill="#1D4ED8">VERILOG</text>
-    <text x="108" y="69.5" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="16" font-weight="500" fill="#0F172A">48 Verilog Pairs · 96 .v Files · 6 FSMs</text>
+    <rect x="0" y="46" width="454" height="36" rx="7" fill="#FFFFFF" stroke="#D4D4D4" stroke-width="1.2"/>
+    <text x="16" y="69.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="700" fill="#262626">VERILOG</text>
+    <text x="108" y="69.5" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="16" font-weight="500" fill="#111111">48 Verilog Pairs · 96 .v Files · 6 FSMs</text>
 
-    <rect x="474" y="46" width="454" height="36" rx="7" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
-    <text x="490" y="69.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="700" fill="#1D4ED8">CERTS</text>
-    <text x="582" y="69.5" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="16" font-weight="500" fill="#0F172A">3 Verilog Certs · 2 CQPS Certs</text>
+    <rect x="474" y="46" width="454" height="36" rx="7" fill="#FFFFFF" stroke="#D4D4D4" stroke-width="1.2"/>
+    <text x="490" y="69.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="700" fill="#262626">CERTS</text>
+    <text x="582" y="69.5" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="16" font-weight="500" fill="#111111">3 Verilog Certs · 2 CQPS Certs</text>
 
-    <rect x="0" y="92" width="454" height="36" rx="7" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
-    <text x="16" y="115.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="700" fill="#334155">LABS</text>
-    <text x="108" y="115.5" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="16" font-weight="500" fill="#0F172A">Digital, Analog, Signals, C &amp; C++</text>
+    <rect x="0" y="92" width="454" height="36" rx="7" fill="#FFFFFF" stroke="#D4D4D4" stroke-width="1.2"/>
+    <text x="16" y="115.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="700" fill="#404040">LABS</text>
+    <text x="108" y="115.5" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="16" font-weight="500" fill="#111111">Digital, Analog, Signals, C &amp; C++</text>
 
-    <rect x="474" y="92" width="454" height="36" rx="7" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
-    <text x="490" y="115.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="700" fill="#1D4ED8">OPEN TO</text>
-    <text x="582" y="115.5" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="16" font-weight="500" fill="#0F172A">Research, Internships &amp; Mentorship</text>
+    <rect x="474" y="92" width="454" height="36" rx="7" fill="#FFFFFF" stroke="#D4D4D4" stroke-width="1.2"/>
+    <text x="490" y="115.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="700" fill="#262626">OPEN TO</text>
+    <text x="582" y="115.5" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="16" font-weight="500" fill="#111111">Research, Internships &amp; Mentorship</text>
   </g>
 </svg>
