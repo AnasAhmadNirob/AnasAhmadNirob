@@ -1,144 +1,65 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="312" viewBox="0 0 1200 312" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="316" viewBox="0 0 680 316" role="img" aria-labelledby="title desc">
   <title id="title">Md. Anas Ahmad Nirob — Aspiring RTL and VLSI Engineer</title>
-  <desc id="desc">Drafting paper datasheet style header banner for Md. Anas Ahmad Nirob, ECE undergraduate at KUET, Bangladesh.</desc>
+  <desc id="desc">Mobile-readable drafting paper header banner for Md. Anas Ahmad Nirob, ECE undergraduate at KUET, Bangladesh.</desc>
   <defs>
     <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
       <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#E5DFD2" stroke-width="1"/>
     </pattern>
     <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#FBF9F4"/>
-      <stop offset="65%" stop-color="#F6F2EA"/>
-      <stop offset="100%" stop-color="#EFECE4"/>
-    </linearGradient>
-    <linearGradient id="traceTeal" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#0F766E" stop-opacity="0.25"/>
-      <stop offset="50%" stop-color="#0F766E" stop-opacity="0.95"/>
-      <stop offset="100%" stop-color="#0F766E" stop-opacity="0.35"/>
-    </linearGradient>
-    <linearGradient id="traceCopper" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#B45309" stop-opacity="0.25"/>
-      <stop offset="60%" stop-color="#B45309" stop-opacity="0.9"/>
-      <stop offset="100%" stop-color="#B45309" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#F2EEE5"/>
     </linearGradient>
   </defs>
 
-  <!-- IC Package Pins (Top & Bottom) -->
+  <!-- Top IC Package Pins -->
   <g fill="#C6BBA6">
-    <rect x="88" y="2" width="14" height="12" rx="2"/>
-    <rect x="132" y="2" width="14" height="12" rx="2"/>
-    <rect x="176" y="2" width="14" height="12" rx="2"/>
-    <rect x="220" y="2" width="14" height="12" rx="2"/>
-    <rect x="264" y="2" width="14" height="12" rx="2"/>
-    <rect x="308" y="2" width="14" height="12" rx="2"/>
-    <rect x="352" y="2" width="14" height="12" rx="2"/>
-    <rect x="834" y="2" width="14" height="12" rx="2"/>
-    <rect x="878" y="2" width="14" height="12" rx="2"/>
-    <rect x="922" y="2" width="14" height="12" rx="2"/>
-    <rect x="966" y="2" width="14" height="12" rx="2"/>
-    <rect x="1010" y="2" width="14" height="12" rx="2"/>
-    <rect x="1054" y="2" width="14" height="12" rx="2"/>
-    <rect x="1098" y="2" width="14" height="12" rx="2"/>
-
-    <rect x="88" y="298" width="14" height="12" rx="2"/>
-    <rect x="132" y="298" width="14" height="12" rx="2"/>
-    <rect x="176" y="298" width="14" height="12" rx="2"/>
-    <rect x="220" y="298" width="14" height="12" rx="2"/>
-    <rect x="264" y="298" width="14" height="12" rx="2"/>
-    <rect x="308" y="298" width="14" height="12" rx="2"/>
-    <rect x="352" y="298" width="14" height="12" rx="2"/>
-    <rect x="834" y="298" width="14" height="12" rx="2"/>
-    <rect x="878" y="298" width="14" height="12" rx="2"/>
-    <rect x="922" y="298" width="14" height="12" rx="2"/>
-    <rect x="966" y="298" width="14" height="12" rx="2"/>
-    <rect x="1010" y="298" width="14" height="12" rx="2"/>
-    <rect x="1054" y="298" width="14" height="12" rx="2"/>
-    <rect x="1098" y="298" width="14" height="12" rx="2"/>
+    <rect x="76" y="2" width="14" height="12" rx="2"/>
+    <rect x="116" y="2" width="14" height="12" rx="2"/>
+    <rect x="156" y="2" width="14" height="12" rx="2"/>
+    <rect x="196" y="2" width="14" height="12" rx="2"/>
+    <rect x="470" y="2" width="14" height="12" rx="2"/>
+    <rect x="510" y="2" width="14" height="12" rx="2"/>
+    <rect x="550" y="2" width="14" height="12" rx="2"/>
+    <rect x="590" y="2" width="14" height="12" rx="2"/>
   </g>
 
   <!-- Main Die Frame -->
-  <rect x="14" y="14" width="1172" height="284" rx="14" fill="url(#bgGrad)" stroke="#C6BBA6" stroke-width="1.5"/>
-  <rect x="15" y="15" width="1170" height="282" rx="13" fill="url(#grid)" opacity="0.72"/>
+  <rect x="12" y="14" width="656" height="288" rx="16" fill="url(#bgGrad)" stroke="#C6BBA6" stroke-width="1.6"/>
+  <rect x="13" y="15" width="654" height="286" rx="15" fill="url(#grid)" opacity="0.65"/>
 
-  <!-- Subtle Pin-1 Orientation Notch / Fiducials -->
-  <circle cx="38" cy="38" r="3.5" fill="#B45309"/>
-  <circle cx="1162" cy="38" r="3" fill="none" stroke="#0F766E" stroke-width="1.4" opacity="0.75"/>
-  <circle cx="38" cy="274" r="3" fill="none" stroke="#B9AE99" stroke-width="1.4"/>
-  <circle cx="1162" cy="274" r="3" fill="none" stroke="#B9AE99" stroke-width="1.4"/>
+  <!-- Corner Fiducials -->
+  <circle cx="34" cy="36" r="4" fill="#B45309"/>
+  <circle cx="646" cy="36" r="3.5" fill="none" stroke="#0F766E" stroke-width="1.6" opacity="0.8"/>
+  <circle cx="34" cy="280" r="3.5" fill="none" stroke="#B9AE99" stroke-width="1.6"/>
+  <circle cx="646" cy="280" r="3.5" fill="none" stroke="#B9AE99" stroke-width="1.6"/>
 
-  <!-- Right Side: Minimalist Silicon Die & Routed Traces -->
-  <g transform="translate(806, 36)">
-    <rect x="0" y="0" width="346" height="240" rx="10" fill="#FFFDFA" stroke="#CFC5B2" stroke-width="1.2"/>
-    <text x="16" y="25" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" letter-spacing="1" fill="#475569">DIE VIEW // REV 2.2</text>
-    <text x="330" y="25" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1" fill="#0F766E">KUET·ECE</text>
-    <line x1="14" y1="36" x2="332" y2="36" stroke="#E5DFD2" stroke-width="1"/>
-
-    <!-- Manhattan Signal Traces -->
-    <path d="M 18 76 H 76 L 92 92 H 112" fill="none" stroke="url(#traceTeal)" stroke-width="2" stroke-linecap="round"/>
-    <path d="M 18 106 H 112" fill="none" stroke="#C6BBA6" stroke-width="1.5" stroke-linecap="round"/>
-    <path d="M 18 134 H 74 L 90 120 H 112" fill="none" stroke="url(#traceCopper)" stroke-width="2" stroke-linecap="round"/>
-
-    <path d="M 234 84 H 258 L 274 70 H 328" fill="none" stroke="url(#traceCopper)" stroke-width="2" stroke-linecap="round"/>
-    <path d="M 234 106 H 328" fill="none" stroke="url(#traceTeal)" stroke-width="2" stroke-linecap="round"/>
-    <path d="M 234 128 H 260 L 276 140 H 328" fill="none" stroke="#C6BBA6" stroke-width="1.5" stroke-linecap="round"/>
-
-    <!-- Bond Pads -->
-    <circle cx="18" cy="76" r="3" fill="#0F766E"/>
-    <circle cx="18" cy="106" r="2.5" fill="#94A3B8"/>
-    <circle cx="18" cy="134" r="3" fill="#B45309"/>
-    <circle cx="328" cy="70" r="3" fill="#B45309"/>
-    <circle cx="328" cy="106" r="3" fill="#0F766E"/>
-    <circle cx="328" cy="140" r="2.5" fill="#94A3B8"/>
-
-    <!-- Core Silicon Block -->
-    <rect x="112" y="56" width="122" height="100" rx="8" fill="#F2EFE8" stroke="#0F766E" stroke-width="1.5"/>
-    <rect x="120" y="64" width="106" height="84" rx="5" fill="#FFFDFA" stroke="#CFC5B2" stroke-width="1"/>
-    <text x="173" y="96" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="700" letter-spacing="0.8" fill="#141B24">RTL·VLSI</text>
-    <text x="173" y="117" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="0.5" fill="#B45309">48 MODULES</text>
-    <text x="173" y="135" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#475569">IVERILOG</text>
-
-    <!-- Corner Micro-Blocks -->
-    <rect x="18" y="152" width="80" height="22" rx="4" fill="#E6F4F2" stroke="#0F766E" stroke-width="0.7" stroke-opacity="0.6"/>
-    <text x="58" y="167" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#0F766E">FSM · 6</text>
-    <rect x="248" y="152" width="80" height="22" rx="4" fill="#FBF1E3" stroke="#B45309" stroke-width="0.7" stroke-opacity="0.6"/>
-    <text x="288" y="167" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#9A4506">HW · 3</text>
-
-    <!-- Waveform Timing Strip -->
-    <line x1="14" y1="184" x2="332" y2="184" stroke="#E5DFD2" stroke-width="1"/>
-    <text x="18" y="205" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#475569">CLK</text>
-    <path d="M 52 207 H 68 V 194 H 88 V 207 H 108 V 194 H 128 V 207 H 148 V 194 H 168 V 207 H 188 V 194 H 208 V 207 H 228 V 194 H 248 V 207 H 268 V 194 H 288 V 207 H 326" fill="none" stroke="#0F766E" stroke-width="1.5"/>
-    <text x="18" y="226" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#475569">OUT</text>
-    <path d="M 52 227 H 128 V 214 H 188 V 227 H 248 V 214 H 288 V 227 H 326" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <!-- Datasheet Kicker -->
+  <g transform="translate(340, 56)">
+    <circle cx="-164" cy="-5" r="5" fill="#0F766E"/>
+    <text x="4" y="0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15.5" font-weight="700" letter-spacing="1.2" fill="#0F766E">SPEC SHEET // KUET · ECE · BD</text>
   </g>
 
-  <!-- Left Side: Primary Identity & Positioning -->
-  <g transform="translate(52, 0)">
-    <circle cx="5" cy="58" r="4.5" fill="#0F766E"/>
-    <text x="19" y="63" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="600" letter-spacing="1.2" fill="#0F766E">SPEC SHEET // ECE · KUET · KHULNA, BANGLADESH</text>
+  <!-- Hero Name -->
+  <text x="340" y="114" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="47" font-weight="700" letter-spacing="-0.8" fill="#0F172A">Md. Anas Ahmad Nirob</text>
 
-    <text x="0" y="124" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="49" font-weight="700" letter-spacing="-0.8" fill="#141B24">Md. Anas Ahmad Nirob</text>
+  <!-- Subtitle -->
+  <text x="340" y="154" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="23.5" font-weight="500" fill="#334155">Aspiring <tspan fill="#B45309" font-weight="700">RTL / VLSI Engineer</tspan></text>
 
-    <text x="0" y="164" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22.5" font-weight="500" fill="#334155">ECE Undergraduate &amp; Aspiring <tspan fill="#B45309" font-weight="600">RTL / VLSI Engineer</tspan></text>
+  <!-- Focus Line -->
+  <text x="340" y="186" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" fill="#475569">Verilog HDL · Digital IC · Semiconductors · Embedded</text>
 
-    <text x="0" y="198" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" fill="#475569">Digital Logic · Verilog HDL · Semiconductors · Analog &amp; Embedded Systems</text>
+  <!-- Subtle Digital Waveform Accent Divider -->
+  <path d="M 62 214 H 200 V 202 H 232 V 214 H 264 V 202 H 296 V 214 H 328 V 202 H 360 V 214 H 392 V 202 H 424 V 214 H 456 V 202 H 488 V 214 H 618" fill="none" stroke="#0F766E" stroke-width="1.8" opacity="0.65"/>
 
-    <line x1="0" y1="220" x2="720" y2="220" stroke="#D7CEBD" stroke-width="1"/>
-    <line x1="0" y1="220" x2="140" y2="220" stroke="#0F766E" stroke-width="2.2"/>
+  <!-- 3 Big Mobile-Readable Metric Pills (auto-synced!) -->
+  <g transform="translate(52, 232)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" font-weight="700">
+    <rect x="0" y="0" width="196" height="44" rx="8" fill="#E6F4F2" stroke="#0F766E" stroke-width="1.1" stroke-opacity="0.6"/>
+    <text x="98" y="28" text-anchor="middle" fill="#0F766E">48 RTL Pairs</text>
 
-    <g transform="translate(0, 238)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.2" font-weight="600">
-      <rect x="0" y="0" width="156" height="32" rx="6" fill="#E6F4F2" stroke="#0F766E" stroke-width="0.9" stroke-opacity="0.5"/>
-      <text x="78" y="20.5" text-anchor="middle" fill="#0F766E">48 RTL + TB Pairs</text>
+    <rect x="212" y="0" width="174" height="44" rx="8" fill="#FFFDFA" stroke="#C6BBA6" stroke-width="1.1"/>
+    <text x="299" y="28" text-anchor="middle" fill="#0F172A">96 .v Files</text>
 
-      <rect x="166" y="0" width="114" height="32" rx="6" fill="#FFFDFA" stroke="#CFC5B2" stroke-width="0.9"/>
-      <text x="223" y="20.5" text-anchor="middle" fill="#1E293B">96 .v Files</text>
-
-      <rect x="290" y="0" width="148" height="32" rx="6" fill="#FBF1E3" stroke="#B45309" stroke-width="0.9" stroke-opacity="0.5"/>
-      <text x="364" y="20.5" text-anchor="middle" fill="#9A4506">6 Verified FSMs</text>
-
-      <rect x="448" y="0" width="146" height="32" rx="6" fill="#E8F0FD" stroke="#1D4ED8" stroke-width="0.9" stroke-opacity="0.4"/>
-      <text x="521" y="20.5" text-anchor="middle" fill="#1E40AF">3 Verilog Certs</text>
-
-      <rect x="604" y="0" width="116" height="32" rx="6" fill="#FFFDFA" stroke="#CFC5B2" stroke-width="0.9"/>
-      <text x="662" y="20.5" text-anchor="middle" fill="#1E293B">NeoLearnia</text>
-    </g>
+    <rect x="402" y="0" width="174" height="44" rx="8" fill="#FBF1E3" stroke="#B45309" stroke-width="1.1" stroke-opacity="0.6"/>
+    <text x="489" y="28" text-anchor="middle" fill="#9A4506">6 FSMs</text>
   </g>
 </svg>

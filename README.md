@@ -3,7 +3,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
-  <img alt="Md. Anas Ahmad Nirob — ECE Undergraduate & Aspiring RTL / VLSI Engineer at KUET" src="./assets/header-dark.svg" width="100%" />
+  <img alt="Md. Anas Ahmad Nirob — Aspiring RTL / VLSI Engineer at KUET" src="./assets/header-dark.svg" width="680" />
 </picture>
 
 <br />
@@ -21,11 +21,22 @@
 
 ## About Me
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/about-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/about-light.svg" />
-  <img alt="About Md. Anas Ahmad Nirob — ECE undergraduate at KUET focused on Verilog HDL, RTL design, VLSI, and semiconductors" src="./assets/about-dark.svg" width="100%" />
-</picture>
+I am an undergraduate **Electronics and Communication Engineering (ECE)** student at **Khulna University of Engineering & Technology (KUET)**, Bangladesh — with a growing passion for semiconductor technology, VLSI design, digital systems, and embedded electronics.
+
+My technical interests include digital logic design, Verilog HDL, RTL development, semiconductor devices, analog electronics, and programming. I enjoy exploring engineering concepts through practical implementation, circuit simulation, and hands-on projects while strengthening my theoretical foundation.
+
+I aspire to pursue advanced studies in VLSI and semiconductor engineering, with the long-term goal of contributing to the global technology and semiconductor industry.
+
+> **My approach:** Learn the fundamentals, build practical solutions, and keep exploring what's possible through engineering.
+
+| Overview | Details |
+| :--- | :--- |
+| **Education** | B.Sc. in ECE · KUET (2.2 · 2025–Present) |
+| **Focus** | RTL · Verilog HDL · Digital IC / VLSI |
+| **Highlights** | 48 Verilog pairs (96 `.v` files) · 6 FSMs with waveforms |
+| **Certs** | 3 Verilog HDL *(Maven Silicon, EDA Academy)* · 2 CQPS |
+| **Labs** | Digital · Analog · Signals · C & C++ |
+| **Open To** | Research, RTL/hardware internships & mentorship |
 
 ---
 
@@ -34,11 +45,13 @@
 <!-- VERILOG-SECTION:START -->
 My main hardware repository, [**Verilog-HDL-Initial-Stage**](https://github.com/AnasAhmadNirob/Verilog-HDL-Initial-Stage), contains **48 paired design & testbench modules** (96 `.v` files) simulated with **Icarus Verilog** and **GTKWave** (MIT License) — *auto-synced from the repo on `2026-12-24`*.
 
+<div align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/verilog-map-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/verilog-map-light.svg" />
-  <img alt="Auto-synced architecture coverage map of 48 Verilog HDL design and testbench pairs across 6 categories" src="./assets/verilog-map-dark.svg" width="100%" />
+  <img alt="Auto-synced architecture coverage map of 48 Verilog HDL design and testbench pairs across 6 categories" src="./assets/verilog-map-dark.svg" width="680" />
 </picture>
+</div>
 
 **Design style:** Clean two-always-block FSMs, parameterized state encoding, async reset, latch-safe defaults, and VCD waveform testbenches.
 
@@ -63,11 +76,13 @@ My main hardware repository, [**Verilog-HDL-Initial-Stage**](https://github.com/
 
 ## Roadmap
 
+<div align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/roadmap-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/roadmap-light.svg" />
-  <img alt="Four-stage engineering trajectory from digital logic and Verilog HDL to SystemVerilog/FPGA and VLSI/ASIC research" src="./assets/roadmap-dark.svg" width="100%" />
+  <img alt="Four-stage engineering roadmap from Digital Logic and Verilog HDL to VLSI, ASIC Design, and Graduate Research" src="./assets/roadmap-dark.svg" width="680" />
 </picture>
+</div>
 
 ---
 
@@ -76,7 +91,7 @@ My main hardware repository, [**Verilog-HDL-Initial-Stage**](https://github.com/
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
-  <img alt="Let's connect for research, RTL/hardware internships, or collaboration — Md. Anas Ahmad Nirob, Dept. of ECE, KUET" src="./assets/footer-dark.svg" width="100%" />
+  <img alt="Let's connect for research, RTL/hardware internships, or collaboration — Md. Anas Ahmad Nirob, Dept. of ECE, KUET" src="./assets/footer-dark.svg" width="680" />
 </picture>
 
 <br />
