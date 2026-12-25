@@ -83,27 +83,6 @@ My main hardware repository, [**Verilog-HDL-Initial-Stage**](https://github.com/
 
 ---
 
-## Credentials & Stack
-
-| Certificate | Issuer | Date | ID / Verify |
-| :--- | :--- | :--- | :--- |
-| Verilog HDL — Hands On | Maven Silicon | Dec 2026 | `9921107095` |
-| Verilog Coding — Fundamentals | EDA Academy | Dec 2026 | [Verify ↗](https://www.edaacademy.com/certificates/a45b93e4-1d8f-4dac-8e19-c4da5a8b81c7) |
-| Verilog Language Based on Robei EDA | EDA Academy | Dec 2026 | [Verify ↗](https://www.edaacademy.com/certificates/6516c695-31d0-4ab0-88a7-2bfbfe2a6dc7) |
-| Leadership Fundamentals *(100%)* | CQPS | Nov 2026 | `CQPS-LDR-2026-0023` |
-| Environmental Risk Assessment *(100%)* | CQPS | Dec 2026 | `CQPS-PRO-2026-0032` |
-
-<br />
-
-| Current | Learning Next |
-| :--- | :--- |
-| **HDL & EDA:** Verilog, Icarus Verilog, GTKWave, Robei EDA, Proteus | **Hardware:** SystemVerilog, FPGA Prototyping |
-| **Core:** Digital Logic, FSMs, Op-Amps, Arduino, C, C++, Git | **Depth:** Python, Computer Architecture, Digital IC, VLSI & STA |
-
-**KUET Labs:** Digital Electronics · Analog Electronics · Signal Processing · C · C++
-
----
-
 <div align="center">
 
 **Let's connect for research, RTL/hardware internships, or collaboration.**

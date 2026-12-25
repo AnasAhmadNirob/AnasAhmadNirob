@@ -345,10 +345,10 @@ def render_verilog_map_svg(stats: dict, theme: str, updated_date: str, license_n
     stroke = "#263344" if is_dark else "#C6BBA6"
     rule = "#1E2A3A" if is_dark else "#E0D8C8"
     kicker = "#2DD4BF" if is_dark else "#0F766E"
-    header_right = "#9BA9BC" if is_dark else "#475569"
-    title_col = "#EEF2F7" if is_dark else "#141B24"
-    footer_muted = "#8C9DB5" if is_dark else "#475569"
-    wf_main = "#E2E8F0" if is_dark else "#141B24"
+    header_right = "#CBD5E1" if is_dark else "#334155"
+    title_col = "#F1F5F9" if is_dark else "#0F172A"
+    footer_muted = "#9BA9BC" if is_dark else "#475569"
+    wf_main = "#F1F5F9" if is_dark else "#0F172A"
     wf_teal = "#2DD4BF" if is_dark else "#0F766E"
     wf_amber = "#E5A93C" if is_dark else "#B45309"
     wf_violet = "#A78BFA" if is_dark else "#6D28D9"
@@ -359,9 +359,10 @@ def render_verilog_map_svg(stats: dict, theme: str, updated_date: str, license_n
     # Sort descending by count, preserving natural order on ties
     ordered = sorted(CATEGORIES, key=lambda c: (-counts.get(c["id"], 0), CATEGORIES.index(c)))
     active = [c for c in ordered if counts.get(c["id"], 0) > 0]
-    gap = 4
-    usable = 1116 - gap * max(0, len(active) - 1)
-    widths = allocate_bar_widths(ordered, counts, total_width=usable, min_w=88)
+    bar_span = 928
+    gap = 5
+    usable = bar_span - gap * max(0, len(active) - 1)
+    widths = allocate_bar_widths(ordered, counts, total_width=usable, min_w=96)
 
     bar_parts = []
     x = 0
@@ -371,15 +372,26 @@ def render_verilog_map_svg(stats: dict, theme: str, updated_date: str, license_n
         cnt = counts.get(c["id"], 0)
         pct = round(100 * cnt / total)
         pal = c[theme]
-        label = f"{cnt} · {c['short']} ({pct}%)" if w >= 128 else f"{cnt} · {c['short']}"
+        if w >= 195:
+            label = f"{cnt} · {c['short']} ({pct}%)"
+        elif w >= 145:
+            label = f"{cnt} · {c['short']}"
+        else:
+            label = f"{cnt} · {c['short'].split()[0]}"
         bar_parts.append(
-            f'    <rect x="{x}" y="0" width="{w}" height="40" rx="6" fill="{pal["bar"]}"/>\n'
-            f'    <text x="{x + w / 2:.1f}" y="25" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="700" fill="{pal["bar_text"]}">{html.escape(label)}</text>'
+            f'    <rect x="{x}" y="0" width="{w}" height="46" rx="7" fill="{pal["bar"]}"/>\n'
+            f'    <text x="{x + w / 2:.1f}" y="29" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="700" fill="{pal["bar_text"]}">{html.escape(label)}</text>'
         )
         x += w + gap
 
+    # Spacious 2 x 3 grid inside 1000px viewBox for effortless reading at GitHub README width
     card_parts = []
-    positions = [(0, 132), (379, 132), (758, 132), (0, 238), (379, 238), (758, 238)]
+    card_w, card_h = 454, 106
+    positions = [
+        (36, 150), (510, 150),
+        (36, 274), (510, 274),
+        (36, 398), (510, 398),
+    ]
     for c, (cx, cy) in zip(ordered, positions):
         pal = c[theme]
         cnt = counts.get(c["id"], 0)
@@ -387,36 +399,37 @@ def render_verilog_map_svg(stats: dict, theme: str, updated_date: str, license_n
         title_svg = html.escape(c["title"])
         if c["id"] == "fsm" and stats["fsm_png_count"] > 0:
             title_svg += (
-                f'  <tspan font-size="12" fill="{png_badge}" '
+                f'  <tspan font-size="13.5" font-weight="600" fill="{png_badge}" '
                 f'font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">'
                 f'+{stats["fsm_png_count"]} PNGs</tspan>'
             )
         card_parts.append(
-            f'  <g transform="translate({42 + cx}, {cy})">\n'
-            f'    <rect x="0" y="0" width="358" height="94" rx="9" fill="{pal["card"]}" stroke="{pal["border"]}" stroke-width="1"/>\n'
-            f'    <rect x="0" y="0" width="4" height="94" rx="2" fill="{pal["accent"]}"/>\n'
-            f'    <text x="18" y="29" font-family="system-ui, -apple-system, \'Segoe UI\', sans-serif" font-size="15.5" font-weight="600" fill="{title_col}">{title_svg}</text>\n'
-            f'    <text x="342" y="29" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14.5" font-weight="700" fill="{pal["accent"]}">{cnt}</text>\n'
-            f'    <text x="18" y="55" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.8" fill="{pal["body"]}">{html.escape(l1)}</text>\n'
-            f'    <text x="18" y="75" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.8" fill="{pal["body"]}">{html.escape(l2)}</text>\n'
+            f'  <g transform="translate({cx}, {cy})">\n'
+            f'    <rect x="0" y="0" width="{card_w}" height="{card_h}" rx="10" fill="{pal["card"]}" stroke="{pal["border"]}" stroke-width="1.2"/>\n'
+            f'    <rect x="0" y="0" width="5" height="{card_h}" rx="2.5" fill="{pal["accent"]}"/>\n'
+            f'    <text x="22" y="34" font-family="system-ui, -apple-system, \'Segoe UI\', sans-serif" font-size="19.5" font-weight="700" fill="{title_col}">{title_svg}</text>\n'
+            f'    <text x="{card_w - 20}" y="35" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="21" font-weight="700" fill="{pal["accent"]}">{cnt}</text>\n'
+            f'    <text x="22" y="64" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14.5" fill="{pal["body"]}">{html.escape(l1)}</text>\n'
+            f'    <text x="22" y="87" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14.5" fill="{pal["body"]}">{html.escape(l2)}</text>\n'
             f'  </g>'
         )
 
-    right_summary = f'{stats["pairs"]} DESIGN + TB PAIRS · {stats["total_hdl"]} {stats["ext_label"]} FILES · {stats["total_pngs"]} PNGs'
-    footer_right = f'{license_name.upper()} · {stats["top_dirs"]} DIRS · SYNCED {updated_date}'
+    right_summary = f'{stats["pairs"]} PAIRS · {stats["total_hdl"]} {stats["ext_label"]} FILES · {stats["total_pngs"]} PNGs'
+    short_lic = license_name.replace(" License", "").upper()
+    footer_right = f'{short_lic} · {stats["top_dirs"]} DIRS · SYNCED {updated_date}'
 
     return (
-        f'<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="376" viewBox="0 0 1200 376" role="img" aria-labelledby="title desc">\n'
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="552" viewBox="0 0 1000 552" role="img" aria-labelledby="title desc">\n'
         f'  <title id="title">Verilog-HDL-Initial-Stage Architecture Coverage Map</title>\n'
         f'  <desc id="desc">Auto-synced proportional breakdown of {stats["pairs"]} Verilog HDL design and testbench pairs ({stats["total_hdl"]} {stats["ext_label"]} files and {stats["total_pngs"]} PNGs) across 6 digital design categories.</desc>\n\n'
-        f'  <rect x="14" y="10" width="1172" height="356" rx="14" fill="{bg}" stroke="{stroke}" stroke-width="1.4"/>\n\n'
-        f'  <text x="42" y="45" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="600" letter-spacing="1.2" fill="{kicker}">VERILOG-HDL-INITIAL-STAGE // LIVE RTL MAP</text>\n'
-        f'  <text x="1158" y="45" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" letter-spacing="0.8" fill="{header_right}">{html.escape(right_summary)}</text>\n'
-        f'  <line x1="42" y1="60" x2="1158" y2="60" stroke="{rule}" stroke-width="1"/>\n\n'
-        f'  <g transform="translate(42, 76)">\n' + "\n\n".join(bar_parts) + "\n  </g>\n\n"
+        f'  <rect x="10" y="8" width="980" height="536" rx="14" fill="{bg}" stroke="{stroke}" stroke-width="1.5"/>\n\n'
+        f'  <text x="36" y="48" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15.5" font-weight="700" letter-spacing="1.1" fill="{kicker}">VERILOG-HDL-INITIAL-STAGE // LIVE RTL MAP</text>\n'
+        f'  <text x="964" y="48" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="600" letter-spacing="0.6" fill="{header_right}">{html.escape(right_summary)}</text>\n'
+        f'  <line x1="36" y1="66" x2="964" y2="66" stroke="{rule}" stroke-width="1.2"/>\n\n'
+        f'  <g transform="translate(36, 84)">\n' + "\n\n".join(bar_parts) + "\n  </g>\n\n"
         + "\n\n".join(card_parts) + "\n\n"
-        f'  <text x="42" y="352" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="0.4" fill="{footer_muted}">WORKFLOW:  <tspan fill="{wf_main}">RTL ({stats["ext_label"]})</tspan>  →  <tspan fill="{wf_teal}">iverilog</tspan>  →  <tspan fill="{wf_main}">vvp / $dumpvars (.vcd)</tspan>  →  <tspan fill="{wf_amber}">GTKWave</tspan>  +  <tspan fill="{wf_violet}">State Diagrams</tspan></text>\n'
-        f'  <text x="1158" y="352" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="{footer_muted}">{html.escape(footer_right)}</text>\n'
+        f'  <text x="36" y="527" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" fill="{footer_muted}">FLOW: <tspan fill="{wf_main}" font-weight="600">RTL ({stats["ext_label"]})</tspan> → <tspan fill="{wf_teal}" font-weight="600">iverilog</tspan> → <tspan fill="{wf_main}" font-weight="600">vvp (.vcd)</tspan> → <tspan fill="{wf_amber}" font-weight="600">GTKWave</tspan> + <tspan fill="{wf_violet}" font-weight="600">Diagrams</tspan></text>\n'
+        f'  <text x="964" y="527" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="{footer_muted}">{html.escape(footer_right)}</text>\n'
         f'</svg>\n'
     )
 
@@ -444,7 +457,8 @@ def update_companion_svgs(stats: dict) -> None:
         if not path.exists():
             continue
         text = path.read_text(encoding="utf-8")
-        text = re.sub(r">\d+ RTL \+ TB pairs · \d+ FSMs<", f">{p} RTL + TB pairs · {f} FSMs<", text)
+        text = re.sub(r">\d+ RTL \+ TB Pairs<", f">{p} RTL + TB Pairs<", text)
+        text = re.sub(r">\d+ Verified FSMs<", f">{f} Verified FSMs<", text)
         path.write_text(text, encoding="utf-8")
 
 

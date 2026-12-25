@@ -1,64 +1,112 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="264" viewBox="0 0 1200 264" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="638" viewBox="0 0 1000 638" role="img" aria-labelledby="title desc">
   <title id="title">Engineering Roadmap — Fundamentals to Silicon</title>
-  <desc id="desc">Four-stage progression from digital logic and Verilog HDL through analog/mixed-signal labs and SystemVerilog/FPGA to VLSI, ASIC, and graduate research.</desc>
+  <desc id="desc">Four-stage vertical silicon roadmap from Digital Logic and Verilog HDL through Electronics and Embedded Systems, SystemVerilog and FPGA, to VLSI, ASIC Design, and Graduate Research.</desc>
 
-  <rect x="14" y="10" width="1172" height="244" rx="14" fill="#0B0F14" stroke="#263344" stroke-width="1.4"/>
+  <!-- Outer Frame -->
+  <rect x="10" y="8" width="980" height="622" rx="14" fill="#0B0F14" stroke="#263344" stroke-width="1.5"/>
 
-  <text x="42" y="45" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="600" letter-spacing="1.2" fill="#E5A93C">ENGINEERING TRAJECTORY // FUNDAMENTALS → SILICON</text>
-  <g transform="translate(830, 31)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
-    <circle cx="6" cy="10" r="4" fill="#2DD4BF"/><text x="16" y="14" fill="#CBD5E1">ACTIVE</text>
-    <circle cx="102" cy="10" r="4" fill="#E5A93C"/><text x="112" y="14" fill="#CBD5E1">NEXT</text>
-    <circle cx="182" cy="10" r="4" fill="#60A5FA"/><text x="192" y="14" fill="#CBD5E1">LONG-TERM TARGET</text>
+  <!-- Header Row -->
+  <text x="36" y="48" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15.5" font-weight="700" letter-spacing="1.1" fill="#E5A93C">ENGINEERING ROADMAP // FUNDAMENTALS → SILICON</text>
+  <g transform="translate(692, 34)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600">
+    <circle cx="6" cy="9" r="4.5" fill="#2DD4BF"/><text x="17" y="13.5" fill="#CBD5E1">ACTIVE</text>
+    <circle cx="96" cy="9" r="4.5" fill="#E5A93C"/><text x="107" y="13.5" fill="#CBD5E1">NEXT</text>
+    <circle cx="176" cy="9" r="4.5" fill="#60A5FA"/><text x="187" y="13.5" fill="#CBD5E1">TARGET</text>
   </g>
-  <line x1="42" y1="60" x2="1158" y2="60" stroke="#1E2A3A" stroke-width="1"/>
+  <line x1="36" y1="66" x2="964" y2="66" stroke="#1E2A3A" stroke-width="1.2"/>
 
-  <!-- 4 Pipeline Stage Cards -->
-  <g transform="translate(42, 78)">
-    <!-- Stage 1 -->
-    <rect x="0" y="0" width="256" height="122" rx="10" fill="#101B20" stroke="#2DD4BF" stroke-width="1.3" stroke-opacity="0.75"/>
-    <rect x="15" y="14" width="98" height="22" rx="5" fill="#132E2E"/>
-    <text x="64" y="29" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#5EEAD4">01 · ACTIVE</text>
-    <text x="15" y="61" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="17" font-weight="600" fill="#EEF2F7">Digital Logic &amp; Verilog</text>
-    <text x="15" y="84" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.5" fill="#A4B2C5">48 RTL + TB pairs · 6 FSMs</text>
-    <text x="15" y="106" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2" fill="#7D8DA3">iverilog · GTKWave · Robei EDA</text>
+  <!-- Vertical Pipeline Bus Rail -->
+  <line x1="60" y1="142" x2="60" y2="270" stroke="#2DD4BF" stroke-width="2.5"/>
+  <line x1="60" y1="270" x2="60" y2="398" stroke="#E5A93C" stroke-width="2.5" stroke-dasharray="6 5"/>
+  <line x1="60" y1="398" x2="60" y2="526" stroke="#60A5FA" stroke-width="2.5" stroke-dasharray="6 5"/>
 
-    <!-- Connector 1→2 -->
-    <line x1="256" y1="61" x2="279" y2="61" stroke="#2DD4BF" stroke-width="2"/>
-    <polygon points="277,55 286,61 277,67" fill="#2DD4BF"/>
+  <!-- Stage 01 -->
+  <g transform="translate(0, 86)">
+    <circle cx="60" cy="56" r="19" fill="#132E2E" stroke="#2DD4BF" stroke-width="2"/>
+    <text x="60" y="61" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="700" fill="#5EEAD4">01</text>
+    <line x1="79" y1="56" x2="98" y2="56" stroke="#2DD4BF" stroke-width="2"/>
 
-    <!-- Stage 2 -->
-    <rect x="287" y="0" width="256" height="122" rx="10" fill="#101B20" stroke="#2DD4BF" stroke-width="1.3" stroke-opacity="0.55"/>
-    <rect x="302" y="14" width="98" height="22" rx="5" fill="#132E2E"/>
-    <text x="351" y="29" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#5EEAD4">02 · ACTIVE</text>
-    <text x="302" y="61" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="17" font-weight="600" fill="#EEF2F7">Circuits, Labs &amp; C/C++</text>
-    <text x="302" y="84" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.5" fill="#A4B2C5">6-bit ADC · LM741 · Access Ctrl</text>
-    <text x="302" y="106" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2" fill="#7D8DA3">Proteus · Breadboard · C · C++</text>
+    <rect x="98" y="0" width="866" height="112" rx="10" fill="#101A20" stroke="#2DD4BF" stroke-width="1.3" stroke-opacity="0.75"/>
+    <rect x="98" y="0" width="5" height="112" rx="2.5" fill="#2DD4BF"/>
+    <text x="122" y="34" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="20" font-weight="700" fill="#F1F5F9">Digital Logic &amp; Verilog HDL</text>
+    <rect x="850" y="15" width="92" height="25" rx="6" fill="#132E2E" stroke="#2DD4BF" stroke-width="0.8" stroke-opacity="0.6"/>
+    <text x="896" y="32" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#5EEAD4">ACTIVE</text>
+    <text x="122" y="64" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15.5" fill="#CBD5E1">Combinational &amp; Arithmetic  ·  Flip-Flops &amp; Registers  ·  Counters  ·  Mealy &amp; Moore FSMs</text>
 
-    <!-- Connector 2→3 -->
-    <line x1="543" y1="61" x2="566" y2="61" stroke="#E5A93C" stroke-width="2" stroke-dasharray="4 3"/>
-    <polygon points="564,55 573,61 564,67" fill="#E5A93C"/>
+    <!-- Proof / Tool Pills -->
+    <g transform="translate(122, 76)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.2" font-weight="600">
+      <rect x="0" y="0" width="150" height="24" rx="5" fill="#132E2E"/><text x="75" y="16" text-anchor="middle" fill="#5EEAD4">48 RTL + TB Pairs</text>
+      <rect x="160" y="0" width="136" height="24" rx="5" fill="#132E2E"/><text x="228" y="16" text-anchor="middle" fill="#5EEAD4">6 Verified FSMs</text>
+      <rect x="306" y="0" width="132" height="24" rx="5" fill="#16202C"/><text x="372" y="16" text-anchor="middle" fill="#CBD5E1">Icarus Verilog</text>
+      <rect x="448" y="0" width="88" height="24" rx="5" fill="#16202C"/><text x="492" y="16" text-anchor="middle" fill="#CBD5E1">GTKWave</text>
+      <rect x="546" y="0" width="102" height="24" rx="5" fill="#16202C"/><text x="597" y="16" text-anchor="middle" fill="#CBD5E1">Robei EDA</text>
+    </g>
+  </g>
 
-    <!-- Stage 3 -->
-    <rect x="574" y="0" width="256" height="122" rx="10" fill="#16140F" stroke="#E5A93C" stroke-width="1.3" stroke-opacity="0.55" stroke-dasharray="5 3"/>
-    <rect x="589" y="14" width="88" height="22" rx="5" fill="#2B2313"/>
-    <text x="633" y="29" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#F2C879">03 · NEXT</text>
-    <text x="589" y="61" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="17" font-weight="600" fill="#EEF2F7">SystemVerilog &amp; FPGA</text>
-    <text x="589" y="84" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.5" fill="#A4B2C5">Self-checking TB · Synthesis</text>
-    <text x="589" y="106" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2" fill="#7D8DA3">SV · Python · FPGA Prototyping</text>
+  <!-- Stage 02 -->
+  <g transform="translate(0, 214)">
+    <circle cx="60" cy="56" r="19" fill="#132E2E" stroke="#2DD4BF" stroke-width="2"/>
+    <text x="60" y="61" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="700" fill="#5EEAD4">02</text>
+    <line x1="79" y1="56" x2="98" y2="56" stroke="#2DD4BF" stroke-width="2"/>
 
-    <!-- Connector 3→4 -->
-    <line x1="830" y1="61" x2="853" y2="61" stroke="#60A5FA" stroke-width="2" stroke-dasharray="4 3"/>
-    <polygon points="851,55 860,61 851,67" fill="#60A5FA"/>
+    <rect x="98" y="0" width="866" height="112" rx="10" fill="#101A20" stroke="#2DD4BF" stroke-width="1.3" stroke-opacity="0.55"/>
+    <rect x="98" y="0" width="5" height="112" rx="2.5" fill="#2DD4BF"/>
+    <text x="122" y="34" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="20" font-weight="700" fill="#F1F5F9">Electronics, Simulation &amp; Embedded Basics</text>
+    <rect x="850" y="15" width="92" height="25" rx="6" fill="#132E2E" stroke="#2DD4BF" stroke-width="0.8" stroke-opacity="0.6"/>
+    <text x="896" y="32" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#5EEAD4">ACTIVE</text>
+    <text x="122" y="64" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15.5" fill="#CBD5E1">Semiconductor Devices  ·  Analog Circuits &amp; Op-Amps  ·  PCB / Lab Testing  ·  C &amp; C++</text>
 
-    <!-- Stage 4 -->
-    <rect x="861" y="0" width="255" height="122" rx="10" fill="#111722" stroke="#60A5FA" stroke-width="1.3" stroke-opacity="0.55" stroke-dasharray="5 3"/>
-    <rect x="876" y="14" width="98" height="22" rx="5" fill="#132238"/>
-    <text x="925" y="29" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#93C5FD">04 · TARGET</text>
-    <text x="876" y="61" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="17" font-weight="600" fill="#EEF2F7">VLSI, ASIC &amp; Research</text>
-    <text x="876" y="84" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.5" fill="#A4B2C5">Digital IC · STA · Devices</text>
-    <text x="876" y="106" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2" fill="#7D8DA3">Grad Studies · Semiconductor R&amp;D</text>
+    <g transform="translate(122, 76)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.2" font-weight="600">
+      <rect x="0" y="0" width="102" height="24" rx="5" fill="#132E2E"/><text x="51" y="16" text-anchor="middle" fill="#5EEAD4">6-bit ADC</text>
+      <rect x="112" y="0" width="114" height="24" rx="5" fill="#132E2E"/><text x="169" y="16" text-anchor="middle" fill="#5EEAD4">LM741 Pulse</text>
+      <rect x="236" y="0" width="144" height="24" rx="5" fill="#132E2E"/><text x="308" y="16" text-anchor="middle" fill="#5EEAD4">4-bit Access Ctrl</text>
+      <rect x="390" y="0" width="88" height="24" rx="5" fill="#16202C"/><text x="434" y="16" text-anchor="middle" fill="#CBD5E1">Proteus</text>
+      <rect x="488" y="0" width="88" height="24" rx="5" fill="#16202C"/><text x="532" y="16" text-anchor="middle" fill="#CBD5E1">Arduino</text>
+      <rect x="586" y="0" width="112" height="24" rx="5" fill="#16202C"/><text x="642" y="16" text-anchor="middle" fill="#CBD5E1">C / C++ / Git</text>
+    </g>
+  </g>
+
+  <!-- Stage 03 -->
+  <g transform="translate(0, 342)">
+    <circle cx="60" cy="56" r="19" fill="#2B2313" stroke="#E5A93C" stroke-width="2" stroke-dasharray="4 3"/>
+    <text x="60" y="61" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="700" fill="#F2C879">03</text>
+    <line x1="79" y1="56" x2="98" y2="56" stroke="#E5A93C" stroke-width="2" stroke-dasharray="4 3"/>
+
+    <rect x="98" y="0" width="866" height="112" rx="10" fill="#17140E" stroke="#E5A93C" stroke-width="1.3" stroke-opacity="0.6" stroke-dasharray="6 4"/>
+    <rect x="98" y="0" width="5" height="112" rx="2.5" fill="#E5A93C"/>
+    <text x="122" y="34" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="20" font-weight="700" fill="#F1F5F9">SystemVerilog, Verification &amp; FPGA</text>
+    <rect x="850" y="15" width="92" height="25" rx="6" fill="#2B2313" stroke="#E5A93C" stroke-width="0.8" stroke-opacity="0.6"/>
+    <text x="896" y="32" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#F2C879">NEXT</text>
+    <text x="122" y="64" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15.5" fill="#CBD5E1">Self-Checking Testbenches  ·  Assertions (SVA)  ·  Computer Architecture  ·  RISC-V Datapath</text>
+
+    <g transform="translate(122, 76)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.2" font-weight="600">
+      <rect x="0" y="0" width="132" height="24" rx="5" fill="#2B2313"/><text x="66" y="16" text-anchor="middle" fill="#F2C879">SystemVerilog</text>
+      <rect x="142" y="0" width="144" height="24" rx="5" fill="#2B2313"/><text x="214" y="16" text-anchor="middle" fill="#F2C879">RTL Synthesis</text>
+      <rect x="296" y="0" width="150" height="24" rx="5" fill="#2B2313"/><text x="371" y="16" text-anchor="middle" fill="#F2C879">FPGA Prototyping</text>
+      <rect x="456" y="0" width="156" height="24" rx="5" fill="#231D12"/><text x="534" y="16" text-anchor="middle" fill="#E2C792">Python Scripting</text>
+    </g>
+  </g>
+
+  <!-- Stage 04 -->
+  <g transform="translate(0, 470)">
+    <circle cx="60" cy="56" r="19" fill="#132238" stroke="#60A5FA" stroke-width="2" stroke-dasharray="4 3"/>
+    <text x="60" y="61" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="700" fill="#93C5FD">04</text>
+    <line x1="79" y1="56" x2="98" y2="56" stroke="#60A5FA" stroke-width="2" stroke-dasharray="4 3"/>
+
+    <rect x="98" y="0" width="866" height="112" rx="10" fill="#111722" stroke="#60A5FA" stroke-width="1.3" stroke-opacity="0.6" stroke-dasharray="6 4"/>
+    <rect x="98" y="0" width="5" height="112" rx="2.5" fill="#60A5FA"/>
+    <text x="122" y="34" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="20" font-weight="700" fill="#F1F5F9">VLSI, ASIC Design &amp; Graduate Research</text>
+    <rect x="850" y="15" width="92" height="25" rx="6" fill="#132238" stroke="#60A5FA" stroke-width="0.8" stroke-opacity="0.6"/>
+    <text x="896" y="32" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#93C5FD">TARGET</text>
+    <text x="122" y="64" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15.5" fill="#CBD5E1">Static Timing Analysis (STA)  ·  RTL-to-GDSII Flow  ·  Low-Power CMOS  ·  Device Physics</text>
+
+    <g transform="translate(122, 76)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.2" font-weight="600">
+      <rect x="0" y="0" width="150" height="24" rx="5" fill="#132238"/><text x="75" y="16" text-anchor="middle" fill="#93C5FD">Digital IC Design</text>
+      <rect x="160" y="0" width="112" height="24" rx="5" fill="#132238"/><text x="216" y="16" text-anchor="middle" fill="#93C5FD">ASIC / SoC</text>
+      <rect x="282" y="0" width="144" height="24" rx="5" fill="#132238"/><text x="354" y="16" text-anchor="middle" fill="#93C5FD">Advanced Studies</text>
+      <rect x="436" y="0" width="160" height="24" rx="5" fill="#141E2E"/><text x="516" y="16" text-anchor="middle" fill="#BFDBFE">Semiconductor R&amp;D</text>
+    </g>
   </g>
 
   <!-- Philosophy Footer -->
-  <text x="600" y="232" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="15.5" fill="#B6C0D2">“Learn the fundamentals, build practical solutions, and keep exploring what’s possible through engineering.”</text>
+  <text x="500" y="611" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="16" fill="#CBD5E1">“Learn the fundamentals, build practical solutions, and keep exploring what’s possible through engineering.”</text>
 </svg>
