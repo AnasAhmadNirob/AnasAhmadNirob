@@ -8,7 +8,7 @@
 
 <br />
 
-[![Verilog](https://img.shields.io/badge/Verilog-48-2F5D8A?style=flat-square&labelColor=111111&logo=github&logoColor=FFFFFF)](https://github.com/AnasAhmadNirob/Verilog-HDL-Initial-Stage) [![Portfolio](https://img.shields.io/badge/Portfolio-262626?style=flat-square&logo=googlechrome&logoColor=FFFFFF)](https://anasahmadnirob.github.io) [![LinkedIn](https://img.shields.io/badge/LinkedIn-525252?style=flat-square)](https://www.linkedin.com/in/anasahmadnirob/) [![Email](https://img.shields.io/badge/Email-737373?style=flat-square&logo=gmail&logoColor=FFFFFF)](mailto:anasahmadnirob21@gmail.com)
+[![Verilog](https://img.shields.io/badge/Verilog-49-2F5D8A?style=flat-square&labelColor=111111&logo=github&logoColor=FFFFFF)](https://github.com/AnasAhmadNirob/Verilog-HDL-Initial-Stage) [![Portfolio](https://img.shields.io/badge/Portfolio-262626?style=flat-square&logo=googlechrome&logoColor=FFFFFF)](https://anasahmadnirob.github.io) [![LinkedIn](https://img.shields.io/badge/LinkedIn-525252?style=flat-square)](https://www.linkedin.com/in/anasahmadnirob/) [![Email](https://img.shields.io/badge/Email-737373?style=flat-square&logo=gmail&logoColor=FFFFFF)](mailto:anasahmadnirob21@gmail.com)
 
 </div>
 
@@ -45,12 +45,12 @@
 ## Verilog HDL — At a Glance
 
 <!-- VERILOG-SECTION:START -->
-[**Verilog-HDL-Initial-Stage**](https://github.com/AnasAhmadNirob/Verilog-HDL-Initial-Stage) — **48 paired modules** (96 `.v` files) simulated with **Icarus Verilog & GTKWave** · *synced `2026-12-24`*.
+[**Verilog-HDL-Initial-Stage**](https://github.com/AnasAhmadNirob/Verilog-HDL-Initial-Stage) — **49 paired modules** (99 `.v` files) simulated with **Icarus Verilog & GTKWave** · *synced `2026-12-25`*.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/verilog-map-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/verilog-map-light.svg" />
-  <img alt="Auto-synced architecture coverage map of 48 Verilog HDL design and testbench pairs across 6 categories" src="./assets/verilog-map-dark.svg" width="100%" />
+  <img alt="Auto-synced architecture coverage map of 49 Verilog HDL design and testbench pairs across 6 categories" src="./assets/verilog-map-dark.svg" width="100%" />
 </picture>
 
 **Style:** Two-always-block FSMs · parameterized states · async reset · VCD waveforms.
@@ -67,7 +67,7 @@
 | Toggle FSM | Moore FSM | [RTL](https://github.com/AnasAhmadNirob/Verilog-HDL-Initial-Stage/blob/main/Toggle%20FSM/Code/design.v) · [TB](https://github.com/AnasAhmadNirob/Verilog-HDL-Initial-Stage/blob/main/Toggle%20FSM/Code/test.v) · [Diagram](https://github.com/AnasAhmadNirob/Verilog-HDL-Initial-Stage/blob/main/Toggle%20FSM/State%20Diagram/Screenshot%202026-12-23%20223603.png) · [Wave](https://github.com/AnasAhmadNirob/Verilog-HDL-Initial-Stage/blob/main/Toggle%20FSM/Wave%20Shape/Screenshot%202026-12-23%20231141.png) |
 | Traffic Light Controller | Moore FSM | [RTL](https://github.com/AnasAhmadNirob/Verilog-HDL-Initial-Stage/blob/main/Traffic%20Light/Code/design.v) · [TB](https://github.com/AnasAhmadNirob/Verilog-HDL-Initial-Stage/blob/main/Traffic%20Light/Code/test.v) · [Diagram](https://github.com/AnasAhmadNirob/Verilog-HDL-Initial-Stage/blob/main/Traffic%20Light/State%20Diagram/Screenshot%202026-12-23%20234936.png) · [Wave](https://github.com/AnasAhmadNirob/Verilog-HDL-Initial-Stage/blob/main/Traffic%20Light/Wave%20Shape/Screenshot%202026-12-23%20234814.png) |
 
-**More Key Modules:** [8-bit ALU](https://github.com/AnasAhmadNirob/Verilog-HDL-Initial-Stage/tree/main/8Bit%20ALU) · [4-bit CLA](https://github.com/AnasAhmadNirob/Verilog-HDL-Initial-Stage/tree/main/CLA%20Logic) · [8-bit Universal Shift Reg](https://github.com/AnasAhmadNirob/Verilog-HDL-Initial-Stage/tree/main/Universal%20Shift%20Register%208bit) · [8-bit LFSR](https://github.com/AnasAhmadNirob/Verilog-HDL-Initial-Stage/tree/main/8bit%20LFSR) · [8-bit Barrel Shifters](https://github.com/AnasAhmadNirob/Verilog-HDL-Initial-Stage/tree/main/Barrel%20Shifter%208%20bit) · [Mod-N Counter](https://github.com/AnasAhmadNirob/Verilog-HDL-Initial-Stage/tree/main/Mod_N%20Counter) · [BCD Adder](https://github.com/AnasAhmadNirob/Verilog-HDL-Initial-Stage/tree/main/BCD%20adder) · [BCD to 7-Segment](https://github.com/AnasAhmadNirob/Verilog-HDL-Initial-Stage/tree/main/BCD%20to%20SEVEN%20Seg)
+**More Key Modules:** [8-bit ALU](https://github.com/AnasAhmadNirob/Verilog-HDL-Initial-Stage/tree/main/8Bit%20ALU) · [4-bit CLA](https://github.com/AnasAhmadNirob/Verilog-HDL-Initial-Stage/tree/main/CLA%20Logic) · [8-bit Universal Shift Reg](https://github.com/AnasAhmadNirob/Verilog-HDL-Initial-Stage/tree/main/Universal%20Shift%20Register%208bit) · [8-bit LFSR](https://github.com/AnasAhmadNirob/Verilog-HDL-Initial-Stage/tree/main/8bit%20LFSR) · [8-bit Barrel Shifters](https://github.com/AnasAhmadNirob/Verilog-HDL-Initial-Stage/tree/main/Barrel%20Shifter%208%20bit) · [Mod-N Counter](https://github.com/AnasAhmadNirob/Verilog-HDL-Initial-Stage/tree/main/Mod_N%20Counter) · [BCD Adder](https://github.com/AnasAhmadNirob/Verilog-HDL-Initial-Stage/tree/main/BCD%20adder) · [BCD to 7-Segment](https://github.com/AnasAhmadNirob/Verilog-HDL-Initial-Stage/tree/main/BCD%20to%20SEVEN%20Seg) · [Ripple Carry Adder using N parameter and generate for loop](https://github.com/AnasAhmadNirob/Verilog-HDL-Initial-Stage/tree/main/Ripple%20Carry%20Adder%20using%20N%20parameter%20and%20generate%20for%20loop)
 
 </details>
 <!-- VERILOG-SECTION:END -->

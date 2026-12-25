@@ -34,7 +34,7 @@
 
     <!-- Proof / Tool Pills -->
     <g transform="translate(122, 76)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.2" font-weight="600">
-      <rect x="0" y="0" width="150" height="24" rx="5" fill="#222222"/><text x="75" y="16" text-anchor="middle" fill="#E5E5E5">48 RTL + TB Pairs</text>
+      <rect x="0" y="0" width="150" height="24" rx="5" fill="#222222"/><text x="75" y="16" text-anchor="middle" fill="#E5E5E5">49 RTL + TB Pairs</text>
       <rect x="160" y="0" width="136" height="24" rx="5" fill="#222222"/><text x="228" y="16" text-anchor="middle" fill="#E5E5E5">6 Verified FSMs</text>
       <rect x="306" y="0" width="132" height="24" rx="5" fill="#1F1F1F"/><text x="372" y="16" text-anchor="middle" fill="#D4D4D4">Icarus Verilog</text>
       <rect x="448" y="0" width="88" height="24" rx="5" fill="#1F1F1F"/><text x="492" y="16" text-anchor="middle" fill="#D4D4D4">GTKWave</text>

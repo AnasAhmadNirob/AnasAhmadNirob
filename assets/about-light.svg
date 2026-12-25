@@ -41,7 +41,7 @@
 
     <rect x="0" y="46" width="454" height="36" rx="7" fill="#FFFFFF" stroke="#D4D4D4" stroke-width="1.2"/>
     <text x="16" y="69.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="700" fill="#2F5D8A">VERILOG</text>
-    <text x="108" y="69.5" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="16" font-weight="500" fill="#111111">48 Verilog Pairs · 96 .v Files · 6 FSMs</text>
+    <text x="108" y="69.5" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="16" font-weight="500" fill="#111111">49 Verilog Pairs · 99 .v Files · 6 FSMs</text>
 
     <rect x="474" y="46" width="454" height="36" rx="7" fill="#FFFFFF" stroke="#D4D4D4" stroke-width="1.2"/>
     <text x="490" y="69.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="700" fill="#262626">CERTS</text>

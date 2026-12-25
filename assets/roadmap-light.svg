@@ -33,7 +33,7 @@
     <text x="122" y="64" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15.5" fill="#404040">Combinational &amp; Arithmetic  ·  Flip-Flops &amp; Registers  ·  Counters  ·  Mealy &amp; Moore FSMs</text>
 
     <g transform="translate(122, 76)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.2" font-weight="600">
-      <rect x="0" y="0" width="150" height="24" rx="5" fill="#F2F2F2"/><text x="75" y="16" text-anchor="middle" fill="#262626">48 RTL + TB Pairs</text>
+      <rect x="0" y="0" width="150" height="24" rx="5" fill="#F2F2F2"/><text x="75" y="16" text-anchor="middle" fill="#262626">49 RTL + TB Pairs</text>
       <rect x="160" y="0" width="136" height="24" rx="5" fill="#F2F2F2"/><text x="228" y="16" text-anchor="middle" fill="#262626">6 Verified FSMs</text>
       <rect x="306" y="0" width="132" height="24" rx="5" fill="#F2F2F2"/><text x="372" y="16" text-anchor="middle" fill="#262626">Icarus Verilog</text>
       <rect x="448" y="0" width="88" height="24" rx="5" fill="#F2F2F2"/><text x="492" y="16" text-anchor="middle" fill="#262626">GTKWave</text>
