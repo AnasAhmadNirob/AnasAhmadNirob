@@ -16,11 +16,19 @@
 
 ---
 
-## Snapshot
+## About Me
 
-**Md. Anas Ahmad Nirob** is an undergraduate **ECE** student at **KUET, Bangladesh**, building foundations in **Verilog HDL, RTL design, digital/analog electronics, and semiconductor technology** — aiming toward VLSI engineering and graduate research.
+I am an undergraduate **Electronics and Communication Engineering (ECE)** student at **Khulna University of Engineering & Technology (KUET), Bangladesh**, with a growing passion for semiconductor technology, VLSI design, digital systems, and embedded electronics.
 
-| | |
+My technical interests include digital logic design, Verilog HDL, RTL development, semiconductor devices, analog electronics, and programming. I enjoy exploring engineering concepts through practical implementation, circuit simulation, and hands-on projects while continuously strengthening my theoretical foundation.
+
+Beyond academics, I am involved in educational entrepreneurship through **NeoLearnia**, where I contribute to building digital learning initiatives, alongside experience in teaching, team collaboration, financial management, and educational content development.
+
+I aspire to pursue advanced studies and build deep expertise in VLSI and semiconductor engineering, with the long-term goal of contributing to the global technology and semiconductor industry.
+
+> **My approach:** Learn the fundamentals, build practical solutions, and keep exploring what's possible through engineering.
+
+| Overview | Details |
 | :--- | :--- |
 | **Education** | B.Sc. in ECE · KUET (2nd Year, 2.2 · 2025–Present) |
 | **Focus** | RTL Design · Verilog HDL · Digital IC / VLSI · Semiconductors |
