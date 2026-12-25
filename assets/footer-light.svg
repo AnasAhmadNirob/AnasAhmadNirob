@@ -1,38 +1,51 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="142" viewBox="0 0 1000 142" role="img" aria-labelledby="title desc">
-  <title id="title">Connect — Md. Anas Ahmad Nirob</title>
-  <desc id="desc">Let's connect for research, RTL and hardware internships, or collaboration. Md. Anas Ahmad Nirob, Dept. of ECE, KUET, Khulna, Bangladesh.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="176" viewBox="0 0 1000 176" role="img" aria-labelledby="title desc">
+  <title id="title">Contact &amp; Datasheet Title Block — Md. Anas Ahmad Nirob</title>
+  <desc id="desc">Interested in working together? Open to undergraduate research, RTL and hardware internships, and VLSI mentorship. Author: Md. Anas Ahmad Nirob, Dept. of ECE, KUET, Bangladesh, anasahmadnirob21@gmail.com.</desc>
+  <defs>
+    <pattern id="fgrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#E5DFD2" stroke-width="1"/>
+    </pattern>
+  </defs>
 
-  <!-- Outer Die Frame -->
-  <rect x="10" y="6" width="980" height="118" rx="14" fill="#FBF9F4" stroke="#C6BBA6" stroke-width="1.5"/>
+  <!-- Outer Engineering Title-Block Frame -->
+  <rect x="10" y="8" width="980" height="160" rx="14" fill="#FBF9F4" stroke="#C6BBA6" stroke-width="1.5"/>
+  <rect x="11" y="9" width="978" height="158" rx="13" fill="url(#fgrid)" opacity="0.5"/>
 
-  <!-- Subtle Copper / Teal Corner Fiducials -->
-  <circle cx="32" cy="26" r="3" fill="#0F766E"/>
-  <circle cx="968" cy="26" r="3" fill="none" stroke="#B45309" stroke-width="1.4" opacity="0.8"/>
+  <!-- Left Teal Accent Strip -->
+  <rect x="10" y="8" width="6" height="160" rx="3" fill="#0F766E"/>
 
-  <!-- Delicate Top Accent Line -->
-  <line x1="420" y1="26" x2="580" y2="26" stroke="#D7CEBD" stroke-width="1"/>
-  <rect x="440" y="16" width="120" height="20" rx="5" fill="#FBF9F4"/>
-  <text x="500" y="30" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.4" fill="#0F766E">CONNECT</text>
+  <!-- Left Column -->
+  <g transform="translate(42, 0)">
+    <circle cx="5" cy="41" r="4.5" fill="#059669"/>
+    <text x="18" y="45.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="700" letter-spacing="1.2" fill="#047857">STATUS // OPEN TO COLLABORATION</text>
 
-  <!-- Main CTA -->
-  <text x="500" y="68" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#0F172A">Let’s connect for <tspan fill="#0F766E">research</tspan>, <tspan fill="#B45309">RTL / hardware internships</tspan>, or collaboration.</text>
+    <text x="0" y="90" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="27" font-weight="700" letter-spacing="-0.4" fill="#0F172A">Interested in working together?</text>
 
-  <!-- Signature Datasheet Line -->
-  <text x="500" y="102" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="600" letter-spacing="0.4" fill="#475569">MD. ANAS AHMAD NIROB  ·  DEPT. OF ECE, KUET  ·  KHULNA, BANGLADESH</text>
+    <text x="0" y="122" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" fill="#334155">Open to <tspan fill="#0F766E" font-weight="700">undergraduate research</tspan>, <tspan fill="#B45309" font-weight="700">RTL / hardware internships</tspan>,</text>
+    <text x="0" y="145" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" fill="#334155">open-source digital design, and VLSI mentorship.</text>
+  </g>
 
-  <!-- Matching Bottom IC Package Pins -->
-  <g fill="#C6BBA6">
-    <rect x="82" y="124" width="12" height="10" rx="2"/>
-    <rect x="120" y="124" width="12" height="10" rx="2"/>
-    <rect x="158" y="124" width="12" height="10" rx="2"/>
-    <rect x="196" y="124" width="12" height="10" rx="2"/>
-    <rect x="234" y="124" width="12" height="10" rx="2"/>
-    <rect x="272" y="124" width="12" height="10" rx="2"/>
-    <rect x="716" y="124" width="12" height="10" rx="2"/>
-    <rect x="754" y="124" width="12" height="10" rx="2"/>
-    <rect x="792" y="124" width="12" height="10" rx="2"/>
-    <rect x="830" y="124" width="12" height="10" rx="2"/>
-    <rect x="868" y="124" width="12" height="10" rx="2"/>
-    <rect x="906" y="124" width="12" height="10" rx="2"/>
+  <!-- Vertical Engineering Divider -->
+  <line x1="604" y1="24" x2="604" y2="152" stroke="#D7CEBD" stroke-width="1.2"/>
+
+  <!-- Right Column: Engineering Drawing Title Block -->
+  <g transform="translate(626, 26)">
+    <rect x="0" y="0" width="338" height="30" rx="5" fill="#FFFDFA" stroke="#D7CEBD" stroke-width="1"/>
+    <text x="12" y="19.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#64748B">AUTHOR</text>
+    <text x="326" y="19.5" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Md. Anas Ahmad Nirob</text>
+
+    <rect x="0" y="34" width="338" height="30" rx="5" fill="#FFFDFA" stroke="#D7CEBD" stroke-width="1"/>
+    <text x="12" y="53.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#64748B">INSTITUTION</text>
+    <text x="326" y="53.5" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.5" font-weight="600" fill="#1E293B">ECE · KUET, Bangladesh</text>
+
+    <rect x="0" y="68" width="338" height="30" rx="5" fill="#FFFDFA" stroke="#D7CEBD" stroke-width="1"/>
+    <text x="12" y="87.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#64748B">EMAIL</text>
+    <text x="326" y="87.5" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" fill="#9A4506">anasahmadnirob21@gmail.com</text>
+
+    <rect x="0" y="102" width="338" height="24" rx="5" fill="#E6F4F2" stroke="#0F766E" stroke-width="0.7" stroke-opacity="0.4"/>
+    <text x="12" y="118" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.8" fill="#0F766E">END OF DATASHEET // REV 2.2</text>
+    <circle cx="300" cy="114" r="3" fill="#0F766E"/>
+    <circle cx="313" cy="114" r="3" fill="#B45309"/>
+    <circle cx="326" cy="114" r="3" fill="#1D4ED8"/>
   </g>
 </svg>

@@ -554,8 +554,8 @@ def update_readme(stats: dict, updated_date: str, license_name: str) -> None:
         f'| **Highlights** | {stats["pairs"]} Verilog pairs ({stats["total_hdl"]} `{stats["ext_label"]}` files) · '
         f'{stats["fsm_count"]} FSMs with waveforms · 3 hardware designs |'
     )
-    text = replace_block(text, "VERILOG-BADGE", badge)
-    text = replace_block(text, "VERILOG-FOOTER-BADGE", badge)
+    # Update inline Verilog badges everywhere (top + footer) without HTML comments breaking rows
+    text = re.sub(r"badge/Verilog-\d+-0F766E", f'badge/Verilog-{stats["pairs"]}-0F766E', text)
     # Replace the Highlights table row in place (keeps GFM table unbroken — no HTML comments mid-table)
     text = re.sub(r"^\| \*\*Highlights\*\* \|.*\|$", highlights, text, count=1, flags=re.MULTILINE)
     text = replace_block(text, "VERILOG-SECTION", build_verilog_section(stats, updated_date, license_name))
