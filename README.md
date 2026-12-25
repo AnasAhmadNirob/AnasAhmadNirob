@@ -29,6 +29,16 @@
 
 ---
 
+## Technical Capabilities
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/technical-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/technical-light.svg" />
+  <img alt="Technical capabilities matrix covering RTL and Digital Systems, Analog and Mixed-Signal Electronics, Programming and Embedded Basics, EDA/VLSI Path, and HDL Workflow" src="./assets/technical-dark.svg" width="100%" />
+</picture>
+
+---
+
 ## Verilog HDL — At a Glance
 
 <!-- VERILOG-SECTION:START -->

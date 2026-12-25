@@ -468,6 +468,15 @@ def update_companion_svgs(stats: dict) -> None:
         text = re.sub(r">\d+ Verified FSMs<", f">{f} Verified FSMs<", text)
         path.write_text(text, encoding="utf-8")
 
+    for name in ("technical-dark.svg", "technical-light.svg"):
+        path = ASSETS / name
+        if not path.exists():
+            continue
+        text = path.read_text(encoding="utf-8")
+        text = re.sub(r">\d+ Pairs<", f">{p} Pairs<", text)
+        text = re.sub(r">\d+ FSMs<", f">{f} FSMs<", text)
+        path.write_text(text, encoding="utf-8")
+
     for name in ("about-dark.svg", "about-light.svg"):
         path = ASSETS / name
         if not path.exists():
@@ -602,7 +611,7 @@ def main() -> int:
     )
     update_companion_svgs(stats)
     update_readme(stats, updated_date, license_name)
-    print("Updated README.md and all 8 SVGs cleanly.")
+    print("Updated README.md and all SVGs cleanly.")
     return 0
 
 
