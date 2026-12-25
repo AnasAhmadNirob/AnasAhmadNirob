@@ -1,35 +1,38 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="680" height="178" viewBox="0 0 680 178" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="142" viewBox="0 0 1000 142" role="img" aria-labelledby="title desc">
   <title id="title">Connect — Md. Anas Ahmad Nirob</title>
   <desc id="desc">Let's connect for research, RTL and hardware internships, or collaboration. Md. Anas Ahmad Nirob, Dept. of ECE, KUET, Khulna, Bangladesh.</desc>
 
   <!-- Outer Die Frame -->
-  <rect x="12" y="6" width="656" height="152" rx="16" fill="#FBF9F4" stroke="#C6BBA6" stroke-width="1.6"/>
+  <rect x="10" y="6" width="980" height="118" rx="14" fill="#FBF9F4" stroke="#C6BBA6" stroke-width="1.5"/>
 
-  <!-- Corner Fiducials -->
-  <circle cx="34" cy="28" r="3.5" fill="#0F766E"/>
-  <circle cx="646" cy="28" r="3.5" fill="none" stroke="#B45309" stroke-width="1.5" opacity="0.8"/>
+  <!-- Subtle Copper / Teal Corner Fiducials -->
+  <circle cx="32" cy="26" r="3" fill="#0F766E"/>
+  <circle cx="968" cy="26" r="3" fill="none" stroke="#B45309" stroke-width="1.4" opacity="0.8"/>
 
-  <!-- Connect Label -->
-  <line x1="244" y1="28" x2="436" y2="28" stroke="#D7CEBD" stroke-width="1.2"/>
-  <rect x="276" y="16" width="128" height="24" rx="5" fill="#FBF9F4"/>
-  <text x="340" y="33" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="700" letter-spacing="1.4" fill="#0F766E">CONNECT</text>
+  <!-- Delicate Top Accent Line -->
+  <line x1="420" y1="26" x2="580" y2="26" stroke="#D7CEBD" stroke-width="1"/>
+  <rect x="440" y="16" width="120" height="20" rx="5" fill="#FBF9F4"/>
+  <text x="500" y="30" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.4" fill="#0F766E">CONNECT</text>
 
-  <!-- Two-line Mobile-Readable CTA -->
-  <text x="340" y="72" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#0F172A">Let’s connect for <tspan fill="#0F766E">research</tspan>,</text>
-  <text x="340" y="102" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#0F172A"><tspan fill="#B45309">RTL / hardware internships</tspan>, or collab.</text>
+  <!-- Main CTA -->
+  <text x="500" y="68" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#0F172A">Let’s connect for <tspan fill="#0F766E">research</tspan>, <tspan fill="#B45309">RTL / hardware internships</tspan>, or collaboration.</text>
 
-  <!-- Signature Line -->
-  <text x="340" y="138" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15.5" font-weight="600" letter-spacing="0.4" fill="#475569">MD. ANAS AHMAD NIROB · KUET ECE · BD</text>
+  <!-- Signature Datasheet Line -->
+  <text x="500" y="102" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="600" letter-spacing="0.4" fill="#475569">MD. ANAS AHMAD NIROB  ·  DEPT. OF ECE, KUET  ·  KHULNA, BANGLADESH</text>
 
   <!-- Matching Bottom IC Package Pins -->
   <g fill="#C6BBA6">
-    <rect x="76" y="158" width="14" height="12" rx="2"/>
-    <rect x="116" y="158" width="14" height="12" rx="2"/>
-    <rect x="156" y="158" width="14" height="12" rx="2"/>
-    <rect x="196" y="158" width="14" height="12" rx="2"/>
-    <rect x="470" y="158" width="14" height="12" rx="2"/>
-    <rect x="510" y="158" width="14" height="12" rx="2"/>
-    <rect x="550" y="158" width="14" height="12" rx="2"/>
-    <rect x="590" y="158" width="14" height="12" rx="2"/>
+    <rect x="82" y="124" width="12" height="10" rx="2"/>
+    <rect x="120" y="124" width="12" height="10" rx="2"/>
+    <rect x="158" y="124" width="12" height="10" rx="2"/>
+    <rect x="196" y="124" width="12" height="10" rx="2"/>
+    <rect x="234" y="124" width="12" height="10" rx="2"/>
+    <rect x="272" y="124" width="12" height="10" rx="2"/>
+    <rect x="716" y="124" width="12" height="10" rx="2"/>
+    <rect x="754" y="124" width="12" height="10" rx="2"/>
+    <rect x="792" y="124" width="12" height="10" rx="2"/>
+    <rect x="830" y="124" width="12" height="10" rx="2"/>
+    <rect x="868" y="124" width="12" height="10" rx="2"/>
+    <rect x="906" y="124" width="12" height="10" rx="2"/>
   </g>
 </svg>
