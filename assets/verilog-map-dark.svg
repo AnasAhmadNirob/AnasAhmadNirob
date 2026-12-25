@@ -33,8 +33,8 @@
     <rect x="0" y="0" width="5" height="106" rx="2.5" fill="#2DD4BF"/>
     <text x="22" y="34" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="19.5" font-weight="700" fill="#F1F5F9">Sequential Storage &amp; Shift Regs</text>
     <text x="434" y="35" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="21" font-weight="700" fill="#2DD4BF">11</text>
-    <text x="22" y="64" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14.5" fill="#9BA9BC">SR Latch · D, JK, SR, T Flip-Flops</text>
-    <text x="22" y="87" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14.5" fill="#9BA9BC">SISO/SIPO/PISO/PIPO · 8b USR · LFSR</text>
+    <text x="22" y="64" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14.5" fill="#B8C5D6">SR Latch · D, JK, SR, T Flip-Flops</text>
+    <text x="22" y="87" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14.5" fill="#B8C5D6">SISO/SIPO/PISO/PIPO · 8b USR · LFSR</text>
   </g>
 
   <g transform="translate(510, 150)">
@@ -42,8 +42,8 @@
     <rect x="0" y="0" width="5" height="106" rx="2.5" fill="#E5A93C"/>
     <text x="22" y="34" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="19.5" font-weight="700" fill="#F1F5F9">Digital Counters</text>
     <text x="434" y="35" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="21" font-weight="700" fill="#E5A93C">9</text>
-    <text x="22" y="64" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14.5" fill="#9BA9BC">Sync &amp; Async Up/Down · Up-Down</text>
-    <text x="22" y="87" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14.5" fill="#9BA9BC">Ripple · Ring · Johnson · Mod-N</text>
+    <text x="22" y="64" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14.5" fill="#B8C5D6">Sync &amp; Async Up/Down · Up-Down</text>
+    <text x="22" y="87" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14.5" fill="#B8C5D6">Ripple · Ring · Johnson · Mod-N</text>
   </g>
 
   <g transform="translate(36, 274)">
@@ -51,8 +51,8 @@
     <rect x="0" y="0" width="5" height="106" rx="2.5" fill="#60A5FA"/>
     <text x="22" y="34" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="19.5" font-weight="700" fill="#F1F5F9">Combinational Logic &amp; Routing</text>
     <text x="434" y="35" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="21" font-weight="700" fill="#60A5FA">8</text>
-    <text x="22" y="64" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14.5" fill="#9BA9BC">NAND/NOR/NOT/XNOR · 3b/4b Bus Gates</text>
-    <text x="22" y="87" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14.5" fill="#9BA9BC">4x1 MUX · 1x4 DEMUX · 2x4 DEC · 4x2 ENC</text>
+    <text x="22" y="64" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14.5" fill="#B8C5D6">NAND/NOR/NOT/XNOR · 3b/4b Bus Gates</text>
+    <text x="22" y="87" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14.5" fill="#B8C5D6">4x1 MUX · 1x4 DEMUX · 2x4 DEC · 4x2 ENC</text>
   </g>
 
   <g transform="translate(510, 274)">
@@ -60,8 +60,8 @@
     <rect x="0" y="0" width="5" height="106" rx="2.5" fill="#34D399"/>
     <text x="22" y="34" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="19.5" font-weight="700" fill="#F1F5F9">Arithmetic &amp; Data Manipulation</text>
     <text x="434" y="35" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="21" font-weight="700" fill="#34D399">7</text>
-    <text x="22" y="64" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14.5" fill="#9BA9BC">8-bit ALU · 4-bit CLA · Ripple Adder</text>
-    <text x="22" y="87" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14.5" fill="#9BA9BC">BCD Adder · 8b 2&#x27;s Comp · Barrel L/R</text>
+    <text x="22" y="64" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14.5" fill="#B8C5D6">8-bit ALU · 4-bit CLA · Ripple Adder</text>
+    <text x="22" y="87" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14.5" fill="#B8C5D6">BCD Adder · 8b 2&#x27;s Comp · Barrel L/R</text>
   </g>
 
   <g transform="translate(36, 398)">
@@ -69,8 +69,8 @@
     <rect x="0" y="0" width="5" height="106" rx="2.5" fill="#F472B6"/>
     <text x="22" y="34" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="19.5" font-weight="700" fill="#F1F5F9">Code, Display &amp; Error Checking</text>
     <text x="434" y="35" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="21" font-weight="700" fill="#F472B6">7</text>
-    <text x="22" y="64" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14.5" fill="#9BA9BC">BCD to 7-Seg · Binary ↔ Gray</text>
-    <text x="22" y="87" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14.5" fill="#9BA9BC">Even &amp; Odd Parity Gen / Checker</text>
+    <text x="22" y="64" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14.5" fill="#B8C5D6">BCD to 7-Seg · Binary ↔ Gray</text>
+    <text x="22" y="87" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14.5" fill="#B8C5D6">Even &amp; Odd Parity Gen / Checker</text>
   </g>
 
   <g transform="translate(510, 398)">
@@ -78,8 +78,8 @@
     <rect x="0" y="0" width="5" height="106" rx="2.5" fill="#A78BFA"/>
     <text x="22" y="34" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="19.5" font-weight="700" fill="#F1F5F9">Finite State Machines  <tspan font-size="13.5" font-weight="600" fill="#C4B5FD" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">+12 PNGs</tspan></text>
     <text x="434" y="35" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="21" font-weight="700" fill="#A78BFA">6</text>
-    <text x="22" y="64" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14.5" fill="#B6C0D2">101 Mealy · 101 &amp; 1011 Moore</text>
-    <text x="22" y="87" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14.5" fill="#B6C0D2">Rising Edge · Toggle · Traffic Light</text>
+    <text x="22" y="64" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14.5" fill="#CBD5E1">101 Mealy · 101 &amp; 1011 Moore</text>
+    <text x="22" y="87" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14.5" fill="#CBD5E1">Rising Edge · Toggle · Traffic Light</text>
   </g>
 
   <text x="36" y="527" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" fill="#9BA9BC">FLOW: <tspan fill="#F1F5F9" font-weight="600">RTL (.v)</tspan> → <tspan fill="#2DD4BF" font-weight="600">iverilog</tspan> → <tspan fill="#F1F5F9" font-weight="600">vvp (.vcd)</tspan> → <tspan fill="#E5A93C" font-weight="600">GTKWave</tspan> + <tspan fill="#A78BFA" font-weight="600">Diagrams</tspan></text>
