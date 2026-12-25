@@ -23,7 +23,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/about-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/about-light.svg" />
-  <img alt="About Md. Anas Ahmad Nirob — ECE undergraduate at KUET focused on Verilog HDL, RTL design, VLSI, semiconductors, and NeoLearnia" src="./assets/about-dark.svg" width="100%" />
+  <img alt="About Md. Anas Ahmad Nirob — ECE undergraduate at KUET focused on Verilog HDL, RTL design, VLSI, and semiconductors" src="./assets/about-dark.svg" width="100%" />
 </picture>
 
 ---
