@@ -40,8 +40,8 @@ CATEGORIES = [
         "id": "seq",
         "title": "Sequential Storage & Shift Regs",
         "short": "SEQ & SHIFT",
-        "dark": {"bar": "#FFFFFF", "bar_text": "#0A0A0A", "accent": "#FFFFFF", "card": "#141414", "border": "#333333", "body": "#D4D4D4"},
-        "light": {"bar": "#111111", "bar_text": "#FFFFFF", "accent": "#111111", "card": "#FFFFFF", "border": "#D4D4D4", "body": "#262626"},
+        "dark": {"bar": "#3B6691", "bar_text": "#FAFAFA", "accent": "#6B9AC4", "card": "#141414", "border": "#333333", "body": "#D4D4D4"},
+        "light": {"bar": "#2F5D8A", "bar_text": "#FFFFFF", "accent": "#2F5D8A", "card": "#FFFFFF", "border": "#D4D4D4", "body": "#262626"},
     },
     {
         "id": "counter",
@@ -351,15 +351,15 @@ def render_verilog_map_svg(stats: dict, theme: str, updated_date: str, license_n
     bg = "#0A0A0A" if is_dark else "#FFFFFF"
     stroke = "#333333" if is_dark else "#D4D4D4"
     rule = "#262626" if is_dark else "#E5E5E5"
-    kicker = "#E5E5E5" if is_dark else "#111111"
+    kicker = "#9EBAD4" if is_dark else "#2F5D8A"
     header_right = "#D4D4D4" if is_dark else "#404040"
     title_col = "#FAFAFA" if is_dark else "#111111"
     footer_muted = "#A3A3A3" if is_dark else "#595959"
     wf_main = "#F2F2F2" if is_dark else "#111111"
-    wf_teal = "#D4D4D4" if is_dark else "#262626"
+    wf_teal = "#9EBAD4" if is_dark else "#2F5D8A"
     wf_amber = "#E5E5E5" if is_dark else "#404040"
     wf_violet = "#C4C4C4" if is_dark else "#525252"
-    png_badge = "#B3B3B3" if is_dark else "#525252"
+    png_badge = "#9EBAD4" if is_dark else "#2F5D8A"
 
     counts = stats["cat_counts"]
     total = max(1, sum(counts.get(c["id"], 0) for c in CATEGORIES))
@@ -571,7 +571,7 @@ def build_verilog_section(stats: dict, updated_date: str, license_name: str) -> 
 def update_readme(stats: dict, updated_date: str, license_name: str) -> None:
     text = README.read_text(encoding="utf-8")
     badge = (
-        f'[![Verilog](https://img.shields.io/badge/Verilog-{stats["pairs"]}-404040'
+        f'[![Verilog](https://img.shields.io/badge/Verilog-{stats["pairs"]}-2F5D8A'
         f'?style=flat-square&labelColor=111111&logo=github&logoColor=FFFFFF)]({REPO_URL})'
     )
     highlights = (
@@ -579,7 +579,7 @@ def update_readme(stats: dict, updated_date: str, license_name: str) -> None:
         f'{stats["fsm_count"]} FSMs with waveforms · 3 hardware designs |'
     )
     # Update inline Verilog badges everywhere without HTML comments breaking rows
-    text = re.sub(r"badge/Verilog-\d+-[0-9A-Fa-f]{6}", f'badge/Verilog-{stats["pairs"]}-404040', text)
+    text = re.sub(r"badge/Verilog-\d+-[0-9A-Fa-f]{6}", f'badge/Verilog-{stats["pairs"]}-2F5D8A', text)
     # Replace the Highlights table row in place (keeps GFM table unbroken — no HTML comments mid-table)
     text = re.sub(r"^\| \*\*Highlights\*\* \|.*\|$", highlights, text, count=1, flags=re.MULTILINE)
     text = replace_block(text, "VERILOG-SECTION", build_verilog_section(stats, updated_date, license_name))

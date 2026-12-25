@@ -4,12 +4,12 @@
 
   <rect x="10" y="8" width="980" height="536" rx="14" fill="#FFFFFF" stroke="#D4D4D4" stroke-width="1.5"/>
 
-  <text x="36" y="48" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15.5" font-weight="700" letter-spacing="1.1" fill="#111111">VERILOG-HDL-INITIAL-STAGE // LIVE RTL MAP</text>
+  <text x="36" y="48" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15.5" font-weight="700" letter-spacing="1.1" fill="#2F5D8A">VERILOG-HDL-INITIAL-STAGE // LIVE RTL MAP</text>
   <text x="964" y="48" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="600" letter-spacing="0.6" fill="#404040">48 PAIRS · 96 .v FILES · 12 PNGs</text>
   <line x1="36" y1="66" x2="964" y2="66" stroke="#E5E5E5" stroke-width="1.2"/>
 
   <g transform="translate(36, 84)">
-    <rect x="0" y="0" width="207" height="46" rx="7" fill="#111111"/>
+    <rect x="0" y="0" width="207" height="46" rx="7" fill="#2F5D8A"/>
     <text x="103.5" y="29" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="700" fill="#FFFFFF">11 · SEQ &amp; SHIFT (23%)</text>
 
     <rect x="212" y="0" width="169" height="46" rx="7" fill="#333333"/>
@@ -30,9 +30,9 @@
 
   <g transform="translate(36, 150)">
     <rect x="0" y="0" width="454" height="106" rx="10" fill="#FFFFFF" stroke="#D4D4D4" stroke-width="1.2"/>
-    <rect x="0" y="0" width="5" height="106" rx="2.5" fill="#111111"/>
+    <rect x="0" y="0" width="5" height="106" rx="2.5" fill="#2F5D8A"/>
     <text x="22" y="34" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="19.5" font-weight="700" fill="#111111">Sequential Storage &amp; Shift Regs</text>
-    <text x="434" y="35" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="21" font-weight="700" fill="#111111">11</text>
+    <text x="434" y="35" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="21" font-weight="700" fill="#2F5D8A">11</text>
     <text x="22" y="64" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14.5" fill="#262626">SR Latch · D, JK, SR, T Flip-Flops</text>
     <text x="22" y="87" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14.5" fill="#262626">SISO/SIPO/PISO/PIPO · 8b USR · LFSR</text>
   </g>
@@ -76,12 +76,12 @@
   <g transform="translate(510, 398)">
     <rect x="0" y="0" width="454" height="106" rx="10" fill="#F5F5F5" stroke="#BFBFBF" stroke-width="1.2"/>
     <rect x="0" y="0" width="5" height="106" rx="2.5" fill="#404040"/>
-    <text x="22" y="34" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="19.5" font-weight="700" fill="#111111">Finite State Machines  <tspan font-size="13.5" font-weight="600" fill="#525252" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">+12 PNGs</tspan></text>
+    <text x="22" y="34" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="19.5" font-weight="700" fill="#111111">Finite State Machines  <tspan font-size="13.5" font-weight="600" fill="#2F5D8A" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">+12 PNGs</tspan></text>
     <text x="434" y="35" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="21" font-weight="700" fill="#404040">6</text>
     <text x="22" y="64" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14.5" fill="#262626">101 Mealy · 101 &amp; 1011 Moore</text>
     <text x="22" y="87" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14.5" fill="#262626">Rising Edge · Toggle · Traffic Light</text>
   </g>
 
-  <text x="36" y="527" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" fill="#595959">FLOW: <tspan fill="#111111" font-weight="600">RTL (.v)</tspan> → <tspan fill="#262626" font-weight="600">iverilog</tspan> → <tspan fill="#111111" font-weight="600">vvp (.vcd)</tspan> → <tspan fill="#404040" font-weight="600">GTKWave</tspan> + <tspan fill="#525252" font-weight="600">Diagrams</tspan></text>
+  <text x="36" y="527" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" fill="#595959">FLOW: <tspan fill="#111111" font-weight="600">RTL (.v)</tspan> → <tspan fill="#2F5D8A" font-weight="600">iverilog</tspan> → <tspan fill="#111111" font-weight="600">vvp (.vcd)</tspan> → <tspan fill="#404040" font-weight="600">GTKWave</tspan> + <tspan fill="#525252" font-weight="600">Diagrams</tspan></text>
   <text x="964" y="527" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#595959">MIT · 29 DIRS · SYNCED 2026-12-24</text>
 </svg>

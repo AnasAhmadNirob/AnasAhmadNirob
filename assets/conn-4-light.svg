@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="58" viewBox="0 0 1000 58" role="img" aria-label="Converging 3-lane signal bus connector into Connect I/O block diagram">
   <path d="M 160 0 V 22 H 474 V 50" fill="none" stroke="#262626" stroke-width="2"/>
-  <path d="M 500 0 V 50" fill="none" stroke="#404040" stroke-width="2"/>
+  <path d="M 500 0 V 50" fill="none" stroke="#2F5D8A" stroke-width="2"/>
   <path d="M 840 0 V 22 H 526 V 50" fill="none" stroke="#262626" stroke-width="2"/>
   <circle cx="160" cy="22" r="3" fill="#262626"/>
   <circle cx="840" cy="22" r="3" fill="#262626"/>
   <polygon points="469,48 474,57 479,48" fill="#262626"/>
-  <polygon points="495,48 500,57 505,48" fill="#404040"/>
+  <polygon points="495,48 500,57 505,48" fill="#2F5D8A"/>
   <polygon points="521,48 526,57 531,48" fill="#262626"/>
   <rect x="316" y="8" width="368" height="28" rx="14" fill="#FFFFFF" stroke="#262626" stroke-width="1.2" stroke-opacity="0.65"/>
   <text x="500" y="26.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="0.8" fill="#333333">OUTPUT_BUS  →  CONNECTIONS  [ COLLAB.HUB ]</text>

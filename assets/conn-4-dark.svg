@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="58" viewBox="0 0 1000 58" role="img" aria-label="Converging 3-lane signal bus connector into Connect I/O block diagram">
   <!-- 3 Converging Signal Traces feeding down into COLLAB.HUB -->
   <path d="M 160 0 V 22 H 474 V 50" fill="none" stroke="#A3A3A3" stroke-width="2"/>
-  <path d="M 500 0 V 50" fill="none" stroke="#D4D4D4" stroke-width="2"/>
+  <path d="M 500 0 V 50" fill="none" stroke="#6B9AC4" stroke-width="2"/>
   <path d="M 840 0 V 22 H 526 V 50" fill="none" stroke="#D4D4D4" stroke-width="2"/>
   <!-- Junction Vias -->
   <circle cx="160" cy="22" r="3" fill="#A3A3A3"/>
   <circle cx="840" cy="22" r="3" fill="#D4D4D4"/>
   <!-- Arrowheads into Connect Block Diagram -->
   <polygon points="469,48 474,57 479,48" fill="#A3A3A3"/>
-  <polygon points="495,48 500,57 505,48" fill="#D4D4D4"/>
+  <polygon points="495,48 500,57 505,48" fill="#6B9AC4"/>
   <polygon points="521,48 526,57 531,48" fill="#D4D4D4"/>
   <!-- Center Pill -->
   <rect x="316" y="8" width="368" height="28" rx="14" fill="#0A0A0A" stroke="#D4D4D4" stroke-width="1.2" stroke-opacity="0.7"/>

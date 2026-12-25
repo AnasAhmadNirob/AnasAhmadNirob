@@ -90,10 +90,10 @@
     <circle cx="328" cy="140" r="2.5" fill="#999999"/>
 
     <!-- Core Silicon Block -->
-    <rect x="112" y="56" width="122" height="100" rx="8" fill="#F2F2F2" stroke="#262626" stroke-width="1.5"/>
+    <rect x="112" y="56" width="122" height="100" rx="8" fill="#F2F2F2" stroke="#2F5D8A" stroke-width="1.5"/>
     <rect x="120" y="64" width="106" height="84" rx="5" fill="#FFFFFF" stroke="#D4D4D4" stroke-width="1"/>
     <text x="173" y="96" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="700" letter-spacing="0.8" fill="#111111">RTL·VLSI</text>
-    <text x="173" y="117" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="0.5" fill="#404040">48 MODULES</text>
+    <text x="173" y="117" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="0.5" fill="#2F5D8A">48 MODULES</text>
     <text x="173" y="135" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#595959">IVERILOG</text>
 
     <!-- Corner Micro-Blocks -->
@@ -105,24 +105,24 @@
     <!-- Waveform Timing Strip -->
     <line x1="14" y1="184" x2="332" y2="184" stroke="#E5E5E5" stroke-width="1"/>
     <text x="18" y="205" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#595959">CLK</text>
-    <path d="M 52 207 H 68 V 194 H 88 V 207 H 108 V 194 H 128 V 207 H 148 V 194 H 168 V 207 H 188 V 194 H 208 V 207 H 228 V 194 H 248 V 207 H 268 V 194 H 288 V 207 H 326" fill="none" stroke="#262626" stroke-width="1.5"/>
+    <path d="M 52 207 H 68 V 194 H 88 V 207 H 108 V 194 H 128 V 207 H 148 V 194 H 168 V 207 H 188 V 194 H 208 V 207 H 228 V 194 H 248 V 207 H 268 V 194 H 288 V 207 H 326" fill="none" stroke="#2F5D8A" stroke-width="1.5"/>
     <text x="18" y="226" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#595959">OUT</text>
     <path d="M 52 227 H 128 V 214 H 188 V 227 H 248 V 214 H 288 V 227 H 326" fill="none" stroke="#404040" stroke-width="1.5"/>
   </g>
 
   <!-- Left Side: Primary Identity & Positioning -->
   <g transform="translate(52, 0)">
-    <circle cx="5" cy="58" r="4.5" fill="#262626"/>
+    <circle cx="5" cy="58" r="4.5" fill="#2F5D8A"/>
     <text x="19" y="63" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="600" letter-spacing="1.2" fill="#262626">SPEC SHEET // ECE · KUET · KHULNA, BANGLADESH</text>
 
     <text x="0" y="124" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="49" font-weight="700" letter-spacing="-0.8" fill="#111111">Md. Anas Ahmad Nirob</text>
 
-    <text x="0" y="164" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22.5" font-weight="500" fill="#404040">ECE Undergraduate &amp; Aspiring <tspan fill="#404040" font-weight="600">RTL / VLSI Engineer</tspan></text>
+    <text x="0" y="164" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22.5" font-weight="500" fill="#404040">ECE Undergraduate &amp; Aspiring <tspan fill="#2F5D8A" font-weight="600">RTL / VLSI Engineer</tspan></text>
 
     <text x="0" y="198" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" fill="#595959">Digital Logic · Verilog HDL · Semiconductors · Analog &amp; Embedded Systems</text>
 
     <line x1="0" y1="220" x2="720" y2="220" stroke="#D4D4D4" stroke-width="1"/>
-    <line x1="0" y1="220" x2="140" y2="220" stroke="#262626" stroke-width="2.2"/>
+    <line x1="0" y1="220" x2="140" y2="220" stroke="#2F5D8A" stroke-width="2.2"/>
 
     <g transform="translate(0, 238)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.2" font-weight="600">
       <rect x="0" y="0" width="156" height="32" rx="6" fill="#F2F2F2" stroke="#262626" stroke-width="0.9" stroke-opacity="0.5"/>

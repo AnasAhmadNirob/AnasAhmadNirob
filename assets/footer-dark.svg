@@ -10,25 +10,25 @@
   <!-- Main Hub Block -->
   <rect x="10" y="6" width="980" height="114" rx="14" fill="#0A0A0A" stroke="#333333" stroke-width="1.5"/>
   <rect x="11" y="7" width="978" height="112" rx="13" fill="url(#hgrid)" opacity="0.45"/>
-  <rect x="10" y="6" width="6" height="114" rx="3" fill="#A3A3A3"/>
+  <rect x="10" y="6" width="6" height="114" rx="3" fill="#6B9AC4"/>
 
   <!-- Top Status Row -->
-  <circle cx="44" cy="34" r="4.5" fill="#D4D4D4"/>
+  <circle cx="44" cy="34" r="4.5" fill="#6B9AC4"/>
   <text x="58" y="39" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="1.1" fill="#D4D4D4">COLLAB.HUB // OPEN TO CONNECTIONS</text>
   <text x="960" y="39" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600" fill="#8C8C8C">KUET · ECE · REV 2.2</text>
   <line x1="36" y1="53" x2="964" y2="53" stroke="#2E2E2E" stroke-width="1.1"/>
 
   <!-- Clean Single-Line CTA -->
-  <text x="500" y="88" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="22" font-weight="600" fill="#F2F2F2">Let’s build together — <tspan fill="#E5E5E5">research</tspan>, <tspan fill="#F5F5F5">RTL / hardware internships</tspan>, &amp; VLSI mentorship.</text>
+  <text x="500" y="88" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="22" font-weight="600" fill="#F2F2F2">Let’s build together — <tspan fill="#9EBAD4">research</tspan>, <tspan fill="#F5F5F5">RTL / hardware internships</tspan>, &amp; VLSI mentorship.</text>
 
   <!-- 4 Downward Output Bus Traces aligned with the 4 clickable blocks (x=125, 375, 625, 875) -->
   <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700">
     <!-- Lane 1: Teal -> Verilog-HDL -->
-    <circle cx="125" cy="120" r="4.5" fill="#0A0A0A" stroke="#A3A3A3" stroke-width="2"/>
-    <line x1="125" y1="124" x2="125" y2="154" stroke="#A3A3A3" stroke-width="2.2"/>
-    <polygon points="120,151 125,160 130,151" fill="#A3A3A3"/>
-    <rect x="135" y="130" width="66" height="17" rx="4" fill="#222222"/>
-    <text x="168" y="142" text-anchor="middle" fill="#E5E5E5">RTL_BUS</text>
+    <circle cx="125" cy="120" r="4.5" fill="#0A0A0A" stroke="#6B9AC4" stroke-width="2"/>
+    <line x1="125" y1="124" x2="125" y2="154" stroke="#6B9AC4" stroke-width="2.2"/>
+    <polygon points="120,151 125,160 130,151" fill="#6B9AC4"/>
+    <rect x="135" y="130" width="66" height="17" rx="4" fill="#16202B"/>
+    <text x="168" y="142" text-anchor="middle" fill="#9EBAD4">RTL_BUS</text>
 
     <!-- Lane 2: Violet -> Portfolio -->
     <circle cx="375" cy="120" r="4.5" fill="#0A0A0A" stroke="#8C8C8C" stroke-width="2"/>

@@ -6,7 +6,7 @@
   <rect x="10" y="8" width="980" height="568" rx="14" fill="#FFFFFF" stroke="#D4D4D4" stroke-width="1.5"/>
 
   <!-- Header Bar -->
-  <text x="36" y="48" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15.5" font-weight="700" letter-spacing="1.1" fill="#262626">PROFILE // MD. ANAS AHMAD NIROB</text>
+  <text x="36" y="48" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15.5" font-weight="700" letter-spacing="1.1" fill="#2F5D8A">PROFILE // MD. ANAS AHMAD NIROB</text>
   <text x="964" y="48" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="600" letter-spacing="0.6" fill="#404040">KUET · ECE · BANGLADESH</text>
   <line x1="36" y1="66" x2="964" y2="66" stroke="#E5E5E5" stroke-width="1.2"/>
 
@@ -25,9 +25,9 @@
   </g>
 
   <!-- Highlighted Approach Callout -->
-  <rect x="36" y="370" width="928" height="49" rx="9" fill="#F2F2F2" stroke="#262626" stroke-width="1.1" stroke-opacity="0.35"/>
-  <rect x="36" y="370" width="5" height="49" rx="2.5" fill="#262626"/>
-  <text x="56" y="401" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="16.2" fill="#111111"><tspan fill="#262626" font-weight="700">My approach:</tspan> Learn the fundamentals, build practical solutions, and keep exploring what’s possible through engineering.</text>
+  <rect x="36" y="370" width="928" height="49" rx="9" fill="#F0F4F8" stroke="#2F5D8A" stroke-width="1.1" stroke-opacity="0.3"/>
+  <rect x="36" y="370" width="5" height="49" rx="2.5" fill="#2F5D8A"/>
+  <text x="56" y="401" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="16.2" fill="#111111"><tspan fill="#2F5D8A" font-weight="700">My approach:</tspan> Learn the fundamentals, build practical solutions, and keep exploring what’s possible through engineering.</text>
 
   <!-- Compact 2 x 3 Overview Grid -->
   <g transform="translate(36, 435)">
@@ -40,7 +40,7 @@
     <text x="582" y="23.5" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="16" font-weight="500" fill="#111111">RTL · Verilog HDL · Digital IC / VLSI</text>
 
     <rect x="0" y="46" width="454" height="36" rx="7" fill="#FFFFFF" stroke="#D4D4D4" stroke-width="1.2"/>
-    <text x="16" y="69.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="700" fill="#262626">VERILOG</text>
+    <text x="16" y="69.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="700" fill="#2F5D8A">VERILOG</text>
     <text x="108" y="69.5" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="16" font-weight="500" fill="#111111">48 Verilog Pairs · 96 .v Files · 6 FSMs</text>
 
     <rect x="474" y="46" width="454" height="36" rx="7" fill="#FFFFFF" stroke="#D4D4D4" stroke-width="1.2"/>
