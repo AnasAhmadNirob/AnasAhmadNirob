@@ -3,21 +3,21 @@
   <desc id="desc">Silicon datasheet technical matrix covering RTL and Digital Systems, Analog and Mixed-Signal Electronics, Programming and Embedded Basics, EDA/VLSI Growth Path, and the HDL simulation workflow.</desc>
 
   <!-- Outer Frame -->
-  <rect x="10" y="8" width="980" height="536" rx="14" fill="#FBF9F4" stroke="#C6BBA6" stroke-width="1.5"/>
+  <rect x="10" y="8" width="980" height="536" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
 
   <!-- Header Bar -->
-  <text x="36" y="48" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15.5" font-weight="700" letter-spacing="1.1" fill="#0F766E">TECHNICAL CAPABILITIES // ECE &amp; RTL MATRIX</text>
+  <text x="36" y="48" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15.5" font-weight="700" letter-spacing="1.1" fill="#1D4ED8">TECHNICAL CAPABILITIES // ECE &amp; RTL MATRIX</text>
   <text x="964" y="48" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="600" letter-spacing="0.5" fill="#334155">CORE · HANDS-ON · NEXT</text>
-  <line x1="36" y1="66" x2="964" y2="66" stroke="#E0D8C8" stroke-width="1.2"/>
+  <line x1="36" y1="66" x2="964" y2="66" stroke="#E2E8F0" stroke-width="1.2"/>
 
   <!-- Row 1 -->
   <g transform="translate(36, 84)">
     <!-- Card 1: RTL & Digital Systems -->
-    <rect x="0" y="0" width="454" height="162" rx="10" fill="#FFFDFA" stroke="#0F766E" stroke-width="1.2" stroke-opacity="0.6"/>
-    <rect x="0" y="0" width="5" height="162" rx="2.5" fill="#0F766E"/>
+    <rect x="0" y="0" width="454" height="162" rx="10" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="1.2" stroke-opacity="0.6"/>
+    <rect x="0" y="0" width="5" height="162" rx="2.5" fill="#1D4ED8"/>
     <text x="22" y="34" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="19.5" font-weight="700" fill="#0F172A">RTL &amp; Digital Systems</text>
-    <rect x="364" y="15" width="70" height="24" rx="5" fill="#E6F4F2" stroke="#0F766E" stroke-width="0.7" stroke-opacity="0.55"/>
-    <text x="399" y="31" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#0F766E">CORE</text>
+    <rect x="364" y="15" width="70" height="24" rx="5" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="0.7" stroke-opacity="0.55"/>
+    <text x="399" y="31" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#1D4ED8">CORE</text>
 
     <g font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15" fill="#334155">
       <text x="22" y="65">· Verilog HDL, combinational &amp; sequential logic</text>
@@ -26,18 +26,18 @@
     </g>
 
     <g transform="translate(22, 125)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700">
-      <rect x="0" y="0" width="84" height="23" rx="5" fill="#E6F4F2"/><text x="42" y="15.5" text-anchor="middle" fill="#0F766E">48 Pairs</text>
-      <rect x="92" y="0" width="74" height="23" rx="5" fill="#E6F4F2"/><text x="129" y="15.5" text-anchor="middle" fill="#0F766E">6 FSMs</text>
-      <rect x="174" y="0" width="86" height="23" rx="5" fill="#F1EDE4"/><text x="217" y="15.5" text-anchor="middle" fill="#1E293B">iverilog</text>
-      <rect x="268" y="0" width="84" height="23" rx="5" fill="#F1EDE4"/><text x="310" y="15.5" text-anchor="middle" fill="#1E293B">GTKWave</text>
+      <rect x="0" y="0" width="84" height="23" rx="5" fill="#EFF6FF"/><text x="42" y="15.5" text-anchor="middle" fill="#1D4ED8">48 Pairs</text>
+      <rect x="92" y="0" width="74" height="23" rx="5" fill="#EFF6FF"/><text x="129" y="15.5" text-anchor="middle" fill="#1D4ED8">6 FSMs</text>
+      <rect x="174" y="0" width="86" height="23" rx="5" fill="#F1F5F9"/><text x="217" y="15.5" text-anchor="middle" fill="#1E293B">iverilog</text>
+      <rect x="268" y="0" width="84" height="23" rx="5" fill="#F1F5F9"/><text x="310" y="15.5" text-anchor="middle" fill="#1E293B">GTKWave</text>
     </g>
 
     <!-- Card 2: Analog, Mixed-Signal & Devices -->
-    <rect x="474" y="0" width="454" height="162" rx="10" fill="#FDF8F0" stroke="#B45309" stroke-width="1.2" stroke-opacity="0.5"/>
-    <rect x="474" y="0" width="5" height="162" rx="2.5" fill="#B45309"/>
+    <rect x="474" y="0" width="454" height="162" rx="10" fill="#F8FAFC" stroke="#1E3A8A" stroke-width="1.2" stroke-opacity="0.5"/>
+    <rect x="474" y="0" width="5" height="162" rx="2.5" fill="#1E3A8A"/>
     <text x="496" y="34" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="19.5" font-weight="700" fill="#0F172A">Analog, Mixed-Signal &amp; Devices</text>
-    <rect x="814" y="15" width="94" height="24" rx="5" fill="#FBF1E3" stroke="#B45309" stroke-width="0.7" stroke-opacity="0.55"/>
-    <text x="861" y="31" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#9A4506">HANDS-ON</text>
+    <rect x="814" y="15" width="94" height="24" rx="5" fill="#EFF6FF" stroke="#1E3A8A" stroke-width="0.7" stroke-opacity="0.55"/>
+    <text x="861" y="31" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#1E3A8A">HANDS-ON</text>
 
     <g font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15" fill="#334155">
       <text x="496" y="65">· Semiconductor devices, diode &amp; transistor basics</text>
@@ -46,20 +46,20 @@
     </g>
 
     <g transform="translate(496, 125)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700">
-      <rect x="0" y="0" width="70" height="23" rx="5" fill="#FBF1E3"/><text x="35" y="15.5" text-anchor="middle" fill="#9A4506">LM741</text>
-      <rect x="78" y="0" width="92" height="23" rx="5" fill="#FBF1E3"/><text x="124" y="15.5" text-anchor="middle" fill="#9A4506">6-bit ADC</text>
-      <rect x="178" y="0" width="84" height="23" rx="5" fill="#F5EBDC"/><text x="220" y="15.5" text-anchor="middle" fill="#1E293B">Proteus</text>
-      <rect x="270" y="0" width="102" height="23" rx="5" fill="#F5EBDC"/><text x="321" y="15.5" text-anchor="middle" fill="#1E293B">KUET Labs</text>
+      <rect x="0" y="0" width="70" height="23" rx="5" fill="#EFF6FF"/><text x="35" y="15.5" text-anchor="middle" fill="#1E3A8A">LM741</text>
+      <rect x="78" y="0" width="92" height="23" rx="5" fill="#EFF6FF"/><text x="124" y="15.5" text-anchor="middle" fill="#1E3A8A">6-bit ADC</text>
+      <rect x="178" y="0" width="84" height="23" rx="5" fill="#F1F5F9"/><text x="220" y="15.5" text-anchor="middle" fill="#1E293B">Proteus</text>
+      <rect x="270" y="0" width="102" height="23" rx="5" fill="#F1F5F9"/><text x="321" y="15.5" text-anchor="middle" fill="#1E293B">KUET Labs</text>
     </g>
   </g>
 
   <!-- Row 2 -->
   <g transform="translate(36, 264)">
     <!-- Card 3: Programming & Embedded -->
-    <rect x="0" y="0" width="454" height="162" rx="10" fill="#F4F7FD" stroke="#1D4ED8" stroke-width="1.2" stroke-opacity="0.5"/>
+    <rect x="0" y="0" width="454" height="162" rx="10" fill="#F1F5F9" stroke="#1D4ED8" stroke-width="1.2" stroke-opacity="0.5"/>
     <rect x="0" y="0" width="5" height="162" rx="2.5" fill="#1D4ED8"/>
     <text x="22" y="34" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="19.5" font-weight="700" fill="#0F172A">Programming &amp; Embedded</text>
-    <rect x="364" y="15" width="70" height="24" rx="5" fill="#E8F0FD" stroke="#1D4ED8" stroke-width="0.7" stroke-opacity="0.5"/>
+    <rect x="364" y="15" width="70" height="24" rx="5" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="0.7" stroke-opacity="0.5"/>
     <text x="399" y="31" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#1E40AF">CORE</text>
 
     <g font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15" fill="#334155">
@@ -69,18 +69,18 @@
     </g>
 
     <g transform="translate(22, 125)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700">
-      <rect x="0" y="0" width="46" height="23" rx="5" fill="#E8F0FD"/><text x="23" y="15.5" text-anchor="middle" fill="#1E40AF">C</text>
-      <rect x="54" y="0" width="58" height="23" rx="5" fill="#E8F0FD"/><text x="83" y="15.5" text-anchor="middle" fill="#1E40AF">C++</text>
-      <rect x="120" y="0" width="84" height="23" rx="5" fill="#E6ECF7"/><text x="162" y="15.5" text-anchor="middle" fill="#1E293B">Arduino</text>
-      <rect x="212" y="0" width="118" height="23" rx="5" fill="#E6ECF7"/><text x="271" y="15.5" text-anchor="middle" fill="#1E293B">Git / GitHub</text>
+      <rect x="0" y="0" width="46" height="23" rx="5" fill="#EFF6FF"/><text x="23" y="15.5" text-anchor="middle" fill="#1E40AF">C</text>
+      <rect x="54" y="0" width="58" height="23" rx="5" fill="#EFF6FF"/><text x="83" y="15.5" text-anchor="middle" fill="#1E40AF">C++</text>
+      <rect x="120" y="0" width="84" height="23" rx="5" fill="#EFF6FF"/><text x="162" y="15.5" text-anchor="middle" fill="#1E293B">Arduino</text>
+      <rect x="212" y="0" width="118" height="23" rx="5" fill="#EFF6FF"/><text x="271" y="15.5" text-anchor="middle" fill="#1E293B">Git / GitHub</text>
     </g>
 
     <!-- Card 4: EDA, Verification & VLSI Path -->
-    <rect x="474" y="0" width="454" height="162" rx="10" fill="#F5F1FD" stroke="#6D28D9" stroke-width="1.2" stroke-opacity="0.55" stroke-dasharray="6 4"/>
-    <rect x="474" y="0" width="5" height="162" rx="2.5" fill="#6D28D9"/>
+    <rect x="474" y="0" width="454" height="162" rx="10" fill="#F1F5F9" stroke="#334155" stroke-width="1.2" stroke-opacity="0.55" stroke-dasharray="6 4"/>
+    <rect x="474" y="0" width="5" height="162" rx="2.5" fill="#334155"/>
     <text x="496" y="34" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="19.5" font-weight="700" fill="#0F172A">EDA, Verification &amp; VLSI Path</text>
-    <rect x="838" y="15" width="70" height="24" rx="5" fill="#ECE6FA" stroke="#6D28D9" stroke-width="0.7" stroke-opacity="0.55"/>
-    <text x="873" y="31" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#6D28D9">NEXT</text>
+    <rect x="838" y="15" width="70" height="24" rx="5" fill="#E2E8F0" stroke="#334155" stroke-width="0.7" stroke-opacity="0.55"/>
+    <text x="873" y="31" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#334155">NEXT</text>
 
     <g font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15" fill="#334155">
       <text x="496" y="65">· Synthesizable RTL habits &amp; Robei EDA flow</text>
@@ -89,44 +89,44 @@
     </g>
 
     <g transform="translate(496, 125)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700">
-      <rect x="0" y="0" width="96" height="23" rx="5" fill="#ECE6FA"/><text x="48" y="15.5" text-anchor="middle" fill="#6D28D9">Robei EDA</text>
-      <rect x="104" y="0" width="122" height="23" rx="5" fill="#ECE6FA"/><text x="165" y="15.5" text-anchor="middle" fill="#6D28D9">SystemVerilog</text>
-      <rect x="234" y="0" width="66" height="23" rx="5" fill="#E8E1F6"/><text x="267" y="15.5" text-anchor="middle" fill="#1E293B">FPGA</text>
-      <rect x="308" y="0" width="76" height="23" rx="5" fill="#E8E1F6"/><text x="346" y="15.5" text-anchor="middle" fill="#1E293B">Python</text>
+      <rect x="0" y="0" width="96" height="23" rx="5" fill="#E2E8F0"/><text x="48" y="15.5" text-anchor="middle" fill="#334155">Robei EDA</text>
+      <rect x="104" y="0" width="122" height="23" rx="5" fill="#E2E8F0"/><text x="165" y="15.5" text-anchor="middle" fill="#334155">SystemVerilog</text>
+      <rect x="234" y="0" width="66" height="23" rx="5" fill="#E2E8F0"/><text x="267" y="15.5" text-anchor="middle" fill="#1E293B">FPGA</text>
+      <rect x="308" y="0" width="76" height="23" rx="5" fill="#E2E8F0"/><text x="346" y="15.5" text-anchor="middle" fill="#1E293B">Python</text>
     </g>
   </g>
 
   <!-- Full-Width Engineering Workflow Pipeline Strip -->
   <g transform="translate(36, 444)">
-    <rect x="0" y="0" width="928" height="80" rx="10" fill="#FFFDFA" stroke="#D7CEBD" stroke-width="1.2"/>
+    <rect x="0" y="0" width="928" height="80" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
     <text x="22" y="23" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.2" fill="#475569">HDL &amp; LAB WORKFLOW</text>
 
     <g transform="translate(22, 34)">
-      <rect x="0" y="0" width="160" height="34" rx="6" fill="#E6F4F2" stroke="#0F766E" stroke-width="0.9" stroke-opacity="0.5"/>
-      <text x="80" y="21.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#0F766E">1 · Spec &amp; FSM</text>
+      <rect x="0" y="0" width="160" height="34" rx="6" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="0.9" stroke-opacity="0.5"/>
+      <text x="80" y="21.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#1D4ED8">1 · Spec &amp; FSM</text>
 
-      <line x1="160" y1="17" x2="177" y2="17" stroke="#0F766E" stroke-width="1.6"/>
-      <polygon points="175,13 182,17 175,21" fill="#0F766E"/>
+      <line x1="160" y1="17" x2="177" y2="17" stroke="#1D4ED8" stroke-width="1.6"/>
+      <polygon points="175,13 182,17 175,21" fill="#1D4ED8"/>
 
-      <rect x="183" y="0" width="160" height="34" rx="6" fill="#F2EFE8" stroke="#0F766E" stroke-width="0.9" stroke-opacity="0.5"/>
+      <rect x="183" y="0" width="160" height="34" rx="6" fill="#F1F5F9" stroke="#1D4ED8" stroke-width="0.9" stroke-opacity="0.5"/>
       <text x="263" y="21.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#0F172A">2 · Verilog RTL</text>
 
-      <line x1="343" y1="17" x2="360" y2="17" stroke="#0F766E" stroke-width="1.6"/>
-      <polygon points="358,13 365,17 358,21" fill="#0F766E"/>
+      <line x1="343" y1="17" x2="360" y2="17" stroke="#1D4ED8" stroke-width="1.6"/>
+      <polygon points="358,13 365,17 358,21" fill="#1D4ED8"/>
 
-      <rect x="366" y="0" width="160" height="34" rx="6" fill="#FBF1E3" stroke="#B45309" stroke-width="0.9" stroke-opacity="0.5"/>
-      <text x="446" y="21.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#9A4506">3 · Icarus / vvp</text>
+      <rect x="366" y="0" width="160" height="34" rx="6" fill="#EFF6FF" stroke="#1E3A8A" stroke-width="0.9" stroke-opacity="0.5"/>
+      <text x="446" y="21.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#1E3A8A">3 · Icarus / vvp</text>
 
-      <line x1="526" y1="17" x2="543" y2="17" stroke="#B45309" stroke-width="1.6"/>
-      <polygon points="541,13 548,17 541,21" fill="#B45309"/>
+      <line x1="526" y1="17" x2="543" y2="17" stroke="#1E3A8A" stroke-width="1.6"/>
+      <polygon points="541,13 548,17 541,21" fill="#1E3A8A"/>
 
-      <rect x="549" y="0" width="154" height="34" rx="6" fill="#F5F1FD" stroke="#6D28D9" stroke-width="0.9" stroke-opacity="0.5"/>
-      <text x="626" y="21.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#6D28D9">4 · GTKWave</text>
+      <rect x="549" y="0" width="154" height="34" rx="6" fill="#F1F5F9" stroke="#334155" stroke-width="0.9" stroke-opacity="0.5"/>
+      <text x="626" y="21.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#334155">4 · GTKWave</text>
 
       <line x1="703" y1="17" x2="720" y2="17" stroke="#1D4ED8" stroke-width="1.6" stroke-dasharray="3 2"/>
       <polygon points="718,13 725,17 718,21" fill="#1D4ED8"/>
 
-      <rect x="726" y="0" width="158" height="34" rx="6" fill="#F4F7FD" stroke="#1D4ED8" stroke-width="0.9" stroke-opacity="0.5" stroke-dasharray="4 3"/>
+      <rect x="726" y="0" width="158" height="34" rx="6" fill="#F1F5F9" stroke="#1D4ED8" stroke-width="0.9" stroke-opacity="0.5" stroke-dasharray="4 3"/>
       <text x="805" y="21.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#1E40AF">5 · FPGA / Lab</text>
     </g>
   </g>

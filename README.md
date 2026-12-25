@@ -8,7 +8,7 @@
 
 <br />
 
-[![Verilog](https://img.shields.io/badge/Verilog-48-0F766E?style=flat-square&labelColor=111720&logo=github&logoColor=2DD4BF)](https://github.com/AnasAhmadNirob/Verilog-HDL-Initial-Stage) [![Portfolio](https://img.shields.io/badge/Portfolio-1E293B?style=flat-square&logo=googlechrome&logoColor=5EEAD4)](https://anasahmadnirob.github.io) [![LinkedIn](https://img.shields.io/badge/LinkedIn-1D4ED8?style=flat-square)](https://www.linkedin.com/in/anasahmadnirob/) [![Email](https://img.shields.io/badge/Email-B45309?style=flat-square&logo=gmail&logoColor=white)](mailto:anasahmadnirob21@gmail.com)
+[![Verilog](https://img.shields.io/badge/Verilog-48-2563EB?style=flat-square&labelColor=0F172A&logo=github&logoColor=FFFFFF)](https://github.com/AnasAhmadNirob/Verilog-HDL-Initial-Stage) [![Portfolio](https://img.shields.io/badge/Portfolio-1E293B?style=flat-square&logo=googlechrome&logoColor=93C5FD)](https://anasahmadnirob.github.io) [![LinkedIn](https://img.shields.io/badge/LinkedIn-1D4ED8?style=flat-square)](https://www.linkedin.com/in/anasahmadnirob/) [![Email](https://img.shields.io/badge/Email-475569?style=flat-square&logo=gmail&logoColor=FFFFFF)](mailto:anasahmadnirob21@gmail.com)
 
 </div>
 

@@ -40,43 +40,43 @@ CATEGORIES = [
         "id": "seq",
         "title": "Sequential Storage & Shift Regs",
         "short": "SEQ & SHIFT",
-        "dark": {"bar": "#2DD4BF", "bar_text": "#082422", "accent": "#2DD4BF", "card": "#111720", "border": "#223042", "body": "#B8C5D6"},
-        "light": {"bar": "#0F766E", "bar_text": "#FFFFFF", "accent": "#0F766E", "card": "#FFFDFA", "border": "#D7CEBD", "body": "#1E293B"},
+        "dark": {"bar": "#3B82F6", "bar_text": "#FFFFFF", "accent": "#3B82F6", "card": "#111720", "border": "#283445", "body": "#CBD5E1"},
+        "light": {"bar": "#1E3A8A", "bar_text": "#FFFFFF", "accent": "#1E3A8A", "card": "#FFFFFF", "border": "#CBD5E1", "body": "#1E293B"},
     },
     {
         "id": "counter",
         "title": "Digital Counters",
         "short": "COUNTERS",
-        "dark": {"bar": "#E5A93C", "bar_text": "#241804", "accent": "#E5A93C", "card": "#111720", "border": "#223042", "body": "#B8C5D6"},
-        "light": {"bar": "#B45309", "bar_text": "#FFFFFF", "accent": "#B45309", "card": "#FFFDFA", "border": "#D7CEBD", "body": "#1E293B"},
+        "dark": {"bar": "#60A5FA", "bar_text": "#0A1628", "accent": "#60A5FA", "card": "#111720", "border": "#283445", "body": "#CBD5E1"},
+        "light": {"bar": "#1D4ED8", "bar_text": "#FFFFFF", "accent": "#1D4ED8", "card": "#FFFFFF", "border": "#CBD5E1", "body": "#1E293B"},
     },
     {
         "id": "comb",
         "title": "Combinational Logic & Routing",
         "short": "COMB",
-        "dark": {"bar": "#60A5FA", "bar_text": "#0A1F38", "accent": "#60A5FA", "card": "#111720", "border": "#223042", "body": "#B8C5D6"},
-        "light": {"bar": "#1D4ED8", "bar_text": "#FFFFFF", "accent": "#1D4ED8", "card": "#FFFDFA", "border": "#D7CEBD", "body": "#1E293B"},
+        "dark": {"bar": "#2563EB", "bar_text": "#FFFFFF", "accent": "#2563EB", "card": "#111720", "border": "#283445", "body": "#CBD5E1"},
+        "light": {"bar": "#2563EB", "bar_text": "#FFFFFF", "accent": "#2563EB", "card": "#FFFFFF", "border": "#CBD5E1", "body": "#1E293B"},
     },
     {
         "id": "arith",
         "title": "Arithmetic & Data Manipulation",
         "short": "ARITH",
-        "dark": {"bar": "#34D399", "bar_text": "#06261B", "accent": "#34D399", "card": "#111720", "border": "#223042", "body": "#B8C5D6"},
-        "light": {"bar": "#047857", "bar_text": "#FFFFFF", "accent": "#047857", "card": "#FFFDFA", "border": "#D7CEBD", "body": "#1E293B"},
+        "dark": {"bar": "#93C5FD", "bar_text": "#0F172A", "accent": "#93C5FD", "card": "#111720", "border": "#283445", "body": "#CBD5E1"},
+        "light": {"bar": "#3B82F6", "bar_text": "#FFFFFF", "accent": "#3B82F6", "card": "#FFFFFF", "border": "#CBD5E1", "body": "#1E293B"},
     },
     {
         "id": "code",
         "title": "Code, Display & Error Checking",
         "short": "CODE",
-        "dark": {"bar": "#F472B6", "bar_text": "#320A20", "accent": "#F472B6", "card": "#111720", "border": "#223042", "body": "#B8C5D6"},
-        "light": {"bar": "#BE185D", "bar_text": "#FFFFFF", "accent": "#BE185D", "card": "#FFFDFA", "border": "#D7CEBD", "body": "#1E293B"},
+        "dark": {"bar": "#475569", "bar_text": "#F8FAFC", "accent": "#64748B", "card": "#111720", "border": "#283445", "body": "#CBD5E1"},
+        "light": {"bar": "#475569", "bar_text": "#FFFFFF", "accent": "#475569", "card": "#FFFFFF", "border": "#CBD5E1", "body": "#1E293B"},
     },
     {
         "id": "fsm",
         "title": "Finite State Machines",
         "short": "FSM",
-        "dark": {"bar": "#A78BFA", "bar_text": "#1D123A", "accent": "#A78BFA", "card": "#151226", "border": "#3D3163", "body": "#CBD5E1"},
-        "light": {"bar": "#6D28D9", "bar_text": "#FFFFFF", "accent": "#6D28D9", "card": "#F5F1FD", "border": "#CFC2EC", "body": "#1E293B"},
+        "dark": {"bar": "#94A3B8", "bar_text": "#0F172A", "accent": "#94A3B8", "card": "#131C2B", "border": "#334155", "body": "#CBD5E1"},
+        "light": {"bar": "#94A3B8", "bar_text": "#0F172A", "accent": "#334155", "card": "#F1F5F9", "border": "#CBD5E1", "body": "#1E293B"},
     },
 ]
 
@@ -348,18 +348,18 @@ def allocate_bar_widths(ordered_cats: list[dict], counts: dict[str, int], total_
 
 def render_verilog_map_svg(stats: dict, theme: str, updated_date: str, license_name: str) -> str:
     is_dark = theme == "dark"
-    bg = "#0B0F14" if is_dark else "#FBF9F4"
-    stroke = "#263344" if is_dark else "#C6BBA6"
-    rule = "#1E2A3A" if is_dark else "#E0D8C8"
-    kicker = "#2DD4BF" if is_dark else "#0F766E"
+    bg = "#0A0D12" if is_dark else "#FFFFFF"
+    stroke = "#283445" if is_dark else "#CBD5E1"
+    rule = "#1E2631" if is_dark else "#E2E8F0"
+    kicker = "#60A5FA" if is_dark else "#1D4ED8"
     header_right = "#CBD5E1" if is_dark else "#334155"
-    title_col = "#F1F5F9" if is_dark else "#0F172A"
-    footer_muted = "#9BA9BC" if is_dark else "#475569"
+    title_col = "#F8FAFC" if is_dark else "#0F172A"
+    footer_muted = "#94A3B8" if is_dark else "#475569"
     wf_main = "#F1F5F9" if is_dark else "#0F172A"
-    wf_teal = "#2DD4BF" if is_dark else "#0F766E"
-    wf_amber = "#E5A93C" if is_dark else "#B45309"
-    wf_violet = "#A78BFA" if is_dark else "#6D28D9"
-    png_badge = "#C4B5FD" if is_dark else "#6D28D9"
+    wf_teal = "#60A5FA" if is_dark else "#1D4ED8"
+    wf_amber = "#93C5FD" if is_dark else "#1E3A8A"
+    wf_violet = "#CBD5E1" if is_dark else "#475569"
+    png_badge = "#93C5FD" if is_dark else "#1D4ED8"
 
     counts = stats["cat_counts"]
     total = max(1, sum(counts.get(c["id"], 0) for c in CATEGORIES))
@@ -571,15 +571,15 @@ def build_verilog_section(stats: dict, updated_date: str, license_name: str) -> 
 def update_readme(stats: dict, updated_date: str, license_name: str) -> None:
     text = README.read_text(encoding="utf-8")
     badge = (
-        f'[![Verilog](https://img.shields.io/badge/Verilog-{stats["pairs"]}-0F766E'
-        f'?style=flat-square&labelColor=111720&logo=github&logoColor=2DD4BF)]({REPO_URL})'
+        f'[![Verilog](https://img.shields.io/badge/Verilog-{stats["pairs"]}-2563EB'
+        f'?style=flat-square&labelColor=0F172A&logo=github&logoColor=FFFFFF)]({REPO_URL})'
     )
     highlights = (
         f'| **Highlights** | {stats["pairs"]} Verilog pairs ({stats["total_hdl"]} `{stats["ext_label"]}` files) · '
         f'{stats["fsm_count"]} FSMs with waveforms · 3 hardware designs |'
     )
-    # Update inline Verilog badges everywhere (top + footer) without HTML comments breaking rows
-    text = re.sub(r"badge/Verilog-\d+-0F766E", f'badge/Verilog-{stats["pairs"]}-0F766E', text)
+    # Update inline Verilog badges everywhere without HTML comments breaking rows
+    text = re.sub(r"badge/Verilog-\d+-[0-9A-Fa-f]{6}", f'badge/Verilog-{stats["pairs"]}-2563EB', text)
     # Replace the Highlights table row in place (keeps GFM table unbroken — no HTML comments mid-table)
     text = re.sub(r"^\| \*\*Highlights\*\* \|.*\|$", highlights, text, count=1, flags=re.MULTILINE)
     text = replace_block(text, "VERILOG-SECTION", build_verilog_section(stats, updated_date, license_name))
