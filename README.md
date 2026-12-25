@@ -11,6 +11,7 @@
 <!-- VERILOG-BADGE:START -->
 [![Verilog Library](https://img.shields.io/badge/Verilog_HDL-48_Pairs_%7C_96_.v_Files-B45309?style=flat-square&logo=github&logoColor=white)](https://github.com/AnasAhmadNirob/Verilog-HDL-Initial-Stage)
 <!-- VERILOG-BADGE:END -->
+[![Portfolio](https://img.shields.io/badge/Portfolio-anasahmadnirob.github.io-0F766E?style=flat-square&logo=googlechrome&logoColor=white)](https://anasahmadnirob.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anasahmadnirob/)
 [![Email](https://img.shields.io/badge/Email-anasahmadnirob21%40gmail.com-334155?style=flat-square&logo=gmail&logoColor=white)](mailto:anasahmadnirob21@gmail.com)
 
@@ -81,6 +82,7 @@ My main hardware repository, [**Verilog-HDL-Initial-Stage**](https://github.com/
 <br />
 
 [![Verilog Library](https://img.shields.io/badge/Verilog_Library-Explore_RTL-0F766E?style=flat-square&labelColor=111720&logo=github&logoColor=2DD4BF)](https://github.com/AnasAhmadNirob/Verilog-HDL-Initial-Stage)
+[![Portfolio](https://img.shields.io/badge/Portfolio-anasahmadnirob.github.io-334155?style=flat-square&labelColor=111720&logo=googlechrome&logoColor=E2E8F0)](https://anasahmadnirob.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-1D4ED8?style=flat-square&labelColor=111720&logo=linkedin&logoColor=60A5FA)](https://www.linkedin.com/in/anasahmadnirob/)
 [![Email](https://img.shields.io/badge/Email-anasahmadnirob21%40gmail.com-B45309?style=flat-square&labelColor=111720&logo=gmail&logoColor=E5A93C)](mailto:anasahmadnirob21@gmail.com)
 
