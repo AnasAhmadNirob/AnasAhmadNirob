@@ -244,16 +244,9 @@ def analyze_tree(tree: list[dict]) -> dict:
 
         fsms.append({"folder": folder, "name": name, "kind": kind, "rtl": rtl, "tb": tb, "diagram": diagram, "wave": wave})
 
-    # Key non-FSM modules (known featured order first, then any newly added folders!)
+    # Key non-FSM modules (known featured order first, then ANY newly added HDL folder!)
     non_fsm_dirs = [d for d in top_dirs if d not in fsm_folders]
     featured = [d for d in KEY_ORDER if d in non_fsm_dirs]
-    extras = [
-        d for d in non_fsm_dirs
-        if d not in KEY_ORDER
-        and any(p.startswith(d + "/") for p in hdl_files)
-        and classify_path(d) in ("fsm", "arith", "seq", "counter")
-    ]
-    # Append newly added folders beyond the original repository set
     original_known = {
         "2x4 Decoder", "3_bit bus_and_gate", "4_bit bus_or_gate", "4x1 MUX", "4x2 Encoder",
         "8Bit ALU", "8bit LFSR", "BCD adder", "BCD to SEVEN Seg",
@@ -263,12 +256,18 @@ def analyze_tree(tree: list[dict]) -> dict:
         "Ripple Carry Adder using full adder", "SISO,PISO,SISO,PIPO Shift Register",
         "Substraction 2s Complement 8bit", "Universal Shift Register 8bit", "xorgate3bit bus",
     }
-    new_dirs = [d for d in extras if d not in original_known]
-    key_modules = featured + new_dirs[:6]
+    new_dirs = [
+        d for d in non_fsm_dirs
+        if d not in original_known
+        and d not in CLEAN_LABELS
+        and any(p.startswith(d + "/") for p in hdl_files)
+    ]
+    key_modules = featured + new_dirs[:10]
 
-    # Build card descriptions: keep curated lines when folder count matches original,
-    # otherwise dynamically append newly discovered module names!
+    # Build card descriptions: keep curated lines when no new modules exist in that category;
+    # when new folders are added, guarantee "+NewModule" is always visible within the 46-char card width.
     card_lines: dict[str, tuple[str, str]] = {}
+    max_card_chars = 46
     for cat in CATEGORIES:
         cid = cat["id"]
         folders = sorted(cat_top_folders[cid])
@@ -277,12 +276,20 @@ def analyze_tree(tree: list[dict]) -> dict:
             card_lines[cid] = DEFAULT_LINES[cid]
         elif cid in DEFAULT_LINES and new_in_cat:
             l1, l2 = DEFAULT_LINES[cid]
-            extra_str = ", ".join(new_in_cat[:2])
-            if len(new_in_cat) > 2:
-                extra_str += f" +{len(new_in_cat) - 2}"
-            card_lines[cid] = (l1, shorten(f"{l2} · +{extra_str}", 40))
+            extra_str = shorten(new_in_cat[0], 24)
+            if len(new_in_cat) > 1:
+                extra_str = shorten(f"{new_in_cat[0]} +{len(new_in_cat) - 1}", 26)
+            suffix = f" · +{extra_str}"
+            if len(l2) + len(suffix) <= max_card_chars:
+                card_lines[cid] = (l1, l2 + suffix)
+            else:
+                parts = [p.strip() for p in l2.split("·")]
+                while parts and len(" · ".join(parts)) + len(suffix) > max_card_chars:
+                    parts.pop()
+                prefix = " · ".join(parts)
+                card_lines[cid] = (l1, f"{prefix}{suffix}" if prefix else f"+{extra_str}")
         else:
-            card_lines[cid] = wrap_two_lines([clean_module_name(f) for f in folders])
+            card_lines[cid] = wrap_two_lines([clean_module_name(f) for f in folders], max_chars=max_card_chars)
 
     # File extension summary (.v vs .sv)
     sv_count = sum(1 for p in hdl_files if p.lower().endswith(".sv"))
@@ -461,6 +468,18 @@ def update_companion_svgs(stats: dict) -> None:
         text = re.sub(r">\d+ Verified FSMs<", f">{f} Verified FSMs<", text)
         path.write_text(text, encoding="utf-8")
 
+    for name in ("about-dark.svg", "about-light.svg"):
+        path = ASSETS / name
+        if not path.exists():
+            continue
+        text = path.read_text(encoding="utf-8")
+        text = re.sub(
+            r">\d+ Verilog Pairs · \d+ (?:\.v|\.v/\.sv) Files · \d+ FSMs<",
+            f">{p} Verilog Pairs · {h} {ext} Files · {f} FSMs<",
+            text,
+        )
+        path.write_text(text, encoding="utf-8")
+
 
 def replace_block(text: str, name: str, content: str) -> str:
     start = f"<!-- {name}:START -->"
@@ -584,7 +603,7 @@ def main() -> int:
     )
     update_companion_svgs(stats)
     update_readme(stats, updated_date, license_name)
-    print("Updated README.md and all 6 SVGs cleanly.")
+    print("Updated README.md and all 8 SVGs cleanly.")
     return 0
 
 

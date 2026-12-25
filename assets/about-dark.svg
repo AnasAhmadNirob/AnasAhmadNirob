@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="598" viewBox="0 0 1000 598" role="img" aria-labelledby="title desc">
+  <title id="title">About Md. Anas Ahmad Nirob</title>
+  <desc id="desc">I am an undergraduate Electronics and Communication Engineering (ECE) student at Khulna University of Engineering &amp; Technology (KUET), Bangladesh, with a growing passion for semiconductor technology, VLSI design, digital systems, and embedded electronics. Beyond academics, I contribute to NeoLearnia. My approach: Learn the fundamentals, build practical solutions, and keep exploring what's possible through engineering.</desc>
+
+  <!-- Outer Frame -->
+  <rect x="10" y="8" width="980" height="582" rx="14" fill="#0B0F14" stroke="#263344" stroke-width="1.5"/>
+
+  <!-- Subtle Header Bar -->
+  <text x="40" y="46" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14.5" font-weight="700" letter-spacing="1.2" fill="#2DD4BF">PROFILE // MD. ANAS AHMAD NIROB</text>
+  <text x="960" y="46" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="600" fill="#9BA9BC">KUET · ECE · BANGLADESH</text>
+  <line x1="40" y1="62" x2="960" y2="62" stroke="#1E2A3A" stroke-width="1.2"/>
+
+  <!-- Readable First-Person Bio (19px sans, generous line height) -->
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="19" fill="#DCE4EE">
+    <text x="40" y="100">I am an undergraduate <tspan fill="#F8FAFC" font-weight="700">Electronics and Communication Engineering (ECE)</tspan> student at</text>
+    <text x="40" y="127"><tspan fill="#F8FAFC" font-weight="700">Khulna University of Engineering &amp; Technology (KUET)</tspan>, Bangladesh — with a growing</text>
+    <text x="40" y="154">passion for semiconductor technology, VLSI design, digital systems, and embedded electronics.</text>
+
+    <text x="40" y="193">My technical interests include digital logic design, Verilog HDL, RTL development, semiconductor</text>
+    <text x="40" y="220">devices, analog electronics, and programming. I enjoy exploring concepts through practical</text>
+    <text x="40" y="247">implementation, circuit simulation, and hands-on projects while strengthening my fundamentals.</text>
+
+    <text x="40" y="286">Beyond academics, I contribute to <tspan fill="#F8FAFC" font-weight="700">NeoLearnia</tspan>, building digital learning initiatives alongside</text>
+    <text x="40" y="313">experience in teaching, team collaboration, financial management, and content development.</text>
+
+    <text x="40" y="352">I aspire to pursue advanced studies in VLSI and semiconductor engineering, with the long-term</text>
+    <text x="40" y="379">goal of contributing to the global technology and semiconductor industry.</text>
+  </g>
+
+  <!-- Highlighted Approach Callout -->
+  <rect x="40" y="400" width="920" height="46" rx="8" fill="#101D21" stroke="#2DD4BF" stroke-width="1" stroke-opacity="0.35"/>
+  <rect x="40" y="400" width="5" height="46" rx="2.5" fill="#2DD4BF"/>
+  <text x="58" y="429" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="16" fill="#E2E8F0"><tspan fill="#5EEAD4" font-weight="700">My approach:</tspan>  Learn the fundamentals, build practical solutions, and keep exploring what’s possible through engineering.</text>
+
+  <!-- Compact 2 x 3 Overview Grid (auto-synced Highlights!) -->
+  <g transform="translate(40, 462)">
+    <!-- Row 1 -->
+    <rect x="0" y="0" width="450" height="32" rx="6" fill="#111720" stroke="#223042" stroke-width="1"/>
+    <text x="14" y="21" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="700" fill="#2DD4BF">EDU</text>
+    <text x="116" y="21" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15" font-weight="500" fill="#E2E8F0">B.Sc. in ECE · KUET (2.2 · 2025–Present)</text>
+
+    <rect x="470" y="0" width="450" height="32" rx="6" fill="#111720" stroke="#223042" stroke-width="1"/>
+    <text x="484" y="21" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="700" fill="#E5A93C">FOCUS</text>
+    <text x="584" y="21" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15" font-weight="500" fill="#E2E8F0">RTL · Verilog HDL · Digital IC / VLSI</text>
+
+    <!-- Row 2 -->
+    <rect x="0" y="40" width="450" height="32" rx="6" fill="#111720" stroke="#223042" stroke-width="1"/>
+    <text x="14" y="61" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="700" fill="#2DD4BF">VERILOG</text>
+    <text x="116" y="61" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15" font-weight="500" fill="#E2E8F0">48 Verilog Pairs · 96 .v Files · 6 FSMs</text>
+
+    <rect x="470" y="40" width="450" height="32" rx="6" fill="#111720" stroke="#223042" stroke-width="1"/>
+    <text x="484" y="61" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="700" fill="#60A5FA">CERTS</text>
+    <text x="584" y="61" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15" font-weight="500" fill="#E2E8F0">3 Verilog Certs · 2 CQPS Certs</text>
+
+    <!-- Row 3 -->
+    <rect x="0" y="80" width="450" height="32" rx="6" fill="#111720" stroke="#223042" stroke-width="1"/>
+    <text x="14" y="101" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="700" fill="#A78BFA">IMPACT</text>
+    <text x="116" y="101" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15" font-weight="500" fill="#E2E8F0">NeoLearnia · Teaching, Content &amp; Finance</text>
+
+    <rect x="470" y="80" width="450" height="32" rx="6" fill="#111720" stroke="#223042" stroke-width="1"/>
+    <text x="484" y="101" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="700" fill="#34D399">OPEN TO</text>
+    <text x="584" y="101" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15" font-weight="500" fill="#E2E8F0">Research, Internships &amp; Mentorship</text>
+  </g>
+</svg>
