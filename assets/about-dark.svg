@@ -10,18 +10,18 @@
   <text x="964" y="48" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="600" letter-spacing="0.6" fill="#CBD5E1">KUET · ECE · BANGLADESH</text>
   <line x1="36" y1="66" x2="964" y2="66" stroke="#1E2A3A" stroke-width="1.2"/>
 
-  <!-- Full-Width First-Person Bio (21.6px sans — fills x=36..956 cleanly) -->
+  <!-- Full-Width Justified First-Person Bio (flush x=36..964 matching BANGLADESH) -->
   <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21.6" fill="#E2E8F0">
-    <text x="36" y="106">I am an undergraduate <tspan fill="#F8FAFC" font-weight="700">Electronics and Communication Engineering (ECE)</tspan> student at Khulna</text>
-    <text x="36" y="137"><tspan fill="#F8FAFC" font-weight="700">University of Engineering &amp; Technology (KUET)</tspan>, Bangladesh — with a growing passion for</text>
+    <text x="36" y="106" textLength="928" lengthAdjust="spacing">I am an undergraduate <tspan fill="#F8FAFC" font-weight="700">Electronics and Communication Engineering (ECE)</tspan> student at Khulna</text>
+    <text x="36" y="137" textLength="928" lengthAdjust="spacing"><tspan fill="#F8FAFC" font-weight="700">University of Engineering &amp; Technology (KUET)</tspan>, Bangladesh — with a growing passion for</text>
     <text x="36" y="168">semiconductor technology, VLSI design, digital systems, and embedded electronics.</text>
 
-    <text x="36" y="210">My technical interests cover digital logic design, Verilog HDL, RTL development, semiconductor</text>
-    <text x="36" y="241">devices, analog electronics, and programming. I enjoy exploring concepts through practical</text>
-    <text x="36" y="272">implementation, circuit simulation, and hands-on projects while deepening my core foundation.</text>
+    <text x="36" y="210" textLength="928" lengthAdjust="spacing">My technical interests cover digital logic design, Verilog HDL, RTL development, semiconductor</text>
+    <text x="36" y="241" textLength="928" lengthAdjust="spacing">devices, analog electronics, and programming. I enjoy exploring concepts through practical</text>
+    <text x="36" y="272" textLength="928" lengthAdjust="spacing">implementation, circuit simulation, and hands-on projects while deepening my core foundation.</text>
 
-    <text x="36" y="314">I aspire to pursue advanced studies and build expertise in VLSI and semiconductor engineering,</text>
-    <text x="36" y="345">with the long-term goal of contributing to the global technology and semiconductor industry.</text>
+    <text x="36" y="314" textLength="928" lengthAdjust="spacing">I aspire to pursue advanced studies and build expertise in VLSI and semiconductor engineering,</text>
+    <text x="36" y="345" textLength="928" lengthAdjust="spacing">with the long-term goal of contributing to the global technology and semiconductor industry.</text>
   </g>
 
   <!-- Highlighted Approach Callout (flush x=36..964) -->
