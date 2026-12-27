@@ -1,40 +1,40 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="552" viewBox="0 0 1000 552" role="img" aria-labelledby="title desc">
   <title id="title">Verilog-HDL-Initial-Stage Architecture Coverage Map</title>
-  <desc id="desc">Auto-synced proportional breakdown of 54 Verilog HDL design and testbench pairs (109 .v files and 13 PNGs) across 6 digital design categories.</desc>
+  <desc id="desc">Auto-synced proportional breakdown of 56 Verilog HDL design and testbench pairs (113 .v files and 13 PNGs) across 6 digital design categories.</desc>
 
   <rect x="10" y="8" width="980" height="536" rx="14" fill="#FFFFFF" stroke="#D4D4D4" stroke-width="1.5"/>
 
   <text x="36" y="48" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15.5" font-weight="700" letter-spacing="1.1" fill="#2F5D8A">VERILOG-HDL-INITIAL-STAGE // LIVE RTL MAP</text>
-  <text x="964" y="48" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="600" letter-spacing="0.6" fill="#404040">54 PAIRS · 109 .v FILES · 13 PNGs</text>
+  <text x="964" y="48" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="600" letter-spacing="0.6" fill="#404040">56 PAIRS · 113 .v FILES · 13 PNGs</text>
   <line x1="36" y1="66" x2="964" y2="66" stroke="#E5E5E5" stroke-width="1.2"/>
 
   <g transform="translate(36, 84)">
-    <rect x="0" y="0" width="229" height="46" rx="7" fill="#2F5D8A"/>
-    <text x="114.5" y="29" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="700" fill="#FFFFFF">14 · SEQ &amp; SHIFT (25%)</text>
+    <rect x="0" y="0" width="252" height="46" rx="7" fill="#2F5D8A"/>
+    <text x="126.0" y="29" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="700" fill="#FFFFFF">16 · SEQ &amp; SHIFT (28%)</text>
 
-    <rect x="234" y="0" width="164" height="46" rx="7" fill="#595959"/>
-    <text x="316.0" y="29" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="700" fill="#FFFFFF">10 · COMB</text>
+    <rect x="257" y="0" width="158" height="46" rx="7" fill="#595959"/>
+    <text x="336.0" y="29" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="700" fill="#FFFFFF">10 · COMB</text>
 
-    <rect x="403" y="0" width="148" height="46" rx="7" fill="#333333"/>
-    <text x="477.0" y="29" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="700" fill="#FFFFFF">9 · COUNTERS</text>
+    <rect x="420" y="0" width="143" height="46" rx="7" fill="#333333"/>
+    <text x="491.5" y="29" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="700" fill="#FFFFFF">9 · COUNTERS</text>
 
-    <rect x="556" y="0" width="148" height="46" rx="7" fill="#808080"/>
-    <text x="630.0" y="29" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="700" fill="#FFFFFF">9 · ARITH</text>
+    <rect x="568" y="0" width="143" height="46" rx="7" fill="#808080"/>
+    <text x="639.5" y="29" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="700" fill="#FFFFFF">9 · ARITH</text>
 
-    <rect x="709" y="0" width="115" height="46" rx="7" fill="#B3B3B3"/>
-    <text x="766.5" y="29" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="700" fill="#111111">7 · CODE</text>
+    <rect x="716" y="0" width="111" height="46" rx="7" fill="#B3B3B3"/>
+    <text x="771.5" y="29" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="700" fill="#111111">7 · CODE</text>
 
-    <rect x="829" y="0" width="99" height="46" rx="7" fill="#E0E0E0"/>
-    <text x="878.5" y="29" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="700" fill="#111111">6 · FSM</text>
+    <rect x="832" y="0" width="96" height="46" rx="7" fill="#E0E0E0"/>
+    <text x="880.0" y="29" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="700" fill="#111111">6 · FSM</text>
   </g>
 
   <g transform="translate(36, 150)">
     <rect x="0" y="0" width="454" height="106" rx="10" fill="#FFFFFF" stroke="#D4D4D4" stroke-width="1.2"/>
     <rect x="0" y="0" width="5" height="106" rx="2.5" fill="#2F5D8A"/>
     <text x="22" y="34" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="19.5" font-weight="700" fill="#111111">Sequential Storage &amp; Shift Regs</text>
-    <text x="434" y="35" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="21" font-weight="700" fill="#2F5D8A">14</text>
+    <text x="434" y="35" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="21" font-weight="700" fill="#2F5D8A">16</text>
     <text x="22" y="64" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14.5" fill="#262626">SR Latch · D, JK, SR, T Flip-Flops</text>
-    <text x="22" y="87" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14.5" fill="#262626">SISO/SIPO/PISO/PIPO · +RAM Single port +1</text>
+    <text x="22" y="87" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14.5" fill="#262626">SISO/SIPO/PISO/PIPO · +RAM Dual Port +3</text>
   </g>
 
   <g transform="translate(510, 150)">
@@ -83,5 +83,5 @@
   </g>
 
   <text x="36" y="527" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" fill="#595959">FLOW: <tspan fill="#111111" font-weight="600">RTL (.v)</tspan> → <tspan fill="#2F5D8A" font-weight="600">iverilog</tspan> → <tspan fill="#111111" font-weight="600">vvp (.vcd)</tspan> → <tspan fill="#404040" font-weight="600">GTKWave</tspan> + <tspan fill="#525252" font-weight="600">Diagrams</tspan></text>
-  <text x="964" y="527" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#595959">MIT · 34 DIRS · SYNCED 2026-12-27</text>
+  <text x="964" y="527" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#595959">MIT · 36 DIRS · SYNCED 2026-12-27</text>
 </svg>
